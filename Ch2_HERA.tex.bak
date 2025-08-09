@@ -1,0 +1,1721 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%
+% Chapter: Charm in CC
+%
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Charm production in CCDIS at HERA}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Section: HERA & ZEUS
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{HERA and ZEUS}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Subsection: HERA
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{HERA accelerator}
+The Hadron-Elektron Ring Anlage (HERA) is a particle accelerator located at the Deutsches Elektronen-Synchhrotron (DESY) laboratory in Hamburg, Germany. During its operation period between 1992 and 2007, HERA served as the world's first and only high-energy lepton-proton collider [REF].
+The circumference of the main accelerator ring is $6336\m$.
+Four $360\m$ long straight sections divided the ring into four arcs with a radius of $779 \m$ and facilitated four high-energy particle-collision experiments, namely ZEUS (South), H1 (North), HERMES (East) and HERA-B (West), as shown in a schematic view in Figure \ref{HERA}.
+
+\myfigure{figures/hera.png}{HERA}{Schematic view of HERA ring accelerator}
+
+The lepton beam energy during the operation period was fixed at $E_e = 27.5 \gev$.
+The proton beam energy until 1998 was $E_p = 820 \gev$ and later increased to $910 \gev$, resulting in $e^{\pm}p$ collisions of center-of-mass energies of $300$ and $318 \gev$, respectively.
+
+The data-taking period of HERA is largely separated into two phases, HERA I and HERA II, by the HERA upgrade period from 2000 to 2002.
+A major improvement in the instantaneous collision luminosity was achieved during this period through installation of new separation magnets [REF].
+The upgrade also included the addition of new tracking systems to the ZEUS experiment, Micro-Vertex Detector (MVD) and Straw Tube Tracker (STT), in order to enhance the particle tagging capabilities as described in Section~\ref{zeus tracking system}.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Subsection: ZEUS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{ZEUS detector}
+
+A longitudinal plane view along the direction of the proton beam is shown in Figure \ref{ZEUS} \cite{ZEUS:1993aa}.
+The direction of the proton beam is often referred to as the forward direction and chosen as the $z$ axis; the $x$ axis points to the center of the main accelerator ring from the interaction point and the $y$ axis points upward; the polar angle $\theta$ and the azimuthal angle $\phi$ are defined relative to the $z$ and $x$ axes, respectively.
+Each detector component covered a specific region around the interaction points.
+In summary, the ZEUS detector system provided a full $2\pi$ coverage in $\phi$, and $99.8 \%$ in $\theta$ coverage in the forward hemisphere and $99.5 \%$ in the backward hemisphere.
+
+
+%$2.2 \degree < \theta <176.5 \degree$ polar coverage.
+
+The ZEUS detector system was one of the two general-purpose detectors at HERA, supporting a large number of studies which investigated various aspects of DIS.
+Its near-4$\pi$ detection coverage around the interaction point provided valuable information about the final-state particles critical to these studies.
+The signature asymmetry of the ZEUS detector system along the forward-backward direction was incorporated in consideration of the moving center-of-mass system along the proton beam direction;
+more complex instrumentation was employed in the forward direction where most of the particles in the final state are boosted toward.
+
+\myfigure{figures/zeus.png}{ZEUS}{Longitudinal plane view of ZEUS detector}
+
+
+
+\subsubsection{Tracking system}
+\label{zeus tracking system}
+% Subsub: CTD
+%\subsubsection{Central Tracking Detector}
+
+The main tracking sub-detector of the ZEUS detector system was the Central Tracking Detector (CTD).
+The CTD was a cylindrical drift chamber and consisted of 72 wire layers distributed over 9 superlayers. There were total 4608 sense wires, covering $15 \degree < \theta < 164 \degree$ in polar angle \cite{ZEUS:1993aa,Foster:1993ja}.
+A schematic view of the layout of an octet of the CTD wires are shown in Figure \ref{ZEUS_CTD}.
+
+\myfigure{figures/zeus_ctd.png}{ZEUS_CTD}{Schematic view of a CTD octant}
+
+
+The CTD was filled with a gas mixture of argon, carbon dioxide and ethane and operated in $1.43 \tesla$ magnetic field along the beam pipe.
+When a charged particle arising from the collision traversed trough the inner volume of the CTD, it ionized the gas mixture along its path.
+The resulting electrons were accelerated toward the positively-charged sense wires, causing further ionization.
+This avalanche effect, in conjunction with the protons from the ionization drifting toward the cathodes, generated a signal that could be measured by the readout electronics. 
+The position and time measurements of these hits were used to reconstruct the track that the particle left behind. 
+The track then attained a helical curvature due to the interaction with the magnetic field.
+The transverse momentum of the track was obtained based on this curvature.
+The resolution of transverse momentum reconstruction obtained with the CTD was $\sigma_{p_T}/p_T = 0.0058 \cdot p_T/\gev \bigoplus 0.0065 \bigoplus 0.0014 /p_T \cdot \gev$ during HERA II period \cite{Foster:1992mj}.
+
+
+% Subsub: MVD
+%\subsubsection{Micro-Vertex Detector and Straw-Tube Tracker}
+
+The Micro-Vertex Detector (MVD) was integrated into the ZEUS detector system during the HERA upgrade period~\cite{Polini:2007sw,Garfagnini:1999ri,Coldewey:2000ad,Koffeman:2000tk,Koffeman:2001bh}.
+The motivation was to improve the heavy particle tagging capabilities of the ZEUS detector by precisely reconstructing the primary and the secondary displacement vertices.
+The MVD was installed close to the interaction point inside the CTD, and divided into the forward (FMVD) and barrel (BMVD) sections.
+The BMVD covered a polar angle of $30 \degree < \theta < 150 \degree$ and consisted of silicon-strip sensors arranged in three layers surrounding the beam pipe as shown in Figure~\ref{ZEUS_MVD}.
+The FMVD consisted of four wheels, each with 14 silicon sensors and extended the polar angle coverage in the forward direction $\theta > 7 \degree$.
+
+\myfigure{figures/zeus_mvd.pdf}{ZEUS_MVD}{Cross section view of the MVD}
+
+
+% Subsub: STT
+Another addition to the ZEUS detector system was the Straw-Tube Tracker (STT)~\cite{Fourletov:2004iu}.
+The aim was to assist the track reconstruction capabilities of the CTD in the forward direction.
+The STT was subdivded into two parts, STT1 and STT2, both constructed with 24 superlayers of sensor wires.
+The former was the smaller of the two and placed closer to the interaction point.
+The STT covered a polar angle of $5 \degree < \theta < 25 \degree$.
+
+
+\subsubsection{Calorimetry}
+% Subsub: CAL
+%\subsubsection{Uranium-scintillator Calorimeter}
+
+The energy of final-state particles was measured by using the Uranium-Scintillator Calorimeter (CAL).
+The CAL was largely divided into three sections, each covering a region around the interaction point to ensure hermeticity.
+The barrel calorimeter (BCAL) covered a polar angle of $36.7 \degree < \theta < 129.1 \degree$, enclosing the CTD in the radial direction.
+The BCAL consisted of three layers with the electromagnetic-calorimeter layer (EMC) in the inner most region and two hadronic-calorimeter layers (HAC1 and HAC2) situated radially outward.
+The EMC layer was subdivided into cells of dimensions $5 \times 20 \cm^2$.
+Four neighboring EMC cells were covered by one $20 \times 20 \cm^2$ HAC cell.
+The forward (FCAL) and rear (RCAL) calorimeters covered a polar angle of $2.2 \degree < \theta < 39.9 \degree$ and $128.1 \degree < \theta < 176.5 \degree$, respectively.
+They were positioned in a way that the combined CAL system fully enclosed the CTD.
+The layout of the FCAL and RCAL were similar to that of the BCAL, except the RCAL only contained one layer of HAC and the EMC cells had dimensions of $10 \times 20 \cm^2$.
+The idea behind this asymmetry is in line with the overall design choice of the ZEUS detector system; there was a lower level of hadronic activity in the backward direction.
+All three sections of the CAL provided a full $2\pi$ azimuthal coverage.
+A schematic layout of the ZEUS CAL system is shown in Figure \ref{ZEUS_CAL}.
+
+\myfigure{figures/zeus_cal.png}{ZEUS_CAL}{Layout of the CAL system}
+
+The calorimeters were comprised of up to 185 layers of a depleted uranium absorber and a plastic scintillator plate with a thickness of $3.3 \mm$ and $2.6 \mm$, respectively.
+When a final-state particle enters the calorimeter, a portion of its energy is deposited at the uranium absorber, producing a shower of secondary particles.
+The scintillator then collected this shower, resulting in light emissions which were guided to and detected by the photomultiplier tubes (PMTs) situated on both sides of the tower.
+The energy and the position of the particle were determined by taking the sum and comparing both PMT responses.
+Extensive measurements were performed under test beam condition and the energy resolution of the CAL was found to be $\sigma(E)/E = 0.18/\sqrt{E/\gev} \bigoplus 0.01$ for electrons, and $\sigma(E)/E = 0.35/\sqrt{E/\gev} \bigoplus 0.02$ for hadrons.
+
+
+
+
+\subsubsection{Luminosity monitoring}
+
+The luminosity collected at the ZEUS detector was determined by measuring the rate of the $ep \rightarrow ep\gamma$ bremsstrahlung reaction.
+The cross section of this process is both sufficiently high ($\sim 300\,\mathrm{mb}$) and well known to a $0.5\,\%$ precision in the Bethe-Heitler theory.
+A lead-scintillator photon calorimeter (PCAL) directly measured the resulting photon~\cite{Andruszkow:1992rz, Andruszkow:2001jy, Derrick:1994dt}.
+The PCAL was positioned along the beam axis at $z = -107\,\mathrm{m}$ and was shielded from synchrotron radiation photons by a pair of carbon filters.
+An additional luminosity monitor, composed of two photon spectrometers and a dipole magnet, (SPEC) was installed at $z = -104\,\mathrm{m}$ during the HERA upgrade period~\cite{Helbich:2005qf}.
+The SPEC measured the electron pairs from the bremsstrahlung photon, which split as they traveled inside the magnetic field of the dipole magnet.
+The use of two independent luminosity monitoring systems allowed for a precise measurement of the collision luminosity by cross-referencing two independent observations, resulting in a fractional systematic uncertainty of the measured luminosity of $\sim 2\,\%$
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Subsection: Trigger
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Trigger and data acquisition}
+\label{ZEUS_trigger}
+
+The electron and proton beams at HERA crossed at the ZEUS interaction point in bunches every $96 \unit{ns}$, equivalent to a bunch-crossing rate of $10.4 \unit{MHz}$.
+With the designed instantaneous luminosity, interesting physics events were expected to occur at a rate $\sim10 \unit{Hz}$, while the expected rate of background events, dominated by beam-gas interactions, were $\sim 100 \unit{kHz}$.
+However, the storage of these events were limited by how fast the ZEUS data acquisition system could write these events to tape for recording, which was $\sim 10 \unit{Hz}$.
+This limitation motivated the development of the ZEUS three-level trigger system, which greatly reduced the rate of background events written to the storage tape.
+
+The first-level trigger (FLT) was a hardware-level trigger with dedicated FLT components for each detector system pipelined to the global FLT box (GFLT)~\cite{Smith:1994nx,Heath:1991rk}.
+The GFLT then made a decision based on a collection of predefined event characteristics with uncalibrated detector information.
+The decision was made within $4.4 \unit{\mu s}$ after the bunch crossing.
+Most of the non-$ep$ collision events including beam-gas events were rejected at this stage and the rate of events considered for recording was brought down to $\sim 1 \unit{kHz}$.
+
+The second-level trigger (SLT) collected the digitized information from the GFLT as well as information from the SLT components~\cite{Allfrey:2007zz}.
+The global SLT (GSLT) received these pipelined data which were then processed by CPUs for primitive track reconstruction.
+The trigger decision at the GSLT was sent to the event builder (EVB) which reconstructed the event with the combined data.
+The SLT reduced the event rate down to $\sim 100 \unit{Hz}$.
+
+The third-level trigger (TLT) made the final trigger decision based on the fully reconstructed event information from the EVB~\cite{Bhadra:1989kz}. 
+The decision making was based on the reconstructed kinematic and topological information, and further reduced the event rate to $\sim 10 \unit{Hz}$.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Data + MC
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Data and event simulation}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Subsection: HERA II data
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\subsection{HERA II data and Monte-Carlo simulation}
+
+The measurement of charm production in CCDIS focuses on the data collected at ZEUS during the HERA II period in order to fully exploit the enhanced particle tagging capabilities.
+During this period, the ZEUS experiment collected $e^{\pm}p$ collisions at a center-of-mass energy of $\sqrt{s} = 318 \gev$, which sum up to integrated luminosities of $173 \pb^{-1}$ and $185 \pb^{-1}$ for $e^{+}p$ and $e^{-}p$ periods, respectively.
+The collisions were unpolarized with an average polarization of $\sim 3\,\%$.
+Table~\ref{hera2 data} summarizes the dataset used in this measurement.
+
+
+\begin{table}[h]
+\caption{\label{hera2 data} Breakdown of HERA II data}
+\begin{center}
+\begin{tabular}{ |c|c|c| } 
+
+\hline
+Year & Collision & Integrated Luminosity ($\mathrm{pb^{-1}}$) \\ 
+\hline
+2003-2004 & $e^{+}p$ & 38 \\ 
+\hline
+2004-2005 & $e^{-}p$ & 133 \\ 
+\hline
+2006 & $e^{-}p$ & 52 \\ 
+\hline
+2006-2007 & $e^{+}p$ & 135 \\ 
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+Monte Carlo (MC) simulations are widely used in collision experiments in order to estimate the event selection efficiency, detector acceptance, and the contribution from known background sources.
+Inclusive CCDIS MC samples were generated to simulate the charm signal and the light-flavor (LF) background.
+The CC events were generated with DJANGOH 1.6~\cite{django}, using the CTEQ5D PDF sets~\cite{Lai:1999wy} including QED and QCD radiative effects at the parton level.
+The ARIADNE 4.12 colour-dipole model~\cite{Lonnblad:1992tz} was used for parton showering.
+The Lund string model was used for hadronization, as implemented in JETSET 7.4.1~\cite{Sjostrand:1993yb}.
+Multiple samples were generated with different thresholds in $Q^2$.
+The specifications of these samples, including the $Q^2$ threshold, $Q^2_\mathrm{min}$, the number of events generated, $N_\mathrm{evt}^\mathrm{gen}$, and the cross section from DJANGOH, $\sigma$, are highlighted in Table~\ref{hera2 mc}.
+
+\begin{table}[h]
+\caption{\label{hera2 mc} Breakdown of MC simulations}
+\begin{center}
+\begin{tabular}{ |c|c|c|c|c| } 
+\hline
+Year & Collision &  $Q^2_\mathrm{min}$ ($\gev^2$) & $\;\;\;\;N_\mathrm{evt}^\mathrm{gen}\;\;\;\;$ & $\;\;\;\;\sigma$ ($\pb$)$\;\;\;\;$ \\ 
+\hline
+					&        		&    10 & $250000$ & $44.9$\\
+					&        		&   100 & $250000$ & $39.6$\\
+2003-2004 	& $e^+p$	&  5000 & $15000$ & $3.28$\\
+					&        		& 10000 & $5000$ & $0.707$\\
+					&        		& 20000 & $5000$ & $0.0643$\\
+\hline
+			&        		&    10 & $250000$ & $79.4$\\
+			&        		&   100 & $250000$ & $73.4$\\
+2005 	& $e^-p$ 	&  5000 & $15000$ & $14.9$\\
+			&        		& 10000 & $5000$ & $5.57$\\
+			&        		& 20000 & $5000$ & $1.18$\\
+\hline
+			&        		&    10 & $250000$ & $79.4$\\
+			&        		&   100 & $250000$ & $73.4$\\
+2006 	& $e^-p$	&  5000 & $15000$ & $14.9$\\
+			&        		& 10000 & $5000$ & $5.57$\\
+			&        		& 20000 & $5000$ & $1.18$\\
+\hline
+					&        		&    10 & $250000$ & $44.9$\\
+					&        		&   100 & $250000$ & $39.6$\\
+2006-2007	& $e^+p$	&  5000 & $15000$ & $3.28$\\
+					&        		& 10000 & $5000$ & $0.706$\\
+					&        		& 20000 & $5000$ & $0.0643$\\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+Each MC event was initially reweighted by a reweighting factor $\mathcal{R}$ based on its $Q^2$ value as follows,
+
+\begin{equation}
+\mathcal{R} = \frac{\mathcal{L}^\mathrm{data}}{\sum_i \mathcal{L}^\mathrm{MC}_i},
+\end{equation}
+
+\noindent
+where $\mathcal{L}^\mathrm{data}$ and $\mathcal{L}^\mathrm{data}$ denote the integrated luminosity of data and MC sample, respectively.
+The index $i$ runs over the MC samples whose $Q^2_\mathrm{min}$ is less than $Q^2$ of the event.
+An additional reweighting process was performed in order to correct the higher vertexing efficiency in MC, as detailed in Section~\ref{zeus_secvtx_selection}.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Event reconstruction
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Event reconstruction}
+
+
+\subsection{Kinematics reconstruction}
+\label{ZEUS_kinematics}
+
+The kinematics of DIS is described with the kinematic quantities $x_{Bj}$, $y$, and $Q^2$ as discussed in Section~\ref{dis}.
+In an experimental environment, these quantities are obtained from the measurements from the detector and quantified with a non-zero resolution.
+The precision of the reconstruction varies as a function of these kinematic variables whose exact expression depends on the choice of reconstruction method.
+
+\myfigure{figures/kinematics_dis.png}{KINEMATICS DIS}{Definitions of the measurement quantities in DIS}
+
+Figure~\ref{KINEMATICS DIS} defines the quantities measured in an $ep$ collision;
+$E_e'$ and $F$ represent the energies of the final electron and the struck quark, respectively;
+$\theta$ and $\gamma$ represent the polar angles of the final electron and the struck quark, respectively.
+Any combination of two among the four quantities, in conjunction with the energies of the incoming electron $E_e$ and proton $E_p$, can be used to reconstruct the kinematic variables of DIS~\cite{Bentvelsen:1992fu}.
+Therefore, six unique approaches are available in DIS with unique limitations in the quality of reconstruction.
+Three particular choices listed below are most popularly adopted in DIS analyses: 
+ \\
+ \\
+\textbf{Electron method (EL)}
+\begin{align*}
+y_{EL}      & = 1 - \frac{E_e'(1-\cos \theta)}{2E_e}\,, \\
+Q^2_{EL} & =  2 E_e E_e' (1 + cos \theta)    \,, \\
+x_{EL}      & = \frac{Q^2_{EL}}{sy_{EL}}\,,
+\end{align*}
+\\
+\\
+\textbf{Double-angle method (DA)}
+\begin{align*}
+y_{DA}      & = \frac{\sin \theta (1 - \cos \gamma)}{\sin \theta + \sin \gamma - \sin (\theta + \gamma)}	\,,\\
+Q^2_{DA} & = 4 E_e^2 \frac{\sin \gamma (1 + \cos \theta)}{\sin \theta + \sin \gamma - \sin (\theta + \gamma)}	\,,\\
+x_{DA}      & = \frac{Q^2_{DA}}{sy_{DA}}\,,
+\end{align*}
+\\
+\\
+\textbf{Jacquet-Blondel method (JB)}
+\begin{align*}
+y_{JB}      & = \frac{ \Sigma_h (E - p_z)_h }{ 2 E_e }  \,, \\
+Q^2_{JB} & = \frac{ (\Sigma_h p_{x,h})^2 + (\Sigma_h p_{y,h})^2 }{1 - y_{JB}}   \,, \\
+x_{JB}      & = \frac{Q^2_{JB}}{sy_{JB}}\,,
+\end{align*}
+where $s$ represents the center-of-mass energy of the collision and the index $h$ runs over all final-state hadronic system.
+In a CCDIS reaction, the outgoing electron information is lost due to the final-state neutrino that escapes the detector. Hence, the Jacquet-Blondel method~\cite{Amaldi:1979qp} is the only possible reconstruction method in CCDIS experiments.
+
+
+
+%\myfigure{figures/jb_resolution.pdf}{JB RESOLUTION}{Resolution of the Jacquet-Blondel method}
+\myfigureW{figures/jb_resolution.pdf}{JB RESOLUTION}{Resolution of the Jacquet-Blondel method}{1.0}
+
+
+Illustrated in Figure~\ref{JB RESOLUTION} is the error propagation of the Jacquet-Blondel method with a fixed resolution in $F$ and $\eta$ $(= - \ln[\tan(\gamma/2)])$.
+While the quality of the $y$ reconstruction is well-behaved in both the $y$ and $Q^2$ variations, the $Q^2$ is poorly reconstructed in the high $y$ and low $Q^2$ regimes.
+Due to this limitation in the kinematic reconstruction of the Jacquet-Blondel method, constraints on the kinematic phase space are required in CCDIS studies, e.g., $y_{JB} < 0.9$ and $Q^2_{JB} > 200 \unit{GeV}^2$ in the present measurement.
+At ZEUS, the reconstruction of the kinematic variables using the Jacquet-Blondel method is handled by a software package CorAndCut~\cite{CorAndCut}.
+
+
+
+
+
+\subsection{Track reconstruction}
+
+The trajectories of the charged particles, or tracks, were reconstructed based the information obtained from the subdetectors discussed in Section~\ref{zeus tracking system}.
+First, a group of hits in the outermost layer of the CTD, for the tracks in the barrel region, and the STT, for the forward region, were chosen as the track seed.
+The hits in the inner layers were then tagged to the track seed to form track candidates.
+An artificial hit at the beam spot was added to guide the hit search.
+These steps were performed in the VCTRAK package~\cite{vctrak1,vctrak2}.
+Further refinement of the track reconstruction was performed based on the Kalman filter algorithm~\cite{kalman1,kalman2}, which fit the track candidates to a helix parameterization, providing an optimal estimate of the track near the interaction point. 
+
+\subsection{Jet reconstruction}
+A jet is a set of particles sprayed in a narrow cone in a high-$Q^2$ collision, which arises from the hadronization of the final-state particles (quark or gluon) originating from the hard scattering.
+At ZEUS, jets were reconstructed from energy flow objects (EFOs)\footnote{EFOs are also referred to as ZEUS Unidentified Flying Objects (ZUFOs) in ZEUS publications.}~\cite{efo}.
+The ZEUS tracking system used the curvature of the outgoing particle emerging from interaction with a uniform magnetic field to determine the momentum of the track, and thus, the resolution of the track momentum reconstruction scaled as $\propto p_T$.
+The resolution of energy measurement, on the other hand, scaled as $\propto 1/\sqrt{E}$.
+An EFO combines the information from calorimetry and tracking, corrected for energy loss in the detector material, in order to produce a precise measurement of the particle energy.
+Momentum measurements from tracking is only available for charged particles, and thus, only the calorimetry information was used for neutral particles.
+
+These EFOs were recursively combined using the $k_T$ clustering algorithm~\cite{Ellis:1993tq} in the longitudinally invariant mode~\cite{Catani:1992zp,Catani:1993hr}.
+Here, the final state of the collision is represented as a collection of protojets, which are initially populated with the EFOs with a four-momenta $p_i^{\mu}$.
+A distance parameter $d_i$ is assigned to each protojet
+
+\begin{equation}
+d_i = E_{T,i}^2
+\end{equation}
+\\
+\noindent
+where $E_{T,i}$ is the transverse energy of the protojet.
+For each pair of protojets with momenta $(p_m, p_n)$, the distance parameter $d_{mn}$ is defined as
+
+\begin{equation}
+d_{mn} = \min(E_{T,m}^2, E_{T,n}^2) [(\eta_m - \eta_n)^2 + (\phi_m - \phi_n)^2] / R\,.
+\end{equation}
+\\
+\noindent
+The radius parameter $R$ is a choice of restriction for the jet cone.
+If the minimum distance parameter comes from a pair $(m, n)$, the component protojets are removed from the list and a new protojet with a four-momenta $p_{mn} = p_m + p_n$ is introduced.
+This combination process is repeated until the minimum distance parameter no longer comes from a protojet pair.
+The final list of protojets are collected as jets.
+
+This four-momenta recombination scheme used here is often referred to as $E$-recombination scheme and produces massive jets whose four-momenta are the sum of the four-momenta of the clustered object.
+The reconstructed jets with the transverse energy less than $2.5 GeV$, pseudorapidity outside $-2.5 < \eta < 2.5$, or identified scattered electron were not considered further.
+
+\subsection{Vertex reconstruction}
+\label{zeus_vertex_reconstruction}
+
+
+A vertex is a point of interaction at the hard scattering (primary) or the subsequent particle decay (secondary).
+Reconstruction of the vertices at ZEUS was handled by VCTRACK package~\cite{vctrak1,vctrak2}.
+First, a loose restriction was applied that the primary vertices should be in close proximity to the beam line. tracks were combined in pairs to a common vertex if they were consistent with the soft restriction.
+A $\chi^2$-fit was performed to narrow down the list of candidates.
+Finally, these measurements were further refined based on the Deterministic Annealing Filter (DAF) algorithm~\cite{PhysRevLett.65.945, 726788, DIDIERJEAN2010188}.
+Instead of a selection based on fixed $\chi^2$ cut, the DAF algorithm uses an iterative procedure with a soft weight expressed as a function of $\chi^2$ and an arbitrary parameter $T$, or temperature.
+
+\begin{equation}
+w(\chi^2, T) = \frac{1}{1 + \exp(\frac{\chi^2 - \chi^2_\mathrm{cut}}{2T})}
+\end{equation}
+\\
+\noindent
+At $T = 0$, this weight function becomes a step function whose weight is one only when $\chi^2 > \chi^2_\mathrm{cut}$ and the algorithm mimics a fixed $\chi^2$ cut around $\chi^2_\mathrm{cut}$.
+In the first iteration, the $\chi^2$ value obtained from VCTRACK package was used with a large $T$.
+A $\chi^2$-fit was performed again with each track weighted by the output of the function.
+This process was repeated recursively with the updated $\chi^2$ value and smaller $T$. 
+The output of the algorithm includes the vertex position and error matrix as well as the hadronic invariant mass, $M_\mathrm{secvtx}$, of the charged tracks associated with the reconstructed vertex.
+The charged pion mass was assumed for all tracks for the mass calculation.
+This algorithm was also used to reconstruct secondary interaction vertices, not considering tracks that were matched to the primary vertex.
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Event selection
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Event selection}
+
+
+\subsection{Online selection}
+
+CCDIS events were selected first by using the ZEUS online three-level trigger system as detailed in Section~\ref{ZEUS_trigger}.
+
+The FLT tags used for CCDIS selection largely relied on coarse calorimeter and tracking information.
+The selection criteria at this stage were based on the energy, transverse energy and missing transverse momentum measured in the calorimeter.
+In general more relaxed thresholds were applied if an event consisted of CTD tracks in coincidence with the interaction vertex.
+The specific FLT tags used in this thesis are shown below:
+
+\begin{itemize}
+\item
+FLT 39 OR 40 OR 41 OR 44 OR 60 (OR 63).
+\end{itemize}
+
+
+At the second stage, more precise calorimetry and tracking information was available and extensively used to reject background events; the timing information was used to reject events with poor bunch-crossing timing; the topology of the energy deposits to reject background contributions; a tighter cut on missing transverse momentum.
+
+\begin{itemize}
+\item
+SLT EXO4
+\end{itemize}
+
+
+At the third level, fully reconstructed tracks and vertices were used to reject events with a vertex inconsistent with an $ep$ interaction.
+Additional selection based on calorimeter quantities and reconstructed tracks was used to reject events arising from beam-gas interaction.
+
+\begin{itemize}
+\item
+TLT EXO2 EXO6
+\end{itemize}
+
+
+\subsection{DIS selection}
+
+Further offline selections on the triggered events were used to reject remaining background contributions.
+The exact requirements are listed below:
+
+\begin{itemize}
+\item
+Events were required to satisfy $Q^2_{\mathrm{JB}} > 200 \gev^2$ and $y_\mathrm{JB} < 0.9$.
+These requirements restricted the event sample to a region where the resolution of the kinematic quantities is good and the background is small as discussed in Section~\ref{ZEUS_kinematics}.
+
+\item
+A signature characteristic of CCDIS events is a large missing transverse momentum $p_\mathrm{T,miss}$ arising from the undetected final-state neutrino. Events were required to have $p_\mathrm{T,miss} > 12 \gev$. In addition, the missing transverse momentum excluding the calorimeter cells adjacent to the forward beam hole, $p'_\mathrm{T,miss}$, was required to exceed $10 \gev$.
+
+
+
+
+
+\item
+Events were required to have vertex position consistent with the $ep$ interaction point $|z_\mathrm{vtx}| < 30 cm$.
+This requirement strongly suppressed non-$ep$ backgrounds.
+
+
+\item
+An azimuthally collimated energy flow was acheived by requiring events with $p_\mathrm{T,miss} < 20 GeV$, to have the ratio of the parallel, $V_\mathrm{P}$, and antiparallel, $V_\mathrm{AP}$, components of hadronic transverse momentum $V_\mathrm{AP} / V_\mathrm{P}$ lower than $0.25$; for all other events, $V_\mathrm{AP} / V_\mathrm{P} < 0.35$ was required.
+Also, the azimuthal-angle difference, $\Delta \phi$, between the missing transverse momentum measured with the tracking system and the calorimetry measurement was required to be $\Delta \phi < 90 \degree$.
+This selection ensured rejection of photoproduction and di-leptons.
+
+
+\item
+For fully described NCDIS events, $\delta = \sum_i (E - p_\mathrm{z})_i$ peaks at $2E_e = 55 \gev$.
+In order to reject NCDIS events with a high $p_\mathrm{T,miss}$ due to poorly measured electron or hadronic jet, events were required to have $\delta < 30 \gev$.
+For events with $\delta > 30 \gev$, a search for electron candidate was performed using isolated electromagnetic clusters in the CAL.
+First, all events with the $\delta$ above the threshold were required to have $p_\mathrm{T,miss} < 30 \gev$.
+Electron cluster candidates within the tracking acceptance region, $15 \degree < \theta < 164 \degree$, were rejected if the ratio of the track momentum and the energy deposit within the cluster, $|p_\mathrm{e}|/E_\mathrm{clust}$, exceeded $0.25$.
+Clusters with $\theta > 164 \degree$ were rejected if their transverse momentum exceeded $2 \gev$.
+
+
+
+\item
+The remaining background contributions that can produce sufficiently high $p_\mathrm{T,miss}$ include interactions between the beams and residual gas in the beam pipe or upstream accelerator components, cosmic rays, and muons in the beam halo.
+Events with a beam-gas interaction have a significant mismatch between the arrival times of energy deposits in the calorimeter and the bunch-crossing time.
+Based on this mismatch, events were rejected if any of the following criteria was not satisfied:
+\\
+
+$
+\begin{array}{rlllll}
+\;\;\;\circ& |t_\mathrm{FCAL}| < 6 \unit{ns} & \mathrm{or} & E_\mathrm{FCAL} < 0.6 \gev & \mathrm{or} & N_\mathrm{FCAL} < 2;\\[5pt]
+\;\;\;\circ& -5 \unit{ns} < t_\mathrm{FCAL} < 4 \unit{ns} & \mathrm{or} & E_\mathrm{FCAL} < 3 \gev & \mathrm{or} & N_\mathrm{FCAL} < 2;\\[3pt]
+\;\;\;\circ& |t_\mathrm{BCAL}| < 6 \unit{ns} & \mathrm{or} & E_\mathrm{BCAL} < 2 \gev & \mathrm{or} & N_\mathrm{BCAL} < 2;\\[5pt]
+\;\;\;\circ& -4 \unit{ns} < t_\mathrm{BCAL} < 5 \unit{ns} & \mathrm{or} & E_\mathrm{BCAL} < 4 \gev & \mathrm{or} & N_\mathrm{BCAL} < 2;\\[3pt]
+\;\;\;\circ& |t_\mathrm{RCAL}| < 6 \unit{ns} & \mathrm{or} & E_\mathrm{RCAL} < 2 \gev & \mathrm{or} & N_\mathrm{RCAL} < 2;\\[5pt]
+\;\;\;\circ& |t_\mathrm{RCAL}| < 5 \unit{ns} & \mathrm{or} & E_\mathrm{RCAL} < 4 \gev & \mathrm{or} & N_\mathrm{RCAL} < 2;\\[5pt]
+\;\;\;\circ& -5 \unit{ns} < t_\mathrm{global} < 4 \unit{ns} & \mathrm{or} & E_\mathrm{global} < 0.6 \gev & \mathrm{or} & N_\mathrm{global} < 2;\\[5pt]
+\;\;\;\circ& -5 \unit{ns} < t_\mathrm{up} < 5 \unit{ns} & \mathrm{or} & E_\mathrm{up} < 3 \gev & \mathrm{or} & N_\mathrm{up} < 2;\\[5pt]
+\;\;\;\circ& -7 \unit{ns} < t_\mathrm{low} < 5 \unit{ns} & \mathrm{or} & E_\mathrm{low} < 4 \gev & \mathrm{or} & N_\mathrm{low} < 2;\\[5pt]
+\;\;\;\circ& -8 \unit{ns} < t_\mathrm{FCAL} - t_\mathrm{RCAL} < 5 \unit{ns} & \mathrm{or} &\textstyle\begin{subarray}{c} E_\mathrm{FCAL} < 2 \gev \\ \mathrm{or}\, E_\mathrm{RCAL} < 2 \gev \end{subarray}& \mathrm{or} &\textstyle\begin{subarray}{c} N_\mathrm{FCAL} < 2 \\ \mathrm{or}\, N_\mathrm{RCAL} < 2 \end{subarray};\\[5pt]
+\;\;\;\circ& -7 \unit{ns} < t_\mathrm{up} - t_\mathrm{low} < 6 \unit{ns} & \mathrm{or} & \textstyle\begin{subarray}{c}E_\mathrm{up} < 3 \gev \\ \mathrm{or}\, E_\mathrm{low} < 3 \gev \end{subarray} & \mathrm{or} &\textstyle\begin{subarray}{c} N_\mathrm{up} < 2\\ \mathrm{or}\, N_\mathrm{low} < 2 \end{subarray}.
+\end{array}
+$
+\\
+\\
+\\
+Here, $t$ represents the calorimeter timing. $E$ and $N$ represent the energy deposit and number of PMTs used for the time average measurement.
+The subscripts denote the calorimeter parts; global for the total CAL; up and low for the maximum and minimum of RCAL, BCAL and FCAL, respectively.
+
+\begin{comment}
+\begin{itemize}
+\item[$\circ$]
+$|t_\mathrm{FCAL}| < 6 \unit{ns}$ or $E_\mathrm{FCAL} <= 0.6 \gev$ or $N_\mathrm{FCAL} < 2$;
+\item[$\circ$]
+$-5 \unit{ns} < t_\mathrm{FCAL} < 4 \unit{ns}$ or $E_\mathrm{FCAL} <= 3 \gev$ or $N_\mathrm{FCAL} < 2$;
+\item[$\circ$]
+$|t_\mathrm{BCAL}| < 6 \unit{ns}$ or $E_\mathrm{BCAL} <= 2 \gev$ or $N_\mathrm{BCAL} < 2$;
+\item[$\circ$]
+$-4 \unit{ns} < t_\mathrm{BCAL} < 5 \unit{ns}$ or $E_\mathrm{BCAL} <= 4 \gev$ or $N_\mathrm{BCAL} < 2$;
+\item[$\circ$]
+$|t_\mathrm{RCAL}| < 6 \unit{ns}$ or $E_\mathrm{RCAL} <= 2 \gev$ or $N_\mathrm{RCAL} < 2$;
+\item[$\circ$]
+$|t_\mathrm{RCAL}| < 5 \unit{ns}$ or $E_\mathrm{RCAL} <= 4 \gev$ or $N_\mathrm{RCAL} < 2$;
+\item[$\circ$]
+$-5 \unit{ns} < t_\mathrm{global} < 4 \unit{ns}$ or $E_\mathrm{global} <= 0.6 \gev$ or $N_\mathrm{global} < 2$;
+\item[$\circ$]
+$-5 \unit{ns} < t_\mathrm{up} < 5 \unit{ns}$ or $E_\mathrm{up} <= 3 \gev$ or $N_\mathrm{up} < 2$;
+\item[$\circ$]
+$-7 \unit{ns} < t_\mathrm{low} < 5 \unit{ns}$ or $E_\mathrm{low} <= 4 \gev$ or $N_\mathrm{low} < 2$;
+\item[$\circ$]
+$-8 \unit{ns} < t_\mathrm{FCAL} - t_\mathrm{RCAL} < 5 \unit{ns}$ or $E_\mathrm{FCAL} <= 2 \gev$ or $E_\mathrm{RCAL} <= 2 \gev$ or $N_\mathrm{FCAL} < 2$ or $N_\mathrm{RCAL} < 2$;
+\item[$\circ$]
+$-7 \unit{ns} < t_\mathrm{up} - t_\mathrm{low} < 6 \unit{ns}$ or $E_\mathrm{up} <= 3 \gev$ or$E_\mathrm{low} <= 3 \gev$ or $N_\mathrm{up} < 2$ or $N_\mathrm{low} < 2$
+\end{itemize}
+\end{comment}
+
+
+\item
+A selection cut based on the number of tracks associated with the vertex, $N_\mathrm{vtxtrk}$, and the total number of tracks, $N_\mathrm{trk}$, was used to reject interactions with the residual gas as these events have a large number of tracks not associated with the interaction vertex.
+The exact requirement was $N_\mathrm{vtxtrk} > 0.125 \cdot (N_\mathrm{trk} - 20)$.
+
+
+\item
+The remaining cosmic rays and muons were removed by requiring the number of hits in the calorimeter cells $N_\mathrm{cell} > 40$ and comparing the fraction of energy deposited in the EMC and HAC.
+
+\begin{itemize}
+\item[$\circ$]
+Events with energy deposited in the RCAL, $E_\mathrm{RCAL} > 2 \gev$, were rejected if $E_\mathrm{RHAC} / E_\mathrm{RCAL} > 0.5$;
+\item[$\circ$]
+Events with energy in the BCAL, $E_\mathrm{BCAL} > 2 \gev$, were rejected if\\ $E_\mathrm{BHAC} / E_\mathrm{BCAL} > 0.85$, $E_\mathrm{BHAC1}/E_\mathrm{BCAL} > 0.7$ or $E_\mathrm{BHAC2}/E_\mathrm{BCAL} > 0.4$;
+\item[$\circ$]
+Events with energy in the FCAL, $E_\mathrm{FCAL} > 2 \gev$, were rejected if\\ $E_\mathrm{FHAC}/E_\mathrm{FCAL} < 0.1$, $E_\mathrm{FHAC}/E_\mathrm{FCAL} > 0.85$, $E_\mathrm{FHAC1} /E_\mathrm{FCAL} > 0.7$ or $E_\mathrm{FHAC2} /E_\mathrm{FCAL} > 0.6$.
+\end{itemize}
+
+\end{itemize}
+
+A total of 4093 events in $e^{+}p$ data and 8895 in $e^{-}p$ data passed these selection criteria.
+Comparisons of data and MC at the event-level selection stage are shown in Figures~\ref{zeus_evt_pos} and~\ref{zeus_evt_neg} for $e^{+}p$ and $e^{-}p$, respectively.
+The MC distribution is consistent with the data in both the $e^{+}p$ and $e^{-}p$ periods.
+From MC studies, the charm contribution to the CC events is expected to be about $25\%$ in the $e^{+}p$ periods and $12\%$ in the $e^{-}p$ periods in relative terms, and similar for both periods in terms of numbers of events.
+
+\begin{figure}[p]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_pos1.png}}
+\label{zeus_evt_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_pos2.png}}
+\label{zeus_evt_pos_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_pos3.png}}
+\label{zeus_evt_pos_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_pos4.png}}
+\label{zeus_evt_pos_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_evt_pos}
+\vfill
+\end{figure}
+
+
+\begin{figure}[p]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_neg1.png}}
+\label{zeus_evt_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{2.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_neg2.png}}
+\label{zeus_evt_neg_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{6.0cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_neg3.png}}
+\label{zeus_evt_neg_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{2.5cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_evt_neg4.png}}
+\label{zeus_evt_neg_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{-}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_evt_neg}
+\vfill
+\end{figure}
+
+
+\pagebreak
+
+
+
+
+
+
+
+
+\subsection{Charm extraction}
+\label{zeus_charm_extraction}
+
+In the MC study, the chosen CCDIS events were fully described as a combination of processes that produced light-flavors (LF), charm, and beauty quarks\footnote{the beauty quark contributions are neglected in Figures~\ref{zeus_evt_pos} and~\ref{zeus_evt_neg} as their contribution amounted to less than $1\,\%$}.
+We refer to the combined contribution of the LF producing processes as LF background.
+As seen in Figures~\ref{zeus_evt_pos} and~\ref{zeus_evt_neg}, the production rate of the LF background is much higher than that of charm quarks, and thus, one needs a tagging method to separate charm signal from the LF background.
+
+Several techniques have been adopted to tag charm quarks in NCDIS studies at ZEUS~\cite{Abramowicz:2014zub,Breitweg:1999ad,Chekanov:2003rb,Abramowicz:2013qxa,Chekanov:2008yd,Abt:2013uha,Chekanov:2009kj}:
+
+\begin{itemize}
+\item Reconstruction of $D^{*\pm}$~\cite{Breitweg:1999ad,Chekanov:2003rb,Abramowicz:2013qxa};
+
+The decay channel $D^{*\pm} \rightarrow D^0\pi^\pm_s \rightarrow K \pi^\pm \pi^\pm_s \;/\; K \pi^\pm\pi^\mp\pi^\pm \pi^\pm_s$, also referred to as the \textit{golden channel}, provides a clean identification of charm signal.
+Typically, the mass of $D^0$ meson is reconstructed from kaon and two or four pion tracks and a small mass window is imposed around the known value of $D^0$ mass $(\approx 1.86 \gev)$ in order to narrow down the list of candidates.
+Finally, an additional selection based on the reconstructed mass, $\Delta M \equiv M_{K\pi\pi_s} - M_{K\pi}$, is performed.
+The background is identified from the candidates outside these mass windows.
+This method has been tested in CCDIS with HERA I data in~\cite{Wang:2006zzj}.
+With an integrated luminosity of $110 \pb^{-1}$ and within a kinematic region of $Q^2 > 200 \gev^2$ and $y < 0.9$, a $D^*$ production cross section, visible to the ZEUS detector, was found to be $\sigma^{D^*}_\mathrm{vis} = 12.8 \pm 4.0 \,\mathrm{(stat.)}\;^{+4.7} _{-1.5} \,\mathrm{(syst.)} \pb.$
+
+
+
+
+\item Reconstruction of $D^0/D^{\pm}$~\cite{Chekanov:2008yd,Abt:2013uha};
+
+Similar to the $D^{*\pm}$ reconstruction method, $D^{0}$ and $D^{\pm}$ mesons can be reconstructed by combining kaon and pion tracks.
+Unlike the $D^{*\pm}$, however, the lack of slow pion information causes worse signal-to-background ratio.
+This is tackled by using the lifetime information of the charm mesons.
+
+
+
+
+\item Tagging by semi-leptonic decay into muons~\cite{Chekanov:2009kj};
+
+This method makes an extensive use of the muon chambers installed in the ZEUS detector system~\cite{ZEUS:1993aa,Abbiendi:1993mi}.
+Selections are applied based on the muon transverse momentum, missing transverse momentum parallel to the direction of the corresponding muon track, and the distance of the closest approach of the muon to the interaction point.
+
+
+
+\item Lifetime-based background suppression~\cite{Abramowicz:2014zub}.
+
+Hadrons that contain heavy flavors, such as charm quarks, typically have a long lifetime and leave a displaced decay vertex (secondary vertex) as they decay through weak processes.
+This is in contrast with LF processes in which the hadrons rise promptly after the hard scattering.
+As a result, the distance between the primary interaction vertex and the secondary vertex, or the decay length, is measurably large for HF processes, whereas it is close to zero for LF processes.
+Furthermore, the decay length is smeared by the finite resolution of the vertex detectors.
+In the end, the decay length distribution of LF processes is symmetric in a way that there are an approximately equal number of secondary vertices with a positive decay length compared to the number of vertices with a negative decay length (shown in Figure~\ref{lifetime_method}).
+On the other hand, one may expect to see an asymmetry in the decay length distribution from HF processes.
+
+\myfigure{figures/lifetime_method.png}{lifetime_method}{Secondary vertex with positive (left) and negative (right) decay length}
+
+Charm quarks can therefore be tagged by using the decay length of reconstructed secondary vertices as a distinguishing variable based on the lifetime information.
+This technique does not suffer reduced statistics from low branching ratios of particular decay modes or systematic uncertainties coming from them.
+
+\end{itemize}
+
+In this thesis, the lifetime-based tagging method was used in order to fully benefit from the increased statistics.
+Secondary vertices were reconstructed when a jet was associated with two or more tracks as detailed in Section~\ref{zeus_vertex_reconstruction}\footnote{In the final selection, a more restrictive cut was applied on the number of tracks used to reconstruct secondary vertices, $N_\mathrm{secvtx}^\mathrm{trk} \geq 3$.}.
+The 2D decay length in the $xy$-plane, $L_{xy}$, was obtained from the reconstructed secondary vertices, and the distribution in $L_{xy} < 0$ was subtracted from the distribution on the other side $L_{xy} > 0$ in order to suppress the LF background contribution.
+In the following three sections are discussed the selection criteria for tracks, jets, and secondary vertices in the chosen CCDIS events.
+
+
+
+
+
+
+\subsection{Track selection}
+
+A search for secondary vertices began with identifying "well-behaved" tracks.
+These are tracks with a good fit quality and impact parameter resolution which ensures the optimal resolution of associated secondary vertices.
+They were required to have a high transverse momentum $p^\mathrm{trk}_\mathrm{T}$, and a threshold was applied on the number of hits in the tracking system ($N^\mathrm{trk}_\mathrm{MVD}$, $N^\mathrm{trk}_\mathrm{CTD}$, and $N^\mathrm{trk}_\mathrm{STT}$ for the number of hits in the MVD, CTD, and STT, respectively) to reduce the amount of multiple scattering and ensure a good spatial resolution:
+
+\begin{itemize}
+\item
+$p^\mathrm{trk}_\mathrm{T} > 0.5 \gev$;
+
+\item
+$N^\mathrm{trk}_\mathrm{MVD} \geq 4$;
+
+\item
+$N^\mathrm{trk}_\mathrm{CTD} \geq 3 \;\mathrm{or}\; N^\mathrm{trk}_\mathrm{STT} \geq 1$;
+
+\item
+$\sqrt{\Delta \eta^2 + \Delta \phi^2} < 1$
+\end{itemize}
+
+\noindent
+where $\Delta \eta = \eta^\mathrm{jet} - \eta^\mathrm{trk}$ and $\Delta \phi = \phi^\mathrm{jet} - \phi^\mathrm{trk}$, i.e. the radius of jet cone $R (\equiv \sqrt{\Delta \eta^2 + \Delta \phi^2})$ was set at 1.
+
+
+
+
+
+
+
+\subsection{Jet selection}
+
+Motivated by the large mass of charm $\sim 1.5 \gev$, jets were required to have a sufficiently high transverse energy $E^\mathrm{jet}_\mathrm{T}$.
+The selection criteria listed below constrained the kinematic phase-space region of this thesis, along with the kinematic selection criteria at the event-level selection stage:
+
+\begin{itemize}
+\item
+$E^\mathrm{jet}_\mathrm{T} > 5 \gev$;
+
+\item
+$-2.5 < \eta^\mathrm{jet} < 2.0 (1.5)$.
+\end{itemize}
+
+A tighter restriction on $\eta^\mathrm{jet}$ was imposed in the sample taken in 2005 as the tracking efficiency and resolution in the forward region $\eta^\mathrm{jet} > 1.5$ suffered as the STT was turned off during this time.
+
+
+
+
+
+\subsection{Secondary vertex selection}
+\label{zeus_secvtx_selection}
+
+Secondary vertices were reconstructed when there were more than two tracks satisfying the selection criteria associated with a jet within the chosen kinematic region.
+The Deterministic Annealing Filter (DAF) algorithm (See Section~\ref{zeus_vertex_reconstruction}) was used to reconstruct the mass and position of the secondary vertices.
+The algorithm also provided the $\chi^2$ of the fit.
+The selection criteria for secondary vertices were as follows:
+
+\begin{itemize}
+\item
+$N^\mathrm{trk}_\mathrm{secvtx} \geq 3$,
+
+\item
+$\chi^2 / N_\mathrm{dof} < 6$,
+
+\item
+$|z_\mathrm{secvtx}| < 30 \unit{cm}$,
+
+\item
+$M_\mathrm{secvtx} < 6 \gev$,
+
+\item
+$\sqrt{\Delta x^2 + \Delta y^2} < 1 \unit{cm}$,
+\end{itemize}
+
+\noindent
+where $N^\mathrm{trk}_\mathrm{secvtx}$ refers to the number of tracks used to reconstruct the vertex, $\chi^2 / N_\mathrm{dof}$ is the goodness of the vertex fitting, $|z_\mathrm{secvtx}|$ is the $Z$-coordinate of the secondary vertex, and $\Delta x$ and $\Delta y$ are the X- and Y-displacement of the secondary vertex from the primary interaction vertex.
+These criteria ensure a good fit quality and high acceptance of the CTD and MVD for tracks used to reconstruct the vertices.
+The requirement on the track multiplicity was implemented in order to reduce the number of background vertices.
+
+
+
+
+Due to the difference in the tracking efficiency between data and the MC samples, a greater number of secondary vertices were found in the MC events, as shown in Figures~\ref{zeus_scale_pos} and~\ref{zeus_scale_neg}. 
+In order to correct this discrepancy, a reweighting factor $\mathcal{R}_\mathrm{secvtx}$ was calculated from the ratio of the number of secondary vertex between data and MC,
+
+\begin{equation}
+\mathcal{R}_\mathrm{secvtx} = \frac{N^\mathrm{CC,data}_\mathrm{secvtx}}{N^\mathrm{CC,MC}_\mathrm{secvtx}},
+\end{equation}
+
+\noindent
+where $N^\mathrm{CC,data}_\mathrm{secvtx}$ and $N^\mathrm{CC,MC}_\mathrm{secvtx}$ represent the number of CCDIS event with at least one secondary vertex found in data and MC, respectively.
+
+The $\mathcal{R}_\mathrm{secvtx}$ factor was obtained individually for each MC sample, as summarized in Table~\ref{hera2 secvtx scale}.
+This reweighting was performed on the MC secondary vertex, and the associated track and jet distributions in a uniform matter to all CCDIS subprocess,
+i.e., it was assumed that the MC tracking efficiency does not discriminate charm-producing processes from LF-producing processes.
+This assumption was tested by performing this reweighting to the LF background contribution only, and the change in the charm signal after the signal extraction procedure was recorded as a systematic uncertainty.
+A good data-MC agreement was reestablished after the reweighting.
+~\Cref{zeus_trk_pos,zeus_trk_neg,zeus_jet_pos,zeus_jet_neg,zeus_vtx_pos,zeus_vtx_neg} illustrate distributions from the chosen secondary vertices, and the associated tracks and jets after the reweighting.
+
+
+
+
+\begin{table}[h]
+\caption{\label{hera2 secvtx scale} Secondary vertex reweighting factors obtained from the MC simulation}
+\begin{center}
+\begin{tabular}{ |c|c|c| } 
+\hline
+Year & Collision & $\mathcal{R}_\mathrm{secvtx}$ \\ 
+\hline
+2003-2004 & $e^+p$ & $0.82$\\
+2005 & $e^-p$ & $0.91$\\
+2006 & $e^-p$ & $0.81$\\
+2006-2007 & $e^+p$ & $0.91$\\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+\begin{figure}
+\vfill
+\begin{subfigure}{0.5\textwidth}
+%\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_unscaled_pos.pdf}}
+\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_unscaled_pos.pdf}
+\label{zeus_scale_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+%\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_pos.pdf}}
+\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_pos.pdf}
+\label{zeus_scale_pos_2}
+\end{subfigure}
+
+\caption{
+asd
+}
+\label{zeus_scale_pos}
+\vfill
+\end{figure}
+
+
+
+
+\begin{figure}
+\vfill
+\begin{subfigure}{0.5\textwidth}
+%\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_unscaled_neg.pdf}}
+\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_unscaled_neg.pdf}
+\label{zeus_scale_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+%\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_neg.pdf}}
+\includegraphics[width=8cm,height=8cm]{figures/zeus_zsecvtx_neg.pdf}
+\label{zeus_scale_neg_2}
+\end{subfigure}
+
+\caption{
+asd
+}
+\label{zeus_scale_neg}
+\vfill
+\end{figure}
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Track
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_pos1.png}}
+\label{zeus_trk_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_pos2.png}}
+\label{zeus_trk_pos_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_pos3.png}}
+\label{zeus_trk_pos_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_pos4.png}}
+\label{zeus_trk_pos_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_trk_pos}
+\vfill
+\end{figure}
+
+
+
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_neg1.png}}
+\label{zeus_trk_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_neg2.png}}
+\label{zeus_trk_neg_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_neg3.png}}
+\label{zeus_trk_neg_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_trk_neg4.png}}
+\label{zeus_trk_neg_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_trk_neg}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Jet
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_pos1.png}}
+\label{zeus_jet_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_pos2.png}}
+\label{zeus_jet_pos_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_pos3.png}}
+\label{zeus_jet_pos_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_pos4.png}}
+\label{zeus_jet_pos_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_jet_pos}
+\vfill
+\end{figure}
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_neg1.png}}
+\label{zeus_jet_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_neg2.png}}
+\label{zeus_jet_neg_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_neg3.png}}
+\label{zeus_jet_neg_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_jet_neg4.png}}
+\label{zeus_jet_neg_4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_jet_neg}
+\vfill
+\end{figure}
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Vertex
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_pos1.png}}
+\label{zeus_vtx_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_pos2.png}}
+\label{zeus_vtx_pos_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_pos3.png}}
+\label{zeus_vtx_pos_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_pos4.png}}
+\label{zeus_vtx_pos_4}
+\end{subfigure}
+
+\caption{
+asd
+}
+\label{zeus_vtx_pos}
+\vfill
+\end{figure}
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_neg1.png}}
+\label{zeus_vtx_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_neg2.png}}
+\label{zeus_vtx_neg_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_neg3.png}}
+\label{zeus_vtx_neg_3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_vtx_neg4.png}}
+\label{zeus_vtx_neg_4}
+\end{subfigure}
+
+\caption{
+asd
+}
+\label{zeus_vtx_neg}
+\vfill
+\end{figure}
+
+
+
+
+
+\pagebreak
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_pos1.png}}
+\label{zeus_signal_pos_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_pos2.png}}
+\label{zeus_signal_pos_2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_neg1.png}}
+\label{zeus_signal_neg_1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_neg2.png}}
+\label{zeus_signal_neg_2}
+\end{subfigure}
+
+\caption{
+ss
+}
+\label{zeus_signal}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+
+\clearpage
+
+
+
+
+\subsection{Signal extraction}
+
+The transverse decay length of the selected secondary vertices was projected onto the jet axis.
+Due to the finite resolution of the MVD and the prompt production of LF particles, the distributions of the 2D decay length ($L_{xy}$) for LF jets were symmetric.
+In contrast, the distributions for HF jets including jets arising from charm decay were asymmetric.
+The uncertainty of the decay length, $\delta_{L_{xy}}$, were calculated based on both the output of the DAF algorithm and the beam spot size of the primary vertex.
+The latter was included as the primary vertex position in a CCDIS is poorly known in comparison to the NCDIS counter part due to the missing final-state leptonic information.
+\Cref{zeus_signal} illustrate the decay length and the corresponding uncertainty distributions.
+A very small contribution from beauty is also shown;
+this is treated as background.
+Ultimately, the decay-length significance, $S$, were obtained by taking the ratio of the decay length and its uncertainty ($L_{xy} / \delta_{L_{xy}}$), which attained the same symmetricity, as shown in~\Cref{zeus_signal2}.
+The LF background were then suppressed by mirroring the distribution below $S = 0$ on to the one above, and subtracting the negative side from the positive.
+
+
+\begin{figure}[h!]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal2_pos.png}}
+\label{zeus_signal2_pos}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal2_neg.png}}
+\label{zeus_signal2_neg}
+\end{subfigure}
+
+\caption{
+ss
+}
+\label{zeus_signal2}
+\vfill
+\end{figure}
+
+
+In the subtracted distributions $L_{+,xy} - L_{-,xy}$ and $S_{+} - S_{-}$, the statistical uncertainty in the region around zero was dominated by the contribution from the LF production, resulting in a large statistical uncertainty relative to the small charm content.
+To optimize the precision of the extracted signal, the dependence of charm yield and the statistical uncertainty after the subtraction were plotted as a function of the subtracted decay-length as shown in~\Cref{zeus_signal_cut} (a).
+The statistical uncertainty in MC was rescaled to match the data luminosity.
+Since a good data-MC agreement was verified at this stage, the MC was used to identify the optimal selection cut on the decay-length significance.
+As seen in~\Cref{zeus_signal_cut} (b), the optimal value of threshold $S_\mathrm{cut}$ that minimizes the relative charm resolution ($\delta_N / N$, where $\delta_N$ is the statistical uncertainty of the signal and $N$ is the charm yield), was found at $S_\mathrm{cut} = 2$.
+Thus, an additional requirement was applied on the secondaray vertices,
+
+\begin{itemize}
+\item
+$|S| > 2$.
+\end{itemize}
+
+\noindent
+This study was only conducted with the data and MC from the $e^+p$ period.
+~\Cref{zeus_signal_sub} illustrate the resulting subtracted distributions.
+
+
+
+\begin{figure}[h!]
+\centering
+\vfill
+\begin{subfigure}{0.4\textwidth}
+\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=6cm,height=6cm]{figures/zeus_signal_cut1.png}}
+\includegraphics[width=6cm,height=6cm]{figures/zeus_signal_cut1.png}
+\label{zeus_signal_cut1}
+\end{subfigure}
+\begin{subfigure}{0.4\textwidth}
+\phantomcaption
+%\stackinset{l}{1.7cm}{b}{6.3cm}
+%{(\thesubfigure)}{\includegraphics[width=6cm,height=6cm]{figures/zeus_signal_cut2.png}}
+\includegraphics[width=6cm,height=6cm]{figures/zeus_signal_cut2.png}
+\label{zeus_signal_cut2}
+\end{subfigure}
+\caption{
+asd
+}
+\label{zeus_signal_cut}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+\Cref{hera2 signal} summarizes the result of the background suppression.
+A good charm isolation was estimated by the MC for both $e^+p$ and $e^-p$ periods.
+A systematic uncertainty was assigned for the remaining background by artificially varying their contribution (See Section~\Cref{zeus_systematics}). 
+
+A drawback of the lifetime-based HF-tagging is that the resulting signal can turn out to be negative under a large statistical uncertainty.
+This leads to an unphysical result of a negative content of the tagged particle in the proton.
+Such behavior occurs with the $e^-p$ data set, having a negative signal with $96 \%$ charm fraction. 
+In this thesis, this is interpreted as the signal being consistent with zero with a large statistical uncertainty.
+
+
+
+\begin{table}[h!]
+\caption{\label{hera2 signal} Breakdown of signal}
+\begin{center}
+%\begin{tabular}{ |c{2cm}|c{2cm}|c{2cm}|c{2cm}|c{2cm}|c{2cm}| } 
+\newcolumntype{M}{>{\centering\arraybackslash} m{2cm} }
+\begin{tabular}{ |M|M|M|M|M|M| } 
+\hline
+Collision & $N^\mathrm{data}$ & $N^\mathrm{MC}$ & $N^\mathrm{MC}_\mathrm{LF}$ & $N^\mathrm{MC}_\mathrm{charm}$ & $r_\mathrm{c}$\\[5pt]
+\hline
+$e^+p$ & $21 \pm 32.0$ & 21.6 & 0.30 & 21.3 & 0.99\\[5pt]
+$e^-p$ & $-9 \pm 46.5$ & 25.5 & 0.96 & 24.6 & 0.96\\[5pt]
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_sub1.png}}
+\label{zeus_signal_sub1}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_sub2.png}}
+\label{zeus_signal_sub2}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_sub3.png}}
+\label{zeus_signal_sub3}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_signal_sub4.png}}
+\label{zeus_signal_sub4}
+\end{subfigure}
+
+\caption{
+Comparison between data (dots) and MC (histogram) in kinematic variables (a) $Q^{2}_{\textrm{JB}}$, (b) $p_\mathrm{T,miss}$, (c) $x_{\textrm{JB}}$ and (d) $y_{\textrm{JB}}$ for $e^{+}p$ collisions.
+The vertical error bars represent the statistical uncertainty in the data. "MC Charm" represents events with charm or anticharm quarks involved in the hard CC reaction either in the initial or final state as suggested by the MC.
+"MC LF" represents the contribution from light-flavored events, i.e.\ with no heavy-flavor particles occurring in the event.
+}
+\label{zeus_signal_sub}
+\vfill
+\end{figure}
+
+
+
+\clearpage
+
+
+\section{Measurement of charm cross section}
+
+\subsection{Charm cross section}
+
+The lifetime method used in this analysis tags charm quarks regardless of their origin.
+Thus, the selected reactions include charm production from final-state gluon splitting, such as shown in Fig. 2, which is here denoted by QCD charm, in addition to the electroweak (EW) charm production discussed in Section [REF].
+The limited statistics and absence of a charm-charge determination prevented an experimental separation of the different theoretical contributions.
+In this thesis, charm production was measured inclusively for $200 \gev^2 < Q^2 < 60000 \gev^2$ and $y < 0.9$.
+Additionally, to reflect the detector acceptance, a visible phase-space region was defined as: 
+$200 \gev^2 < Q^2 < 60000 \gev^2$, $y < 0.9$, $E_\mathrm{T}^\mathrm{jet} > 5 \gev$ and $-2.5 < \eta^\mathrm{jet} < 2.0$.
+
+The visible charm-jet cross section, $\sigma_\mathrm{c,vis}$, was initially measured as follows:
+
+\begin{equation*}
+\sigma_\mathrm{c,vis} = \frac{N^\mathrm{data} - N^\mathrm{MC}_\mathrm{bg}}{N^\mathrm{MC}_\mathrm{c}} \cdot \sigma^\mathrm{MC}_\mathrm{c,vis},
+\end{equation*}
+
+\noindent
+where $N^\mathrm{data}$ is the reconstructed number of charm-jet candidates in the data after the $S_+ - S_-$ subtraction, $N^\mathrm{MC}_\mathrm{bg}$ is the background contribution and $N^\mathrm{MC}_\mathrm{c}$ is the charm/anticharm contribution estimated from the MC.
+Here, $\sigma^\mathrm{MC}_\mathrm{c,vis}$ is the cross section of jets that are generated in the MC within the visible kinematic region and associated to a generated charm or anti-charm quark when $\sqrt{\Delta \phi^2 + \Delta \eta^2} < 1$, where $\Delta\phi$ and $\Delta\eta$ are, respectively, the azimuthal angle and pseudorapidity difference between the jet and the charm quark.
+Each charm quark was associated to the jet with the highest $E^\mathrm{jet}_\mathrm{T}$ satisfying the above criteria and each of such jet entered the visible cross section.
+
+
+\begin{table}[h]
+  \begin{center}
+     \renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|cccc|}
+\hline
+    \multirow{2}{*}{$e^{+}p$}    & \multicolumn{4}{c|}{MC Contribution (\%)} \\
+\cline{2-5}
+      & $d \rightarrow c$    & $s \rightarrow c$  & $\bar{c} \rightarrow \bar{s}(\bar{d})$ & $g \rightarrow c\bar{c}$   \\
+\hline
+ $\sigma^{\textrm{MC}}_{c,\textrm{vis}} + \sigma(g \rightarrow c\bar{c})$  &    9     &    45     &    40     &    6     \\
+ $\sigma^{\textrm{MC}}_{c^{\textrm{EW}}} + \sigma(g \rightarrow c\bar{c})$  &    7     &    31     &    58     &     4      \\
+\hline
+\end{tabular}
+\\
+\begin{tabular}{|c|cccc|}
+\hline
+     \multirow{2}{*}{$e^{-}p$}   & \multicolumn{4}{c|}{MC Contribution (\%)} \\
+\cline{2-5}
+     & $\bar{d} \rightarrow \bar{c}$    & $\bar{s} \rightarrow \bar{c}$  & $c \rightarrow s(d)$ & $g \rightarrow c\bar{c}$   \\
+\hline
+ $\sigma^{\textrm{MC}}_{c,\textrm{vis}} + \sigma(g \rightarrow c\bar{c})$ &    3     &   45      &  40       &  12       \\
+ $\sigma^{\textrm{MC}}_{c^{\textrm{EW}}}+ \sigma(g \rightarrow c\bar{c})$ &      2   &      31   &   57      &      10     \\
+\hline
+\end{tabular}
+\caption{
+  MC contributions (\%) of charm subprocesses to $\sigma^{\textrm{MC}}_{c,\textrm{vis}}$ and $\sigma^{\textrm{MC}}_{c^{\textrm{EW}}}$ as
+  predicted by ARIADNE.
+  The first two columns ($d \rightarrow c$ and $s \rightarrow c$ for $e^{+}p$ collisions, for example) reflect the contributions
+  from the QPM processes described in Fig.~\ref{fig-subprocess1} (i) and a higher-order correction described in
+  Fig.~\ref{fig-subprocess1} (iii).
+  The contribution of the final-state gluon splitting described in Fig.~\ref{fig-subprocess2} enters the fourth column
+  ($g \rightarrow c\bar{c}$).
+	}
+  \label{tab-contribution2}
+\end{center}
+\end{table}
+
+
+
+
+The different processes contributing to $\sigma^\mathrm{MC}_\mathrm{c,vis}$ as predicted by MC are given in Table~\ref{tab-contribution2}.
+The EW contribution in the charm-quark signal, $\sigma^\mathrm{EW}_\mathrm{c,vis}$, should be evaluated by subtracting the QCD contribution from gluon splitting (See Figure [REF]).
+However, the prediction from ARIADNE 4.12, like any prediction from gluon splitting in the massless mode with cutoff, cannot be considered to be reliable.
+Since the contribution predicted by ARIADNE (See Table~\ref{tab-contribution2}) is both small and imprecise, it was not subtracted but rather included in the systematic uncertainties.
+The visible jet cross section was extrapolated and converted to the total EW cross section via a factor $C_\mathrm{ext}$, calculated from the ratio of the number of charm events generated in the full kinematic range, $N^\mathrm{EW}_\mathrm{gen}$, to the number of charm jets of EW origin within the visible kinematic region, $N^\mathrm{EW}_\mathrm{vis}$:
+
+\begin{equation*}
+C_\mathrm{ext} = \frac{N^\mathrm{EW}_\mathrm{gen}}{N^\mathrm{EW}_\mathrm{vis}}.
+\end{equation*}
+
+\noindent
+The resulting total EW charm cross section, $\sigma_\mathrm{c^{EW}}$, is then given by
+
+\begin{align*}
+\sigma_\mathrm{c^{EW}} & =  C_\mathrm{ext} \sigma_\mathrm{c,vis}\\
+ & =  \frac{N^\mathrm{EW}_\mathrm{gen}}{N^\mathrm{EW}_\mathrm{vis}} \frac{N^\mathrm{data} - N^\mathrm{MC}_\mathrm{bg}}{N^\mathrm{MC}_\mathrm{c}} \sigma^\mathrm{MC}_\mathrm{c,vis}.
+\end{align*}
+
+
+
+\subsection{Systematic uncertainties}
+\label{zeus_systematics}
+
+
+Although the statistical power of the current data is limited, it is important for future studies to understand the limitations of the current method by careful evaluation of the systematic uncertainties.
+The sources of uncertainty and their estimated effects on the total EW charm cross sections provided in parentheses ($\delta\sigma^{e^+p}$, $\delta\sigma^{e^-p}$) are:
+
+\begin{itemize}
+\item Secondary vertex rescaling\\
+\noindent
+The MC samples used in this analysis produced a higher fraction of events with secondary vertices than the data.
+For the nominal result, $N^\mathrm{MC}_\mathrm{c}$ and $N^\mathrm{MC}_\mathrm{bg}$ were reduced proportionally.
+For the systematic uncertainty, only $N^\mathrm{MC}_\mathrm{bg}$ was rescaled ($-1.2 \pb$, $+0.9 \pb$).
+
+\item EW charm fraction\\
+\noindent
+The MC predictions of the QCD contribution shown in Table [REF] of $+6\;\%$ for $e^+p$ collisions and $+12\;\%$ for $e^−p$ collisions were taken as systematic uncertainty ($-0.6 \pb$, $-1.1 \pb$).
+
+
+
+\item LF background\\
+\noindent
+The uncertainty due to the remaining LF background was estimated by varying it by $\pm30 \%$ ($\pm 0.1 \pb$, $\pm 0.3 \pb$).
+
+
+\item CC DIS selection\\
+\noindent
+The uncertainty due to the CC selection cuts was estimated by varying these cuts as in the previous ZEUS analysis[REF] ($\pm 0.2 \pb$, $\pm 0.1 \pb$).
+
+\item Jet energy scale\\
+\noindent
+The calorimetric part of the transverse jet energy in the MC was varied by its estimated uncertainty of $\pm 3\;\%$ ($\pm 0.0 \pb$, $\pm 0.1 \pb$).
+
+\end{itemize}
+
+
+
+These uncertainties were added in quadrature. The uncertainty in the ZEUS luminosity measurement is $\pm 2\;\%$ and was not included in the results.
+In addition, the effect of the significance cut, $|S| > 2$, was studied.
+Small changes in the value of the significance cut resulted in large changes of the extracted signal.
+This was found to be due to statistical fluctuations in the number of events in this region.
+From a dedicated study, the effects on the cross sections were found to be as large as $\pm 5 \pb$.
+As this result was still strongly affected by statistical fluctuations, which have been included in the quoted statistical uncertainty, it was not included in the systematic uncertainty.
+Additionally, the uncertainty in the secondary-vertex selection method was estimated by reducing the requirement on the number of tracks, $N^\mathrm{trk}_\mathrm{secvtx}$, from three to two.
+This was again strongly affected by statistical fluctuations and not included in the systematic uncertainty.
+
+
+
+
+
+
+\subsection{Results}
+
+The charm-jet cross sections in CC DIS in e±p collisions were measured in the visible kinematic phase space of $200 \gev^2 < Q^22 < 60000 \gev^2$, $y < 0.9$, $E^\mathrm{jet}_\mathrm{T} > 5 \gev$ and $-2.5 < \eta^\mathrm{jet} < 2.0$ to be 
+
+
+\begin{alignat*}{7}
+&\sigma^{+}_{c,\textrm{vis}} &&= \ \  4.0&&\ \pm 2.8&&\ (\textrm{stat.})&&\ ^{+0.1}_{-0.6}&&\ (\textrm{syst.})&&\ \pb,\\
+&\sigma^{-}_{c,\textrm{vis}} &&= -3.0&&\ \pm 3.8&&\ (\textrm{stat.})&&\ ^{+0.5}_{-0.1}&&\ (\textrm{syst.})&&\ \pb,
+\end{alignat*}
+
+
+\noindent
+where the superscript $\pm$ denotes the charge of the incoming lepton.
+In addition, the cross sections were obtained for two separate $Q^2$ bins, $200 \gev^2 < Q^2 < 1500 \gev^2$ and $1500 \gev^2 < Q^2 < 60000 \gev^2$, are shown in~\Cref{zeus_sigma_vis}.
+The QCD contribution to charm production was introduced as a systematic uncertainty in the electroweak part of the charm cross sections.
+The total electroweak charm cross sections were found to be
+
+\begin{alignat*}{7}
+&\sigma^{+}_{c^{\textrm{EW}}} &&= \ \   8.5&&\ \pm 5.5&&\ (\textrm{stat.})&&\ ^{+0.2}_{-1.3}&&\ (\textrm{syst.})&&\ \pb,\\
+&\sigma^{-}_{c^{\textrm{EW}}} &&= -5.7&&\ \pm 7.2&&\ (\textrm{stat.})&&\ ^{+1.0}_{-1.2}&&\ (\textrm{syst.})&&\ \pb.
+\end{alignat*}
+
+
+
+NLO theory predictions obtained with the FFN and FONLL-B schemes are compared to the data in bins of $Q^2$ in~\Cref{zeus_sigma}.
+Table~\ref{tab-cross} provides the experimental values of the cross sections $\sigma_\mathrm{c,vis}$ and $\sigma_\mathrm{c^{EW}}$ for the two bins in $Q^2$.
+The contributions of the charm production subprocesses to the final EW cross section in each bin were estimated in the ARIADNE MC, FFN and FONLL-B predictions and are listed in Table~\ref{tab-contribution1}.
+In Table~\ref{tab-prediction1}, the theory predictions from the FFN and FONLL schemes are shown with the total uncertainties, as discussed in Section [REF].
+The predictions from the ZM-VFNS scheme with varied strange-quark fraction are given in Table~\ref{tab-prediction2}.
+
+
+The theory predictions in Table~\ref{tab-contribution1} suggest that the most interesting subprocess, namely the QPM process depicted in Figure [REF], contributes about $30 ∼ 50\;\%$ to the final EW cross section, depending on the kinematic range and QCD scheme used.
+In general, the data are well described by the theory predictions, however the large experimental uncertainties prevent a discrimination between the different models.
+
+
+\begin{figure}[h]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_sigma_vis_pos.png}}
+\label{zeus_sigma_vis_pos}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_sigma_vis_neg.png}}
+\label{zeus_sigma_vis_neg}
+\end{subfigure}
+
+\caption{
+ss
+}
+\label{zeus_sigma_vis}
+\vfill
+\end{figure}
+
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_sigma_pos.png}}
+\label{zeus_sigma_pos}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\phantomcaption
+\stackinset{l}{1.7cm}{b}{6.3cm}
+{(\thesubfigure)}{\includegraphics[width=8cm,height=8cm]{figures/zeus_sigma_neg.png}}
+\label{zeus_sigma_neg}
+\end{subfigure}
+
+\caption{
+ss
+}
+\label{zeus_sigma}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+\begin{table}[h]
+  \begin{center}
+     \renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}|r@{--}l|rlrlr|rlrlr|}
+\hline
+\multicolumn{2}{|c|}{\begin{tabular}[x]{@{}c@{}}$Q^{2}$ range\\$(\gev^{2})$\end{tabular}}&\multicolumn{5}{c|}{$\sigma_{c, \textrm{vis}} (\pb)$}&\multicolumn{5}{c|}{$\sigma_{c^{\textrm{EW}}} (\pb)$}\\ 
+\hline
+\multicolumn{12}{|c|}{$e^{+}p$}\\
+\hline
+$200$ & $1500$  & $ 4.1 $ & $\pm 2.0$ & (stat.) & $^{+0.1}_{-0.6}$ & (syst.) & $ 8.7 $& $\pm 4.1$ & (stat.) & $^{+0.2}_{-1.4}$ & (syst.)\\
+$1500$ & $60000$& $ -0.7 $& $\pm 2.0$ & (stat.) & $^{+0.2}_{-0.0}$ & (syst.) & $ -1.2 $& $\pm 3.9$ & (stat.) & $^{+0.3}_{-0.3}$ & (syst.)\\
+\hline
+\multicolumn{12}{|c|}{$e^{-}p$}\\
+\hline
+$200$ & $1500$  & $ -0.9 $& $\pm 2.1$ & (stat.) & $^{+0.2}_{-0.0}$ & (syst.) & $ -1.7 $& $\pm 3.9$ & (stat.) & $^{+0.3}_{-0.3}$ & (syst.)\\
+$1500$ & $60000$& $ -2.6 $& $\pm 3.5$ & (stat.) & $^{+0.5}_{-0.1}$ & (syst.) & $ -4.8 $& $\pm 6.7$ & (stat.) & $^{+0.9}_{-0.8}$ & (syst.)\\
+\hline
+\end{tabular}
+\caption{
+Measured visible cross sections, $\sigma_{c, \textrm{vis}}$, and EW cross section, $\sigma_{c^{\textrm{EW}}}$, for two $Q^{2}$ bins.
+	}
+  \label{tab-cross}
+\end{center}
+\end{table}
+
+
+\begin{table}[h]
+  \begin{center}
+     \renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c|c|ccc|ccc|}
+\hline
+\multicolumn{3}{|c|}{\multirow{3}{*}{$e^{+}p$}} & \multicolumn{6}{c|}{Contribution (\%)} \\
+\cline{4-9}
+\multicolumn{3}{|c|}{} & \multicolumn{3}{c|}{$200 < Q^2 < 1500 \gev^2$} & \multicolumn{3}{c|}{$1500 < Q^2 < 60000 \gev^2$} \\
+\cline{4-9}
+\multicolumn{3}{|c|}{} & $d \rightarrow c$ & $s \rightarrow c$ & $\bar{c} \rightarrow \bar{s}(\bar{d})$ & $d \rightarrow c$ & $s \rightarrow c$ & $\bar{c} \rightarrow \bar{s}(\bar{d})$         \\
+\hline
+\multicolumn{3}{|c|}{ARIADNE MC}                            & 6   & 36 & 58 &             10 & 26 & 64          \\
+\multicolumn{3}{|c|}{FFN NLO ABMP16.3}                      & 8   & 49 & 43 &             16 & 43 & 41          \\
+\multicolumn{3}{|c|}{FONLL-B NNPDF3.1}                      & 8   & 43 & 49 &             12 & 37 & 51          \\
+\hline
+\hline
+\multicolumn{3}{|c|}{\multirow{3}{*}{$e^{-}p$}} & \multicolumn{6}{c|}{Contribution (\%)}  \\
+\cline{4-9}
+\multicolumn{3}{|c|}{} & \multicolumn{3}{c|}{$200 < Q^2 < 1500 \gev^2$} & \multicolumn{3}{c|}{$1500 < Q^2 < 60000 \gev^2$} \\
+\cline{4-9}
+\multicolumn{3}{|c|}{} &  $\bar{d} \rightarrow \bar{c} $  &  $\bar{s} \rightarrow \bar{c} $  &   $c \rightarrow s(d)$ &  $\bar{d} \rightarrow \bar{c} $  &  $\bar{s} \rightarrow \bar{c} $  &   $c \rightarrow s(d)$   \\    
+\hline
+\multicolumn{3}{|c|}{ARIADNE MC}                            & 3   & 37 & 60 &              2 & 29  & 69          \\
+\multicolumn{3}{|c|}{FFN NLO ABMP16.3}                      & 4   & 51 & 45 &              5 & 49 & 46          \\
+\multicolumn{3}{|c|}{FONLL-B NNPDF3.1}                      & 4   & 43 & 53 &             4 & 33 & 63          \\
+\hline
+\end{tabular}
+\caption{
+  Contribution (\%) of charm subprocesses to EW charm production in CC DIS in both $e^{+}p$ and $e^{-}p$ collisions,
+  as predicted by the ARIADNE MC and FFN and FONLL-B schemes. The labels  are explained in Table~\ref{tab-contribution2}.
+  Additionally for the MC and FONLL-B scheme, the contribution of the QPM process in Fig.~\ref{fig-subprocess1} (ii) enters
+  in the third column ($\bar{c} \rightarrow \bar{s}(\bar{d})$) with a higher-order correction from the BGF process in
+  Fig.~\ref{fig-subprocess1} (iv).
+  For the FFN scheme, the process described in Fig.~\ref{fig-subprocess1} (ii) does not participate.
+  Thus the content of the third column is provided by the BGF process of Fig.~\ref{fig-subprocess1} (iv) only.
+}
+\label{tab-contribution1}
+\end{center}
+\end{table}
+
+
+
+
+
+
+
+\begin{table}[h]
+  \begin{center}
+     \renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c@{--}c|c|c|c|c|c|c|c|c|}
+\hline
+\multicolumn{2}{|c|}{\multirow{4}{*}{\begin{tabular}[x]{@{}c@{}}$Q^{2}$ range\\$(\gev^{2})$\end{tabular}}} & \multicolumn{8}{c|}{NLO Predictions ($\pb$)}                                                                \\
+\cline{3-10}
+\multicolumn{2}{|c|}{}                  & \multicolumn{4}{c|}{FFN ABMP16.3}                     & \multicolumn{4}{c|}{FONLL-B NNPDF3.1}    \\
+\cline{3-10}
+\multicolumn{2}{|c|}{}                  & \multirow{2}{*}{$\sigma$} & \multicolumn{3}{c|}{uncertainties} & \multirow{2}{*}{$\sigma$} & \multicolumn{3}{c|}{uncertainties} \\
+\cline{4-6}
+\cline{8-10}
+\multicolumn{2}{|c|}{}                  &                   & PDF & scale & mass &                   & PDF & scale & mass \\
+\hline
+\multicolumn{2}{|c|}{$e^+p$}                  & \multicolumn{4}{c|}{}                     & \multicolumn{4}{c|}{}                     \\
+\hline
+  200 & 1500    & $4.72$ & $\pm0.05$ & $^{+0.31}_{-0.23}$ & $\pm0.02$ &      $5.37$ &$\pm0.21$& $^{+0.68}_{-0.73}$ & $\pm0.00$     \\
+1500 & 60000 &  $1.97$ & $\pm0.03$ & $^{+0.18}_{-0.13}$ & $\pm0.01$&       $2.66$ &$\pm0.23$& $^{+0.37}_{-0.26}$ & $\pm0.00$     \\
+\hline
+\multicolumn{2}{|c|}{$e^-p$}                  & \multicolumn{4}{c|}{}                     & \multicolumn{4}{c|}{}                     \\
+\hline
+  200 & 1500    & $4.50$ & $\pm0.05$ & $^{+0.31}_{-0.23}$ & $\pm0.02$ &      $4.98$ &$\pm0.22$& $^{+0.66}_{-0.71}$ & $\pm0.00$     \\
+1500 & 60000 &  $1.73$ & $\pm0.03$ & $^{+0.18}_{-0.13}$ & $\pm0.01$  &      $2.16$ &$\pm0.22$& $^{+0.33}_{-0.21}$ & $\pm0.00$     \\
+\hline
+\end{tabular}
+\caption{
+  The NLO theory predictions from the FFN and FONLL-B schemes with their full uncertainties.
+  The scale uncertainty was obtained by varying the renormalisation and factorisation scales
+  simultaneously up and down by a factor two.
+  The mass uncertainty was obtained by varying the charm mass, $m_c(m_c)$, within its uncertainties
+  $m_c(m_c) = 1.28 \pm 0.03$~GeV.
+}
+\label{tab-prediction1}
+\end{center}
+\end{table}
+
+
+
+\begin{table}[h]
+  \begin{center}
+     \renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c@{--}c|c|c|c|c|c|c|}
+\hline
+\multicolumn{2}{|c|}{\multirow{3}{*}{\begin{tabular}[c]{@{}c@{}}$Q^2$ range\\ {(}$\gev^2${)}\end{tabular}}} & \multicolumn{6}{c|}{NLO Predictions {(}$\pb${)}} \\
+\cline{3-8}
+\multicolumn{2}{|c|}{} & \multicolumn{5}{c|}{HERAPDF2.0}  & \multirow{2}{*}{\begin{tabular}[c]{@{}c@{}}ATLAS-\\ $epWZ$16\end{tabular}} \\
+\cline{3-7}
+\multicolumn{2}{|c|}{} & \begin{tabular}[c]{@{}c@{}}$f_s = 0.4$\\ (nominal)\end{tabular} & $f_s = 0.3$  & $f_s = 0.5$ & \begin{tabular}[c]{@{}c@{}}$f'_s = $\\ HERMES$^-$\end{tabular} & \begin{tabular}[c]{@{}c@{}}$f'_s = $\\ HERMES$^+$\end{tabular} &\\
+\hline
+\multicolumn{2}{|c|}{$e^+p$} & \multicolumn{6}{c|}{} \\
+\hline
+  200 & 1500    &$5.67$&$5.40$&$5.96$&$5.05$&$5.38$&$6.41$  \\
+1500 & 60000 &$2.57$&$2.47$&$2.65$&$2.16$&$2.20$&$3.07$  \\
+\hline
+\multicolumn{2}{|c|}{$e^-p$}  & \multicolumn{6}{c|}{} \\
+\hline
+  200 & 1500    &$5.41$&$5.15$&$5.70$&$4.79$&$5.12$&$6.14$  \\
+1500 & 60000 &$2.30$&$2.21$&$2.37$&$1.89$&$1.93$&$2.78$  \\
+\hline
+\end{tabular}
+\caption{
+  The NLO ZM-VFNS predictions with varied strange-quark fraction $f_s$.
+  Additionally, two $x$-dependent strange quark fractions were used as suggested by the HERMES collaboration.
+  The ZM-VFNS predictions were also evaluated with the ATLAS-$epWZ16$ PDF set with an unsuppressed strange-quark content.
+}
+\label{tab-prediction2}
+\end{center}
+\end{table}
+
+
+
+
+\clearpage
+
+\section{Remarks on future lepton-ion colliders}

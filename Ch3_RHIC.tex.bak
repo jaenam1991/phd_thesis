@@ -1,0 +1,71 @@
+\chapter{$W^+/W^-$ production in $pp$ collision at RHIC}
+\section{RHIC and STAR}
+
+\subsection{RHIC accelerator}
+
+
+\subsection{STAR detector}
+
+\subsubsection{Time Projection Chamber}
+\subsubsection{Electro-Magnetic Calorimeter}
+\subsubsection{Barrel-EMC}
+\subsubsection{Endcap-EMC}
+
+
+
+\subsection{BEMC calibration}
+
+\subsubsection{MIP analysis}
+\subsubsection{Electron analysis}
+\subsubsection{Tower vetoing}
+\subsubsection{Systematic uncertainties}
+\subsubsection{Results}
+
+
+
+
+\section{Data and event simulation}
+
+\subsection{STAR Run 2017 data}
+\subsection{Embedded Monte-Carlo simulation}
+
+
+\section{Event reconstruction}
+
+\subsection{Tracking}
+\subsection{Interaction vertex}
+
+
+
+
+
+
+
+\section{$W$ reconstruction}
+
+\subsection{$W$ candidate event}
+
+\subsection{Electron isolation}
+
+\subsection{Charge separation}
+
+\subsection{Background estimation}
+
+\subsubsection{Electroweak background}
+
+\subsubsection{QCD background}
+
+
+
+
+\section{Measurement of $W^{\pm}$ cross section ratio}
+
+\subsection{$W^{\pm}$ cross section ratio}
+
+\subsection{Efficiency ratio}
+
+\subsection{Systematic uncertainties}
+
+\subsection{Results}
+
+

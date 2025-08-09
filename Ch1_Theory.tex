@@ -1,0 +1,1603 @@
+\chapter{THEORETICAL BACKGROUND}
+\label{ch:theory}
+
+
+\section{Standard Model}
+\label{th:SM}
+
+The Standard Model (SM) of particle physics has become the most successful attempt to describe the building blocks of the universe~\cite{Surrow:2017aaa,Halzen:1984mc}.
+Quantum field theory (QFT) was developed in the 1920s to provide a mathematical framework to produce quantitative predictions based on the SM.
+Here, twelve elementary particles interact with one another by exchanging one of four gauge bosons.
+The specifications of these particles are listed in Table~\ref{tab:sm}.
+
+\begin{comment}
+\begin{table}[h]
+\caption{\label{tab:sm} The Standard Model.
+The elementary particles are fermions and carry a spin of $1/2$.
+The ones that carry a color charge are called quarks.
+Leptons do not carry a color charge.
+There are six leptons: electron ($e^-$), muon ($\mu^-$), tauon ($\tau^-$), electron-neutrino ($\nu_e$), muon-neutrino ($\nu_\mu$), and tauon-neutrino ($\nu_\tau$).
+Likewise, there exist six quarks: up ($u$), down ($d$), charm ($c$), strange ($s$), top ($t$), beauty/bottom ($b$).
+There are four gauge bosons, each mediating a fundamental particle interaction; EM interactions are mediated by $\gamma$, weak interactions by $W^\pm$ or $Z$, and strong interactions by $g$.
+}
+\begin{center}
+\begin{tabular}{ |c|ccc|c|c|c|cc| } 
+\cline{1-5} \cline{7-9}
+Elementary & & Generation & & \multirow{2}*{$Q_\mathrm{EM}$} &&  Gauge & Mass & \multirow{2}*{Interaction} \\
+Particles & $1^\mathrm{st}$ & $2^\mathrm{nd}$ & $3^\mathrm{rd}$ &  && Bosons &  $(\mathrm{GeV})$ & \\
+\cline{1-5} \cline{7-9}
+\multirow{2}*{Leptons} & $e^-$ & $\mu^-$ & $\tau^-$ & $-1$ && $\gamma$ & $0$ & EM\\
+& $\nu_e$ & $\nu_\mu$ & $\nu_\tau$ & $\;\;\;0$ && $g$ & $0$ & strong\\
+\cline{1-5}
+\multirow{2}*{Quarks} & $u$ & $c$ & $t$ & $\;\;\;2/3$ && $W^\pm$ & $\sim80$ & weak\\
+ & $d$ & $s$ & $b$ & $-1/3$ && $Z$ & $\sim90$ & weak\\
+\cline{1-5} \cline{7-9}
+\end{tabular}
+\end{center}
+\end{table}
+\end{comment}
+
+
+
+
+\begin{table}[h]
+\caption{\label{tab:sm} The Standard Model of particle physics.
+The elementary particles are fermions and carry a spin of $1/2$.
+The ones that carry a color charge are called quarks.
+Leptons do not carry a color charge.
+There are six leptons: electron ($e^-$), muon ($\mu^-$), tauon ($\tau^-$), electron-neutrino ($\nu_e$), muon-neutrino ($\nu_\mu$), and tauon-neutrino ($\nu_\tau$).
+Likewise, there exist six quarks: up ($u$), down ($d$), charm ($c$), strange ($s$), top ($t$), beauty/bottom ($b$).
+There are four gauge bosons, each mediating a fundamental particle interaction; EM interactions are mediated by $\gamma$, weak interactions by $W^\pm$ or $Z$, and strong interactions by $g$.
+}
+\begin{center}
+\begin{tabular}{ |c|ccc|c|c|cc| } 
+\cline{1-4} \cline{6-8}
+Elementary & & Generation & &&  Gauge & Mass & \multirow{2}*{Interaction} \\
+Particles & $1^\mathrm{st}$ & $2^\mathrm{nd}$ & $3^\mathrm{rd}$  && Bosons &  $(\mathrm{GeV})$ & \\
+\cline{1-4} \cline{6-8}
+\multirow{2}*{Leptons} & $e^-$ & $\mu^-$ & $\tau^-$ && $\gamma$ & $0$ & EM\\
+& $\nu_e$ & $\nu_\mu$ & $\nu_\tau$ && $g$ & $0$ & strong\\
+\cline{1-4}
+\multirow{2}*{Quarks} & $u$ & $c$ & $t$ && $W^\pm$ & $\sim80$ & weak\\
+ & $d$ & $s$ & $b$ && $Z$ & $\sim90$ & weak\\
+\cline{1-4} \cline{6-8}
+\end{tabular}
+\end{center}
+\end{table}
+
+%\myfigure{figures/standardmodel.png}{fig:SM}{The Standard Model. Listed here are the elementary particles of the SM, specified with}
+
+The elementary particles are fermions; they carry a spin of $1/2$ and abide by the Fermi-Dirac statistics.
+They are largely divided into two groups: the ones carrying a color charge are called quarks, and the ones that do not, leptons.
+The electron-type leptons ($e^-$, $\mu^-$, and $\tau^-$) carry an electromagnetic (EM) charge of $Q_\mathrm{EM} = -1$, where a charge of $Q_\mathrm{EM} = 1$ represents the elementary charge, while the neutrino types ($\nu_e$, $\nu_\mu$, and $\nu_\tau$) are electrically neutral.
+The up-type quarks ($u$, $c$, and $t$ flavors) carry an EM charge of two thirds ($2/3$), and the down-type quarks ($d$, $s$, and $b$ flavor) carry a charge of negative one third ($-1/3$).
+The three lightest quarks, $u$, $d$, and $s$, are often called light flavors (LFs).
+Likewise, $c$, $b$, and $t$ are called heavy flavors (HFs).
+Furthermore, an antiparticle is associated with each of the fundamental fermions.
+They have the same mass and spin as their counterpart, but carry the opposite charge and flavor quantum number.
+%They are denoted by a positive sign ($+$) substituting the negative sign ($+$) for electron-type leptons, and an accent bar ($\bar{\nu}_e$, for example).
+
+The gauge bosons carry an integer-valued spin and follow the Bose-Einstein statistics.
+Particles participate in interactions via exchanging these bosons: strong interactions are mediated by a set of gluons ($g$), weak interactions by a weak boson ($W^\pm$ or $Z$), and EM interactions by a photon ($\gamma$).
+The strength of the fundamental interactions is determined by the coupling between these bosons and the corresponding charges.
+Hence, neutral leptons can participate in weak interactions, charged leptons can also participate in electromagnetic interactions, and quarks can participate in strong interactions, in addition.
+Within the SM, electromagnetic interactions between the elementary particles are described in quantum electrodynamics (QED), and strong nuclear interactions are described in quantum chromodynamics (QCD).
+The description of weak nuclear interactions has been unified with that of electromagnetic interactions under electroweak (EW) theory.
+
+
+
+
+\hfill
+
+\textbf{QED} is a gauge theory based on $U(1)$ gauge symmetry, where the Lagrangian is invariant under a rotation in $U(1)$, and thus abelian (group multiplication is commutative).
+The QED Lagrangian is expressed as a combination of the (charged) fermion part and the EM field part as,
+
+\begin{equation}
+\label{eq:Lqed}
+\mathcal{L}_\mathrm{QED} = \bar{\psi}_f    (  i \strike{D}_\mathrm{QED} - m_f)     \psi_f     -    \frac{1}{4}   F^{\mu\nu} F_{\mu\nu},
+\end{equation}
+
+\noindent
+where $\psi_f$ is a Dirac spinor for a spin-$1/2$ particle, $\strike{D}_\mathrm{QED}$ is the product of the Dirac $\gamma$-matrices and the QED covariant derivatives, $\strike{D}_\mathrm{QED} = \gamma_\mu D^\mu_\mathrm{QED} = \gamma_\mu (\partial^\mu - ieA^\mu)$, and $F^{\mu\nu}$ is the field strength tensor of a four-potential $A^\mu$ given as $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$.
+One of the most important features of QED is the small QED coupling constant, $\alpha_\mathrm{EM} \sim 1/137$, which allows for perturbative expansion in $\alpha_\mathrm{EM}$, guaranteeing QED predictions to converge in high order terms.
+
+
+\hfill
+
+\textbf{QCD} is a non-abelian gauge theory based on the $SU(3)$ gauge group.
+The strong interactions, as described in QCD, are mediated by a set of eight gluons, each representing one of the eight generators of $SU(3)$~\cite{Gell-Mann:1961omu}.
+
+\begin{equation}
+\label{eq:Lqcd}
+\mathcal{L}_\mathrm{QCD} =\sum_q^{N_q} \bar{\psi}_q    (  i \strike{D}_\mathrm{QCD} - m_q)     \psi_q     -    \frac{1}{4}   G^{\mu\nu}_a G_{\mu\nu}^a.
+\end{equation}
+
+\noindent
+The QCD Lagrangian consists of the fermion field expression for flavor $q$ and the field tensor $G_a^{\mu\nu} = \partial^\mu A^\nu_a       -     \partial^\nu A^\mu_a     +     g f_{abc}A^\mu_b A^\nu_c$, where $A^\mu_a$ are the gluon fields and $f_{abc}$ are the $SU(3)$ structure constants.
+The QCD covariant derivative is given by $D^\mu_\mathrm{QCD} = \partial^\mu - i g A^\mu_a T_a$, where $T_a$ is $3 \times 3$ Gell-Mann matrices.
+Many aspects of QCD share similiarities with QED.
+However, the non-abelian nature of QCD Lagrangian allows gluons to carry a non-zero color charge and interact with other gluons unlike photons.
+Also, the large strong coupling constant, $\alpha_s$, introduces complications to perturbative calculations in the context of QCD.
+
+
+
+
+
+
+
+\hfill
+
+In \textbf{EW} theory, electromagnetic and weak interactions are unified under $SU(2) \times U(1)$ gauge symmetries.
+The EW Lagrangian is composed of $SU(2)$ fields, $W_\mu^i$, whose generators are represented by the weak isospin, $T_i$, and a $U(1)$ field, $B_\mu$, with a generator referred to as the hypercharge, $Y$, as follows:
+
+\begin{equation}
+\label{eq:Lew}
+\mathcal{L}_\mathrm{EW} =
+\bar{L}(i\strike{D}_\mathrm{EW,L})L
++ \bar{R}(i\strike{D}_\mathrm{EW,R})R
+-\frac{1}{4} W^a_{\mu\nu}W^{\mu\nu}_a
+-\frac{1}{4} B_{\mu\nu}B^{\mu\nu},
+\end{equation}
+
+\noindent
+where $L$ and $R$ represent the left-handed doublets, $L = \frac{1}{2}(1-\gamma^5) \begin{pmatrix} \nu_e \\ e \end{pmatrix},\dots, \begin{pmatrix} u \\ d \end{pmatrix}, \dots$, and right-handed singlets, $R = \frac{1}{2} (1 + \gamma^5) \; \nu_e, \dots, u, \dots$.
+This separation is motivated by the fact that right-handed fermions only participate in neutral current interactions, whereas the left-handed fermions participate in charged current interactions, in addition.
+The EW covariant derivatives are given by $D_\mathrm{EW,L} = \partial_\mu - \frac{1}{2}g T_i W^i_\mu - \frac{1}{2} g' Y B_\mu$, for left-handed fermions, and $D_\mathrm{EW,R} = \partial_\mu - \frac{1}{2} g' Y B_\mu$, for right-handed fermions, where $g$ and $g'$ are the EW coupling constants.
+The field tensors $W_a^{\mu\nu}$ and $B^{\mu\nu}$ are given by $W_a^{\mu\nu} = \partial^\mu W^\nu_a - \partial^\nu W^\mu_a + g\epsilon_{abc} W^{\mu,b} W^{\nu,c}$ and $B^{\mu\nu} = \partial^\mu B^\nu - \partial^\nu B^\mu$, where $\epsilon_{abc}$ represents the Levi-Civita symbol.
+
+The Lagrangian in Equation~\ref{eq:Lew} does not provide any explicit mass information for the fermions or the exchange bosons, which does not align with experimental observations.
+The physicality of the theory emerges as a result of the \emph{spontaneous symmetry breaking} via the Higgs mechanism.
+This process also produces physical gauge bosons, $\gamma$, $Z$ and $W^\pm$, from the singlet gauge boson, $B^0$, and the weak isospin triplets, $W^{1,2,3}$, via the weak mixing process as,
+
+\begin{equation}
+    \begin{pmatrix} \gamma \\ Z \end{pmatrix} = \begin{pmatrix} \sin\theta_W & \cos\theta_W \\ \cos\theta_W & -\sin\theta_W \end{pmatrix} \begin{pmatrix} B^0 \\ W^3 \end{pmatrix}
+    \qquad
+    W^\pm = \frac{1}{\sqrt{2}} (W^1 \mp i W^2),
+\end{equation}
+
+\noindent
+where $\theta_W$ represents the weak-mixing angle.
+
+
+
+\hfill
+
+As a self-consistent theory combining the descriptions of strong, weak, and EM interactions,  the SM is known as a quantum field theory under $SU(3)_c \times SU(2)_L \times U(1)_Y$ gauge group product symmetries, where the subscript $c$ denotes the color charge, $L$ represents the left-handedness of certain weak interactions, and $Y$ represents the weak hypercharge.
+
+
+
+
+
+\subsection{Perturbation Theory}
+
+Any physical quantity $\Gamma$ of a transition process, whether it be a decay of a particle or a scattering off a target, can be symbolically expressed by the Fermi's golden rule as
+%in a differential form,
+
+\begin{equation}
+\label{eq:golden_rule}
+d\Gamma = \frac{2\pi}{\hbar} \; |\mathcal{M}|^2 \; d\mathcal{Q},
+\end{equation}
+
+\noindent
+where $\mathcal{Q}$ is the phase space factor, and $\mathcal{M}$ is called the matrix element or scattering amplitude, which describes the probability of such a transition process taking place.
+In general, an exact calculation of $\mathcal{M}$ is not possible.
+A perturbative approach is often adopted in QFT, expanding the expression in a power series of the corresponding coupling constant, $\alpha$, as
+
+\begin{equation}
+\label{eq:p_exp}
+\Gamma = \sum_{i} c_i \alpha^i.
+\end{equation}
+
+\noindent
+In QED, the coefficient $c_i$ can be obtained from Feynman calculations.
+This approach is referred to as perturbative QED (pQED).
+A similar approach can be adopted in QCD (pQCD).
+The coefficients $c_i$, when pQCD is considered, must include the following sets of information:
+a part that describes short-distance interactions where the perturbative approach is applicable, and a non-perturbative part which describes long-distance interactions.
+The short-distance (hard) part of the expansion can be solved by using Feynman calculations.
+However, the long-distance (soft) part cannot be solved exactly and requires further attention (See Section~\ref{proton_structure}).
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.3\textwidth]{figures/example2_LO.png}
+\hspace{0.1\textwidth}
+\includegraphics[width=0.3\textwidth]{figures/example2_NLO.png}
+\end{center}
+\caption{
+The leading order (LO, left) and one of the next-to-leading order (NLO, right) terms of a fermion scattering process are illustrated in a set of Feynman diagrams.
+The flow of time in this diagram and the ones in this thesis is along the horizontal axis.
+In Feynman diagrams, fermions are represented by a straight line with an arrow, and bosons are represented by wiggly lines.
+The NLO diagram involves a loop of fermions emerging from an energetic boson.
+The point where two or more lines coincide is referred to as a vertex.
+}
+\label{fig:feynman_example}
+\vfill
+\end{figure}
+
+
+
+A visualization tool has been developed in the 1940s by Richard Feynman to aid intuitive understanding of perturbative calculations.
+In this methodology, each term of the expansion is graphically represented by a simple diagram, as shown in Figure~\ref{fig:feynman_example}.
+The details of the rules associated with each Feynman diagram can be found elsewhere~\cite{Halzen:1984mc}.
+Drawn in the left panel of Figure~\ref{fig:feynman_example} is a graphical representation of the leading order (LO) term of a fermion scattering off a boson.
+Shown in the right panel of Figure~\ref{fig:feynman_example} is a Feynman diagram of one of the next-to-leading order (NLO) terms, which involves a closed loop of fermion arising from the energetic boson.
+
+From Equation~\ref{eq:golden_rule}, one may find that the integration over the phase space available for the LO process is constrained by the conservation of four-momentum as,
+
+\begin{equation}
+d\mathcal{Q}_\mathrm{LO} = ... \delta^4(k - k' - q),
+\end{equation}
+
+\noindent
+where $k$ and $k'$ are the initial and final momenta of the struck fermion, and $q$ is the four-momentum of the boson.
+On the other hand, no such restriction is imposed on the integral of the closed-loop process over its phase space;
+infinities appear in the expression for loop processes as the phase space of the integral is unbound.
+This divergence, which appears from loop diagrams occupying a high momentum space, is called the \emph{ultraviolet divergence} and requires a special treatment.
+In the framework of the SM, these divergences are handled by \emph{renormalization}.
+
+The renormalization process starts by challenging certain unphysical assumptions about the properties of the particles that participate in the interaction, such as the assumption that one can separate the participating particles from the surrounding field when measuring their mass and charge.
+The renormalization techniques adopted widely remove the infinities by replacing the "field-free" properties of the participating particles with "renormalized" properties, which are sensitive to the field.
+Within the framework of pQCD, the renormalized strong coupling constant picks up a dependence on the renormalization scale, $\mu_\mathrm{R}$, so that $\alpha_s = \alpha_s(\mu_\mathrm{R}^2)$.
+The scale dependence, or the "running", of $\alpha_s$ is often expressed in terms of the QCD beta function as follows:
+
+\begin{equation}
+\mu_\mathrm{R}^2 \frac{d\alpha_s(\mu_\mathrm{R}^2)}{d\mu_\mathrm{R}^2} = \beta(\alpha_s) = -\alpha_s^2 [b_0 + b_1 \alpha_s + b_2 \alpha_s^2...].
+\end{equation}
+
+\noindent
+Including only the one-loop scenario represented by the zeroth term, the expression of the running coupling constant can be computed exactly as
+
+\begin{equation}
+\label{eq:mu_dependence}
+\alpha_s(\mu_\mathrm{R}^2) = \frac{1}{b_0 \ln(\mu_\mathrm{R}^2 / \mu_0^2)},
+\end{equation}
+
+\noindent
+where the parameter $b_0$ is calculated in pQCD to be $b_0 = (33 - 2 n_f) / 12 \pi$.
+A common practice is to evaluate the coupling constant at an experimental quantity, e.g., setting $\mu_\mathrm{R}$ at the virtuality of the transition, $Q^2 = -q^2$.
+
+
+\begin{equation}
+\label{eq:running}
+\alpha_s(Q^2) = \frac{12 \pi}{(33 - 2 n_f) \ln (Q^2/\Lambda_\mathrm{QCD}^2)}
+\end{equation}
+
+\begin{comment}
+\begin{equation*}
+\textrm{where} \;\; \Lambda_\mathrm{QCD}^2 = \mu_\mathrm{R}^2 \exp\bigg[\frac{-12 \pi}{(33 - 2 n_f) \; \alpha_s(\mu_\mathrm{R}^2)}\bigg].
+\end{equation*}
+\end{comment}
+
+\noindent
+The parameter $\Lambda_\mathrm{QCD}$ is called the QCD scale parameter and is one of the fundamental quantities of QCD, i.e., it has to be measured experimentally.
+As discussed in Section~\ref{th:SM}, the number of quark flavors appearing in the loop, $n_f$, is always less than $17$.
+Thus, one may find the vanishing trend of $\alpha_s$ in the limit $Q^2 \gg \Lambda_\mathrm{QCD}^2$.
+This means that a quark can closely mimic a free particle when seen by a probe if the probing technique involves highly virtual transitions.
+For example, the coupling constant in the $Z$-mass region ($Q^2 \sim M_{Z}^2$) has been found to be $\alpha_s(M_{Z}^2) \sim 0.1$.
+This behavior is known as \emph{asymptotic freedom} and allows one to neglect the higher order terms in Equation~\ref{eq:p_exp} when the transition occurs at a short distance (high $Q^2$).
+On the other hand, one may find that the magnitude of strong coupling increases in long-distance transitions (low $Q^2$).
+This long-distance behavior prevents quarks and gluons from occupying a non-color-neutral state.
+The energy required to isolate a quark or gluon from a color-neutral state grows in distance.
+At a certain distance, further isolation requires sufficiently high energy that it is favorable to produce a particle-antiparticle pair, re-establishing color-neutrality for both the target quark/gluon and its original system.
+This behavior is known as \emph{confinement}.
+As a result, all quarks and gluons are found in color-neutral bunches, or hadrons.
+There are two different types of hadrons found in laboratory: mesons, which are quark-antiquark pairs, and baryons, sets of an odd number of quarks.
+However, no experimental consensus has been established at the time of writing for the existence of mesons that have more than one quark-antiquark pair or baryons with more than three quarks.
+The most common hadron state in nature is the proton\footnote{In this thesis, proton also refers to both proton and neutron isospin states and used interchangeably with the term \emph{nucleon}, unless stated otherwise.}.
+It is a baryonic state that contains two $u$ quarks and one $d$ quark (one $u$ and two $d$ quarks for the neutron) and has a mass of $M_p \sim 1 \gev$.
+Because of its abundance in nature and access to the complex phenomenology of QCD, protons are popularly used to test the validity of QCD and find evidence of beyond-Standard-Model (BSM) effects.
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Quark Flavor Mixing}
+
+
+
+\begin{comment}
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.4\textwidth]{figures/SM_mixing1.pdf}
+\includegraphics[width=0.4\textwidth]{figures/SM_mixing2.pdf}
+\end{center}
+\caption{
+Feynman diagrams for weakly-decaying $\pi^+$ (left) and $K^+$ (right).
+}
+\label{fig:feynman_weak}
+\vfill
+\end{figure}
+
+
+\end{comment}
+
+
+
+Quark flavor mixing is a concept that quarks may transition into another flavor state via weak interactions.
+Experimentally, this transition has been verified to occur not only between the two states within a weak doublet, but also from a state in one weak doublet to a state in another weak doublet system, albeit typically at a lower rate.
+%One example of such a case is the leptonic decay of $K^+ \rightarrow \mu^+\nu_\mu$ in comparison to the decay of $\pi^+ \rightarrow \mu^+\nu_\mu$, as illustrated in Figure~\ref{fig:feynman_weak}.
+Instead of abandoning the universality of the quark doublet states, Nicola Cabbibo proposed the concept of rotated quark states in the 1960s.
+In his proposal, a $W$ boson, when coupled to an $u$, $c$, or $t$ quark, produces a superposition of down-type quarks as\footnote{The \emph{ab initio} proposal by Cabbibo only considered $d$ and $s$ quarks as the third generation of quarks had not been found at that point. It was later modified to include the last generation of quarks by Kobayashi and Maskawa in the 1970s.},
+
+\begin{equation*}
+\begin{pmatrix} u \\ d \end{pmatrix},\begin{pmatrix} c \\ s \end{pmatrix},\begin{pmatrix} t \\ b \end{pmatrix}
+\rightarrow 
+\begin{pmatrix} u \\ d' \end{pmatrix},\begin{pmatrix} c \\ s' \end{pmatrix},\begin{pmatrix} t \\ b' \end{pmatrix}.
+\end{equation*}
+
+\noindent
+The amplitudes of the superposed states, including all three generations of quarks, are given as a matrix form in the Cabibbo-Kobayashi-Maskawa (CKM) matrix as~\cite{ParticleDataGroup:2020ssz},
+
+\begin{align}
+\label{eq:CKM}
+\begin{pmatrix} d' \\ s' \\ b' \end{pmatrix} &=
+\begin{pmatrix} V_{ud} & V_{us} & V_{ub} \\ V_{cd} & V_{cs} & V_{cb} \\ V_{td} & V_{ts} & V_{tb} \end{pmatrix}
+\begin{pmatrix} d \\ s \\ b \end{pmatrix} \nonumber \\
+ &=
+\begin{pmatrix} 0.97 & 0.23 & 0.0036 \\ 0.23 & 0.97 & 0.041 \\ 0.0085 & 0.040 & 1.0 \end{pmatrix}
+\begin{pmatrix} d \\ s \\ b \end{pmatrix}
+\end{align}
+
+\noindent
+The CKM matrix elements $V_{ab}$ can be also interpreted as the phase space allowed for the transition from a flavor state $a$ to $b$.
+Processes with a high value of $V_{ab}$, or a large allowed phase space, are often referred to as Cabbibo-favored processes.
+In the opposite case, they are called Cabbibo-suppressed processes.
+Typically, hadrons containing HF survive a relatively long time before they decay as transitions from a HF state to a LF state are Cabbibo-suppressed.
+Therefore, the lifetime information is popularly used in high energy physics when identifying HF hadrons.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Proton Structure and DIS}
+\label{proton_structure}
+
+One of the most popular ways to study the inner structure of a composite system, for example, the atomic and molecular structures of a crystal, is X-ray imaging.
+When a crystal structure is illuminated by a X-ray beam, a unique diffraction pattern appears on a screen far away.
+Physicists can calculate the inner structure and composition of different crystals by studying these diffraction patterns.
+As one may imagine, a similar imaging technique can be adopted when studying the proton.
+The Bragg's law suggests that the length scale of the X-ray beam used as a probe needs to be similar to the dimensions of the structure of interest, $\lambda \sim d$.
+The unit cell of a typical crystal structure has dimensions of $1 \;\text{\AA}^3$.
+This requires the light ray of a wavelength $\lambda \sim 10^{-10} \unit{m}$, corresponding to an a photon energy of $E \sim 10 \unit{keV}$.
+In order to probe the inner structure of the proton with a width of $ \sim 10^{-15} \unit{m}$, one needs a light ray of a wavelength $\lambda \sim 10^{-15} \unit{m}$, which corresponds to a photon energy of $E \sim 1 \unit{GeV}$.
+This requirement is outside the capabilities of conventional X-ray machines.
+Starting with the introduction of SLAC\footnote{Stanford Linear Accelerator Center} in the 1960s, high-energy particle colliders have been used to bypass this limitation, by colliding two relativistically-boosted particles to initiate the production of highly energetic photons.
+
+Deep inelastic scattering (DIS) is a form of particle collision that involves a point-like particle (lepton) and a composite system of particles (hadron).
+A fraction of the incoming lepton energy is lost, and thus inelastic, to the gauge boson that mediates the collision.
+The deflected lepton and the debris of the hadron are observed by the detector.
+The initial theoretical framework used to understand the experimental observation was developed by Feynman~\cite{Feynman:1969ej}.
+In his model, hadrons are thought as a collection of infinite point-like particles, which he named "partons", and the model is referred to as the parton model.
+The parton model was immediately verified by James Bjorken and Emmanuel Paschos at SLAC~\cite{Bjorken:1969ja}.
+In this thesis, the description of DIS in the parton model will be first established.
+We will then explore the proton structure by building upon the understanding of DIS constructed here as a theoretical framework.
+
+
+
+\subsection{Deep Inelastic Scattering}
+\label{dis}
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.5\textwidth]{figures/DIS_LO.pdf}
+\end{center}
+\caption{
+Leading order Feynman diagram of lepton-hadron scattering
+}
+\label{fig:DIS_LO}
+\vfill
+\end{figure}
+
+
+
+A typical leading order Feynman diagram of lepton-hadron scattering is illustrated in Figure~\ref{fig:DIS_LO}.
+In this picture, the scattering of a lepton $l$ with a four-momentum $k$ on a hadron with a four-momentum $p$ and mass $M$ is mediated by an electroweak gauge boson $\gamma^*$, $Z$ or $W^\pm$ with a momentum transfer $q$.
+The final-state momenta of the lepton $l'$ and the proton debris $X$ are given by $k'$ and $p'$, respectively.
+
+\begin{equation*}
+l(k) + h(p) \rightarrow l'(k') + X(p')
+\end{equation*}
+
+A set of Lorentz invariant quantities can be constructed with these kinematic variables as,
+
+\begin{align*}
+s &= (k + p)^{2}    &    W^2 &= (p+q)^2 = p'^2     &     \nu &= \frac{p \cdot q}{M}\\
+Q^{2} &= -(k - k')^{2}     &   x_\mathrm{Bj} &= \frac{Q^2}{2 p \cdot q}\;\;(0\leq x \leq 1)    &    y &= \frac{p \cdot q}{p \cdot k}\;\;(0\leq y \leq 1)
+\end{align*}
+
+\noindent
+where $s$ is referred to as the squared center-of-mass energy of the collision, $Q^2$ is the virtuality, $x_\mathrm{Bj}$ is the Bjorken scaling variable, $y$ is the inelasticity of the collision, $W^2$ is the squared invariant mass, and $\nu$ is the loss of lepton energy.
+
+
+In $ep$ collisions, one distinguishes two classes of collision events based on the virtuality $Q^2$:
+
+\begin{itemize}
+\item
+Photoproduction (PHP): for $Q^2 < 1 \gev^2$
+
+\item
+Deep-inelastic scattering (DIS): $Q^2 > 1 \gev^2$
+\end{itemize}
+
+\noindent
+Here, the virtuality $Q^2$ is interpreted as a measure of the resolving power of the exchange boson that probes the internal structure of a system whose length scale is $d = 1/M_p \sim 1 \gev^{-1}$. 
+In a high-$Q^2$ DIS event where the masses of the proton and the lepton can be neglected, the following expressions hold: 
+
+\begin{align}
+Q^2 &= sx_\mathrm{Bj}y, \nonumber \\
+Q^2 &\leq s
+\end{align}
+
+\noindent
+In typical DIS experiments, the center-of-mass energy is fixed.
+Thus, the knowledge of any two of these variables completely determines the remaining one.
+
+
+Similar to that of the Rutherford experiment, a quantitative description of the inner structure of the proton can be formulated without an explicit understanding of the proton's constituents.
+The inclusive\footnote{Inclusive DIS refers to measurements where only the leptonic final state is detected without any further distinctions.} cross section of DIS can be generalized in the following form,
+
+
+\begin{equation}
+\label{eq:LW}
+d\sigma \sim L_{\mu\nu}W^{\mu\nu},
+\end{equation}
+
+\noindent
+where the differential cross section of an $ep$ collision, $d\sigma$, probes the structure of the proton via the hadronic tensor, $W^{\mu\nu}$.
+The leptonic tensor, $L_{\mu\nu}$, can be computed by performing Feynman calculations on the corresponding diagram as
+
+\begin{equation}
+L_{\mu\nu} = \frac{1}{2} Tr(\strike{k}' \gamma_\mu \strike{k} \gamma_\nu) = 2(k_\mu k'_\nu + k_\nu k'_\mu - g_{\mu\nu} k \cdot k').
+\end{equation}
+
+\noindent
+The same cannot be done for $W^{\mu\nu}$ due to the presence of the non-perturbative information folded in Equation~\ref{eq:p_exp}.
+In order to provide a general description of the hadronic tensor, one needs to identify all possible tensors that can be formulated from the momenta of the proton, $p$, and the gauge boson, $q$, and the metric tensor $g^{\mu\nu}$:
+
+\begin{align}
+\label{eq:Wmn1}
+&g^{\mu\nu}, && p^\mu p^\nu, && q^\mu q^\nu, \nonumber \\
+\epsilon^{\mu\nu\rho\sigma} &p^\rho q^\sigma, & p^\mu q^\nu &- p^\nu q^\mu, & p^\mu q^\nu &+ p^\nu q^\mu 
+\end{align}
+
+\noindent
+The most general formalism for $W^{\mu\nu}$, which can be constructed with these tensors, are given by,
+
+\begin{align}
+\label{eq:Wmn2}
+W^{\mu\nu} = &-W_1 g^{\mu\nu} + \frac{W_2}{M^2} p^\mu p^\nu - \frac{W_3}{M^2} i \epsilon^{\mu\nu\rho\sigma}p^\rho q^\sigma  \nonumber\\
+& + \frac{W_4}{M^2} q^\mu q^\nu +  \frac{W_5}{M^2} (p^\mu q^\nu + p^\nu q^\mu)+ \frac{W_6}{M^2}  (p^\mu q^\nu - p^\nu q^\mu).
+\end{align}
+
+\noindent
+The asymmetric term $W_6$ vanishes when it is projected onto the leptonic tensor $L_{\mu\nu}$.
+Using the current conservation, $\delta_\mu J^\mu = 0 \rightarrow q_\mu W^{\mu\nu} = q_\nu W^{\mu\nu} = 0$, one can simplify the above expression in terms of the scalar functions $W_1$, $W_2$ and $W_3$ as,
+
+\begin{equation}
+W^{\mu\nu} = W_1 \Bigg(-g^{\mu\nu} + \frac{q^\mu q^\nu}{q^2} \Bigg) + \frac{W_2}{M^2} \Bigg( p^\mu - \frac{p \cdot q}{q^2} q^\mu  \Bigg) \Bigg( p^\nu - \frac{p \cdot q}{q^2} q^\nu  \Bigg) + \frac{W_3}{M^2} i \epsilon^{\mu\nu\rho\sigma}p^\rho q^\sigma.
+\end{equation}
+
+\noindent
+Here, the $W_3$ term is only relevant in the parity violating case.
+
+
+
+\begin{comment}
+\noindent
+Inserting this into Equation~\ref{eq:LW}, one obtains the following expression for the tensor product,
+
+\begin{equation}
+L_{\mu\nu}W^{\mu\nu} = 4 E_e E'_e \Bigg[2 W_1(x,Q^2) \sin^2 \frac{\theta_e}{2} + W_2(x,Q^2) \cos^2 \frac{\theta_e}{2}\Bigg],
+\end{equation}
+
+\noindent
+where the scalar functions $W_{1,2}$ are now expressed with explicit dependences on the scaling variables $x$ and $Q^2$.
+
+\end{comment}
+
+
+
+\pagebreak
+
+Distinctions can be made among DIS processes depending on the charge transfer during the collision:
+
+\begin{itemize}
+\item
+Neutral Current (NC) DIS:
+
+No charge transfer occurs between the incoming electron and proton during the collision as $\gamma^*$ or $Z$ boson is exchanged.
+The cross section of $ep$ NCDIS collisions can be obtained by inserting the expression for $W^{\mu\nu}$ into Equation~\ref{eq:LW}.
+The result is often written in terms of dimensionless structure functions $\{F_1, F_2, F_3\} = \{W_1, \frac{Q^2}{2x_\mathrm{Bj}M^2}W_2, \frac{Q^2}{x_\mathrm{Bj}M^2}W_3\}$ as follows:
+
+
+\begin{equation}
+\frac{d\sigma^\mathrm{NC}}{dx_\mathrm{Bj}dQ^2} = \frac{2\pi\alpha^2}{x_\mathrm{Bj}Q^4} [Y_+ F_2^\mathrm{NC}(x_\mathrm{Bj},Q^2) - y^2 F_L^\mathrm{NC}(x_\mathrm{Bj},Q^2) \mp Y_-x_\mathrm{Bj}F_3^\mathrm{NC}(x_\mathrm{Bj},Q^2)],
+\end{equation}
+
+\noindent
+where $Y_\pm = 1 \pm (1-y)^2$, $\alpha$ represents the electromagnetic constant and the longitudinal structure function is defined as $F_L = F_2 - 2x_\mathrm{Bj}F_1$, which vanishes except at large values of $y$.
+The sign of the parity-violating term $x_\mathrm{Bj}F_3(x_\mathrm{Bj},Q^2)$ depends on the charge of the incoming electron $e^\pm$.
+This term vanishes in the low-$Q^2$ regime where the collision is predominantly mediated by $\gamma^*$.
+
+\item
+Charged Current (CC) DIS:
+
+Charge transfer occurs as the collision is mediated by a $W^\pm$ boson.
+The differential cross section for CCDIS can be expressed as,
+
+\begin{align}
+\label{eq:ccdis}
+\frac{d\sigma^\mathrm{CC}}{dx_\mathrm{Bj}dQ^2} =\; &\frac{G_F^2}{4\pi x_\mathrm{Bj}} \frac{M_W^4}{(Q^2 + M_W^2)^2} \;\times \nonumber \\[1.0ex]
+& \big[\,Y_+ F_2^\mathrm{CC}(x_\mathrm{Bj},Q^2) - y^2 F_L^\mathrm{CC}(x_\mathrm{Bj},Q^2) \mp Y_-x_\mathrm{Bj}F_3^\mathrm{CC}(x_\mathrm{Bj},Q^2)\,\big],
+\end{align}
+
+\noindent
+where $G_F = \pi \alpha / \sqrt{2} \sin^2\theta_W M^2_W$ is the Fermi coupling constant.
+Therefore, one can observe the suppression of CC events with respect to the NC counterparts in DIS which scales as follows:
+
+\begin{equation}
+\frac{\sigma^\mathrm{CC}}{\sigma^\mathrm{NC}} \propto \frac{Q^4}{(Q^2 + M_W^2)^2}
+\end{equation}
+
+\end{itemize}
+
+
+
+
+
+
+Measurements of DIS can be further distinguished into three types based on the choice of the final state information used for measurement:
+
+\begin{itemize}
+\item
+Inclusive DIS
+
+Only the final state lepton information is used without any distinction based on the hadronic final state.
+Measurements that fall under this type are mainly used as a probe for the proton structure functions, PDFs, and longitudinal spin studies.
+
+\item
+Semi-inclusive DIS (SIDIS)
+
+SIDIS refers to measurements that identify one or more hadronic final states in addition to the leptonic information.
+SIDIS measurements are used to observe the 3-dimensional structure of the proton, e.g., transverse momentum dependent PDF (TMD).
+
+\item
+Exclusive DIS
+
+One may choose to describe the collision by fully identifying all hadronic final states.
+Exclusive DIS measurements are used for spatial imaging of the proton.
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Quark Parton Model}
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+%\includegraphics[width=0.5\textwidth]{figures/DIS_LO_Parton.pdf}
+\includegraphics[width=0.5\textwidth]{figures/DIS_LO_Parton2.pdf}
+\end{center}
+\caption{
+Leading order Feynman diagram of DIS as seen in the parton model
+}
+\label{fig:DIS_LO_Parton}
+\vfill
+\end{figure}
+
+
+Feynman's parton model was motivated by the current algebra calculations by Bjorken in 1968 which led to the discovery that the structure functions are independent of the momentum scaling $Q^2$ in the limit where $Q^2 \rightarrow \infty$, $\nu \rightarrow \infty$, and $x_\mathrm{Bj}$ is fixed (Bjorken limit).
+
+\begin{equation}
+\hspace{5em} F_i(x_\mathrm{Bj},Q^2) = F_i(x_\mathrm{Bj}), \hspace{2em} i = 1,2,3.
+\end{equation}
+
+\noindent
+This behavior is called the \emph{Bjorken scaling} and was experimentally verified at SLAC shortly after.
+Based on these results, Feynman developed the parton model which describes the proton as an incoherent collection of point-like particles, or partons.
+In the parton model, a parton $i$ carries a fraction of the proton momentum, denoted by $x$.
+The contribution of this parton to the overall composition of the proton is characterized by the parton distribution function (PDF), $f_i (x)$.
+In the infinite momentum frame (IMF) where the masses of the proton and partons are negligible, the parton model suggests that the Bjorken scaling variable $x_\mathrm{Bj}$ approximates the proton momentum fraction, $x$.
+
+\begin{equation}
+(xp + q)^2 \approx 0 \longrightarrow x \approx \frac{Q^2}{2p \cdot q} = x_\mathrm{Bj}
+\end{equation}
+
+\noindent
+As illustrated in Figure~\ref{fig:DIS_LO_Parton}, an $ep$ DIS can be then simplified as an elastic scattering of the virtual boson off the struck parton, where the corresponding cross section is the sum of the elastic photon-parton scatterings weighted by the PDF.
+Assuming $\gamma^*$-exchange, this leads to the expressions for the structure functions that are consistent with the Bjorken's observations.
+
+\begin{align}
+    F_1(x_\mathrm{Bj}) &= \frac{1}{2} \sum_i e^2_i f_i(x_\mathrm{Bj}),\nonumber \\
+    F_2(x_\mathrm{Bj}) &= x_\mathrm{Bj} \sum_i e^2_i f_i(x_\mathrm{Bj}),\\
+    F_3(x_\mathrm{Bj}) &= 0,\nonumber 
+\end{align}
+
+
+\noindent
+where $e_i$ is the fractional charge of the proton carried by the struck parton.
+One may also find that the longitudinal structure function, $F_L = F_2 - 2x_\mathrm{Bj}F_1$, vanishes in the parton model (Callan-Gross relation).
+
+
+
+
+
+
+
+
+
+With the development of QCD, one can formulate a more modern understanding of the $ep$ DIS that accounts for the dynamics of QCD, e.g., hadronization due to QCD confinement and asymptotic freedom.
+The partons are replaced with quarks and gluons which are no longer free, except in the limit $Q^2 \rightarrow \infty$ and the scattering process is convoluted with the QCD interactions among all participants.
+In the context of QCD, this convolution is treated by the QCD \emph{factorization}.
+
+The factorization scheme separates the structure functions and, in turn, the cross section into two parts: the short-distance interaction between the exchange boson and the struck parton, and the long-distance interaction between the struck quark and the spectators in the proton remnant.
+The QCD factorization for the structure functions $F_j (j = 1,2,3)$ is given by,
+
+\begin{equation}
+    F_j(x_\mathrm{Bj},Q^2) = C^i_j \otimes f_i = \sum_{i=q,\bar{q},g} \int^1_{x_\mathrm{Bj}} \frac{dx}{x} \;  C_j^i(\frac{x_\mathrm{Bj}}{x}, \frac{Q^2}{\mu_\mathrm{F}^2}, \alpha_s)\;  f_i(x, \mu_\mathrm{F}^2),
+\end{equation}
+    
+\noindent
+where the coefficient function $C^i_j$ for a parton with an index $i$ running over all quarks, anti-quarks, and gluons is process-dependent and describes the perturbative part of the scattering process.
+Analogous to Equation~\ref{eq:p_exp}, $C^i_j$ can be expanded perturbatively in a power series of $\alpha_s$ as,
+
+\begin{equation}
+    C^i_j = \sum_k c^i_{j,k} \alpha_s^k.
+\end{equation}
+
+\noindent
+The description for the non-perturbative long-distance interactions is absorbed into the PDFs, $f_i$, which pick up a dependence on the factorization scale, $\mu_\mathrm{F}$.
+Qualitatively, $\mu_\mathrm{F}$ can be interpreted as the duration over which the QCD interactions between the struck parton and the spectators are averaged.
+The value of $\mu_\mathrm{F}$ is often chosen to reflect the experimental time scale, $\mu_\mathrm{F}^2 = Q^2$.
+The leading order Feynman diagram of DIS in the scope of the QCD-modified parton model is illustrated in Figure~\ref{fig:DIS_LO_Parton_QCD}.
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+%\includegraphics[width=0.5\textwidth]{figures/DIS_LO_Parton.pdf}
+\includegraphics[width=0.5\textwidth]{figures/DIS_LO_Parton_QCD.pdf}
+\end{center}
+\caption{
+Leading order Feynman diagram of DIS as seen in the QCD-modified parton model
+}
+\label{fig:DIS_LO_Parton_QCD}
+\vfill
+\end{figure}
+
+
+
+The PDFs in the scope of the modified parton model have a few important features:
+they represent the partonic structure of the proton, independent of the scattering process, i.e., they are universal;
+they are non-perturbative and need to be determined experimentally;
+their evolution in the scale $\mu_\mathrm{F}$, however, can be computed by the means of the renormalization group techniques.
+
+One of the most popular methods for the scale-evolution of PDFs is given in the form of the DGLAP\footnote{Dokshitzer-Gribov-Lipatov-Altarelli-Parisi} evolution equations~\cite{Altarelli:1977zs}:
+
+\begin{equation}
+\mu_\mathrm{F}^2 \frac{d}{d\mu_\mathrm{F}^2} f_i(x,\mu_\mathrm{F}^2) = \sum_{j = q,\bar{q},g} \int_{x}^1 \frac{dx'}{x'} P_{ij} (\frac{x}{x'}, \alpha_s) \; f_j(x', \mu_\mathrm{F}^2).
+\end{equation}
+
+\noindent
+where $P_{ij}$ are referred to as the splitting functions and describe the probability of finding parton $i$ with a momentum fraction $x$ emitted from parton $j$ with a momentum fraction $x'$.
+These splitting functions can also be calculated perturbatively at a sufficiently large scale.
+The significance of the QCD evolution is that a measurement in one region in $Q^2$ can be extrapolated into other region, which greatly improves the predictive power of pQCD.
+
+
+
+
+%\subsection{Parton Distribution Function}
+\subsection{Hadron-Hadron Collision}
+\label{sec:ppcollision}
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.5\textwidth]{figures/pp_LO.pdf}
+\end{center}
+\caption{
+Leading order Feynman diagram of hadron-hadron collision.
+}
+\label{fig:pp_LO}
+\vfill
+\end{figure}
+
+Collisions between two hadrons are typically much more difficult to analyze than DIS due to the overlapping structure of the two colliding hadrons.
+However, their advantage lies with the large achievable collision energy, which in turn corresponds to higher production rate of massive particles.
+Figure~\ref{fig:pp_LO} illustrates a typical LO Feynman diagram of a hadron-hadron collision, $h_A h_B \rightarrow X$.
+Each hadron $A/B$ emits a parton $a / b$ with a momentum fraction $x_a / x_b$ whose contribution to its originating hadron is described by a PDF, $f_{a/A}(x_a) / f_{b/B}(x_b)$.
+A factorization scheme can be devised for this case, similar to that of DIS, in consideration of two hadronic contributions as,
+
+\begin{equation}
+\label{eq:pp_factorization}
+    \sigma_{AB \rightarrow X} = \sum_a \sum_b \int dx_a \int dx_b \; \hat{\sigma}_{ab \rightarrow X} (x_a,x_b,\mu_\mathrm{F},\mu_\mathrm{R}) \; f_{a/A}(x_a, \mu_\mathrm{F}^2) \; f_{b/B}(x_b, \mu_\mathrm{F}^2).
+\end{equation}
+
+
+\noindent
+As in DIS, the perturbative parts of the cross section are collectively represented by the partonic cross section, $\hat{\sigma}_{ab \rightarrow X}$, and the non-perturbative parts, by the PDFs.
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.5\textwidth]{figures/pp_DY.pdf}
+\end{center}
+\caption{
+Leading order Feynman diagram of Drell-Yan reaction in $pp$ collision.
+}
+\label{fig:pp_DY}
+\vfill
+\end{figure}
+
+
+
+
+One particular $pp$-collision process of importance is the Drell-Yan reaction~\cite{Drell:1970wh,Collins:1985ue,Bodwin:1984hc}.
+A Drell-Yan process involves annihilation of a quark-antiquark pair, which subsequently produces a electroweak boson, as shown in Figure~\ref{fig:pp_DY}.
+Depending on the type of the emitted boson, this process is categorized as "neutral-current", when the emitted boson is $Z$ or $\gamma^*$, or "charged-current", when it involves $W^\pm$, analogous to the classification of inclusive DIS measurements.
+
+
+The implication of non-zero cross section of Drell-Yan process, measured for the first time in~\cite{Christenson:1970um}, is significant; 
+the proton is more than just a collection of three quarks; there must also exist antiquarks in the proton.
+This revelation, along with the observations from DIS experiments using antileptons, led to a picture in which the proton is a dynamical system of three lone quarks, or the valence quarks, in a sea of quark-antiquark pairs and gluons coming in and out of existence via gluon splitting and quark-antiquark annihilation.
+Nowadays, these quark-antiquark pairs and gluons are collectively referred to as the proton sea, and the quarks and antiquarks, in particular, are called the sea quarks. 
+
+
+
+Naturally, the Drell-Yan reaction is an excellent probe of the proton sea as the cross section is sensitive to the antiquark contents of the proton. 
+The leptonic decay channel of the emitted boson brings an added benefit of clean identification of the reaction.
+This is largely due to the lack of QCD interaction from the final state leptons, preventing further QCD convolution.
+%It also demonstrates striking similarities with DIS, which we shall explore below.
+The kinematics of Drell-Yan processes are most often represented by the squared momentum transfer, $q^2$, the boson rapidity, $y$, and the momentum fractions, $x_a$ and $x_b$.
+
+\begin{equation*}
+    q^2 = (k_l + k_{\bar{l}} )^2 = M^2 = (x_a p_A + x_b p_B)^2 \approx s x_a x_b
+\end{equation*}
+\begin{equation}
+\label{eq:DYkinematics}
+y = \frac{1}{2} \ln \frac{q^0 + q^3}{q^0 - q^3}
+\qquad x_a = \sqrt{\frac{q^2}{s}} e^{-y}
+\qquad x_b = \sqrt{\frac{q^2}{s}} e^{y} 
+\end{equation}
+
+
+\noindent
+where $p_A$, $p_B$, $k_l$, and $k_{\bar{l}}$ represent the four-momenta of the incoming hadron $A$ and $B$, and the final state lepton and antilepton, respectively;
+$s$ is the squared center-of-mass energy $s = (p_A + p_B)^2$;
+$M$ is the invariant mass of the $l\bar{l}$ pair;
+$q^2$ is also identical to the partonic center-of-mass energy, $\hat{s} = (x_a p_A + x_b p_B)^2 = q^2$.
+At leading order, the partonic cross section of a Drell-Yan process can be inferred from the cross section for $e^+e^- \rightarrow l{\bar{l}}$ reaction, with the $e^+e^-$ replaced with $q\bar{q}$.
+
+\begin{equation}
+    \hat{\sigma} (q{\bar{q}} \rightarrow l{\bar{l}}) \; 
+    = \frac{e_q^2}{3} \; \sigma (e^+e^- \rightarrow l{\bar{l}}) \;
+    = \frac{4 \pi e_q^2 \alpha_\mathrm{EM}^2}{9\hat{s}}
+\end{equation}
+
+\noindent
+where $e_q$ is the fractional charge of the quark, and the factor $\frac{1}{3}$ represents the probability of the $q\bar{q}$ pair being color-neutral.
+The hadronic expression can be obtained by using the factorization scheme given in Equation~\ref{eq:pp_factorization} taking the sum over all possible combinations of quark $a$ and $b$.
+
+\begin{equation}
+\label{eq:DY1}
+    \frac{d\sigma (pp \rightarrow l\bar{l})}{dx_a dx_b} = \frac{4 \pi \alpha_\mathrm{EM}^2}{9q^2}
+    \sum e_q^2 \; [f_{a/A}(x_a) \bar{f}_{b/B} (x_b) \; + \; \bar{f}_{a/A}(x_a) f_{b/B}(x_b)]
+\end{equation}
+
+\noindent
+Rewriting the expression in terms of the measurable quantities $M$ and $y$,
+
+\begin{equation}
+\label{eq:DY2}
+    \frac{d\sigma (pp \rightarrow l\bar{l})}{dM dy} = \frac{8 \pi \alpha_\mathrm{EM}^2}{9Ms}
+    \sum e_q^2 \; [f_{a/A}(x_a) \bar{f}_{b/B} (x_b) \; + \; \bar{f}_{a/A}(x_a) f_{b/B}(x_b)].
+\end{equation}
+
+
+
+
+\begin{comment}
+
+The expression for the partonic cross section can be constructed similar to inclusive DIS as follows:
+
+\begin{equation}
+    d\sigma(q_a\bar{q}_b \rightarrow X) \sim L_{\mu\nu}(q)W^{\mu\nu}(q, p_A, p_B)
+\end{equation}
+
+\noindent
+where $p_A$, $p_B$, and $q$ represent the four-momenta of the incoming hadron A and B and the emitted boson.
+The same analogy to Equations~\ref{eq:Wmn1} and~\ref{eq:Wmn2}, in conjunction with the current conservation $q_{\mu\nu}L^{\mu\nu} = q_{\mu\nu}W^{\mu\nu} = 0$, can be drawn to generalize the expression for $L^{\mu\nu}$ and $W^{\mu\nu}$ as,
+
+\begin{align}
+    L^{\mu\nu} &= (-g^{\mu\nu} + \frac{q^\mu q^\nu}{q^2}) L(q^2)\\
+    L_{\mu\nu}W^{\mu\nu} &= q^2 L(q^2)g_{\mu\nu}W^{\mu\nu} \nonumber
+\end{align}
+
+\noindent
+where the scalar function $L(q^2)$ depends on the emitted boson, but is calculable in perturbative QED.
+One can perform Feynman calculation on the quark line.
+Assuming $\gamma^*$-exchange, one obtains the following expression,
+
+\begin{equation}
+    g_{\mu\nu}W^{\mu\nu} = \frac{16\pi\alpha_\mathrm{EM}}{q^2} e_q^2 s,
+\end{equation}
+
+\noindent
+which results in the cross section,
+
+\begin{equation}
+    \sigma = \frac{4 \pi e_q^2 \alpha_\mathrm{EM}^2}{3 q^2}
+\end{equation}
+
+\noindent
+where $e_q$ represents the charge of participating quark.
+
+
+\end{comment}
+
+
+
+
+
+
+
+
+
+%\pagebreak
+
+
+\section{$\bar{d}$ and $\bar{u}$ Sea Quark Asymmetry}
+
+In pQCD, the proton sea quarks perturbatively arise from gluon-splitting into quark-antiquark pairs.
+Also, the mass difference between up and down quarks, the two most populous quarks in the proton sea, is small.
+These two components suggest that the proton sea consists of nearly an equal number of up and down quarks, $\bar{u}(x) = \bar{d}(x)$, and any asymmetry between the $\bar{d}$ and $\bar{u}$ flavors must originate from a non-perturbative source.
+
+
+The first conclusive evidence of the $\bar{d}$ and $\bar{u}$ flavor asymmetry was observed in the early 1990s by the New Muon Collaboration (NMC) at CERN~\cite{NewMuon:1991hlj,NewMuon:1993oys}.
+The NMC was a deep inelastic muon scattering experiment with hydrogen and deuterium targets.
+The underlying assumption of this experiment was (a) there is a charge symmetry between protons and neutrons, i.e., the description of the neutron structure can be deduced from that of the proton structure by switching up quarks with down quarks and vice versa, and (b) the nucleons are made only of the LFs: up, down and strange quarks.
+Based on these assumptions, one can characterize the $\bar{d}$ and $\bar{u}$ flavor asymmetry by measuring the change in the $F_2$ structure function when switching from a proton target to a neutron target.
+
+\begin{align}
+\label{eq:Gottfried}
+    S_G & = \int_0^1 \frac{dx}{x} [ F_2^p(x) - F_2^n(x) ] \nonumber \\
+    & = \frac{1}{3} - \frac{2}{3}\int^1_0 dx [\bar{d}(x) - \bar{u}(x)] 
+\end{align}
+    
+\noindent
+This is also referred to as the Gottfried sum rule~\cite{Gottfried:1967kk}.
+If the flavor symmetry between $\bar{d}$ and $\bar{u}$ is conserved, that is $\int dx \; \bar{d}(x) = \int dx \; \bar{u}(x)$, the integral over the sum yields $S_G = 1/3$.
+However, the NMC obtained an experimental value $S_G =  0.235 \pm 0.026$, implying that there are more down quarks in the proton sea than up quarks.
+This result reconfirmed the inapplicability of pQCD in explaining the $\bar{d}$ and $\bar{u}$ asymmetry as down quarks have a larger mass than up quarks, albeit only slightly, which should result in a slightly smaller contribution from down quarks to the proton sea than the up-quark contribution.
+
+
+
+%In more recent years, the $\bar{d}$ and $\bar{u}$ flavor asymmetry and its dependence in the partonic momentum fraction, $x$, are studied predominantly in Drell-Yan measurements, such as those at the NuSea/E866~\cite{NuSea:1998kqi,NuSea:2001idv} and the SeaQuest/E906~\cite{SeaQuest:2021zxb} experiments.
+
+
+
+
+
+
+
+Various non-perturbative models were soon proposed in attempts to explain the $\bar{d}$ and $\bar{u}$ flavor asymmetry.
+These proposals are reviewed in detail elsewhere~\cite{Kumano:1997cy,Garvey:2001yq}.
+A brief summary of some of these models and their implications is given below:
+
+\begin{itemize}
+    \item Pauli-blocking model
+    
+    The initial attempt by R. Field and R. Feynman in the 1970s~\cite{Field:1976ve} was based on the Pauli exclusion principle.
+    It tried to explain the asymmetry observed in earlier measurements at SLAC~\cite{Bodek:1973dy,Stein:1975yy}\footnote{These measurements were much less decisive than the NMC measurement due to their large uncertainties.}.
+    In this proposal, the large up-quark content in the proton exerts a high Pauli-suppression when $u\bar{u}$ pairs are produced in the proton sea.
+    Numerical calculations of the sea quark probabilities in the first several modes in the MIT bag theory were performed in~\cite{Donoghue:1977qp}, although the result obtained neither the total probability nor the exact dependence on the partonic momentum fraction $x$.
+    Nevertheless, one may estimate the integrated effect by simply counting the number of available color states. 
+    For example, in the $1+1$ bag picture, one obtains a $\bar{d}$ and $\bar{u}$ flavor asymmetry of $\bar{d}=2\bar{u}$ because two of the three available color states for $\bar{u}$ are occupied by the valance $u$ quarks, whereas only one is occupied by the valance $d$ quark for $\bar{d}$.
+    Expanding this analogy to $3+1$ picture, one obtains
+
+    \begin{equation*}
+        \frac{\bar{d}}{\bar{u}} = \frac{5}{4}.
+    \end{equation*}
+    
+    The probability calculations were confirmed again later in~\cite{Steffens:1996bc}.
+    However, it was also noted that an additional complication arising from the antisymmetrization of quarks produces additional diagrams for $u\bar{u}$ production, possibly overcoming the Pauli-blocking mechanism.
+    Other interpretations~\cite{Melnitchouk:1991ui,Schreiber:1991qx} suggest that a small ($\sim10\;\%$) contribution from the Pauli-blocking mechanism along with pionic contributions (discussed in the next bullet) can explain the NMC result.
+    
+    
+    \item Meson cloud model
+    
+    
+    \begin{figure}[h]
+    \vfill
+    \begin{center}
+    \includegraphics[width=0.6\textwidth]{current/figures/Sullivan.pdf}
+    \end{center}
+    \caption{
+    Feynman diagram of the Sullivan process.
+    }
+    \label{fig:sullivan}
+    \vfill
+    \end{figure}
+    
+    The idea of using virtual mesons in DIS to understand the proton structure stems from the proposal by J. Sullivan in the 1970s~\cite{Sullivan:1971kd}.
+    In his proposal, the proton decays into a pion and a nucleon within a time window allowed by the uncertainty principle, as shown in Figure~\ref{fig:sullivan}.
+    Then, antiquark distributions in the proton can be related to the corresponding antiquark distributions in the pion.
+    This idea was revisited later to explain the $\bar{d}$ and $\bar{u}$ flavor asymmetry observed from the NMC measurement in the 1990s~\cite{Melnitchouk:1991ui,Schreiber:1991qx,Henley:1990kw,Kumano:1990mm,Kumano:1990mj,Kumano:1991em}.
+    
+    In the meson cloud models, a pion cloud exists in the proton.
+    The proton state is then a linear combination of different meson-baryon states as
+    
+    \begin{align}
+        \state{p} &= \sqrt{1-a-b} \state{p_0} \nonumber \\
+        &- \; \sqrt{\frac{a}{3}} \state{p_0 \pi^0}
+        \quad\;\; + \sqrt{\frac{2a}{3}} \state{n_0\pi^+} \nonumber \\
+        &+\; \sqrt{\frac{b}{2}} \state{\Delta^{++}_0\pi^-}
+        \;-\; \sqrt{\frac{b}{3}} \state{\Delta^{+}_0\pi^0}
+        \;+\; \sqrt{\frac{b}{6}} \state{\Delta^{0}_0\pi^+},
+    \end{align}
+    
+    \noindent
+    taking into account only the symmetric proton state, $p_0$, and two meson-baryon states, $\pi N$ and $\pi \Delta$.
+    The coefficients $a$ and $b$ represent the fractions of $\pi N$ and $\pi \Delta$ configurations, respectively, and the numeric prefactors are obtained from the Clebsh-Gordan coefficients for the isospin states.
+    Then, the sea quark distributions can be expressed in terms of the $\pi N$ and $\pi \Delta$ density distributions in the proton, $f_\pi^N (x)$ and $f_\pi^\Delta (x)$, as
+    
+    \begin{align}
+        \bar{d} &= \frac{5}{6} a f_\pi^N (x) + \frac{1}{3} b f_\pi^\Delta (x) + \frac{1}{2} S(x), 
+        \nonumber\\
+        \bar{u} &= \frac{1}{6} a f_\pi^N (x) + \frac{2}{3} b f_\pi^\Delta (x) + \frac{1}{2} S(x),
+    \end{align}
+    
+    \noindent
+    where $S(x)$ represents the symmetric sea contribution.
+    The asymmetric term of the Gottfried sum in Equation~\ref{eq:Gottfried}, $I_\mathrm{AS}$, can be rewritten in relation to the pionic contributions as
+    
+    \begin{equation}
+        I_\mathrm{AS} \equiv \int_0^1 dx [\bar{d}(x) - \bar{u}(x)] = \frac{1}{3} [2a - b].
+    \end{equation}
+    
+    Another important quantity that participates in the kinematics-dependent expression for mesonic contributions to an antiquark distribution is the meson-baryon vertex form factor, $F_{MNB}$.
+    The following multipole expressions, up to the dipole term, and exponential expressions are often used as the exact expressions are unavailable:
+    
+    \begin{align}
+        F_{MNB}^\mathrm{monopole}(t) \;=\; & \frac{\Lambda_m^2 - m_M^2}{\Lambda_m^2 - t},
+        \nonumber \\
+        F_{MNB}^\mathrm{dipole}(t) \;=\; & \bigg(\frac{\Lambda_d^2 - m_M^2}{\Lambda_d^2 - t} \bigg)^2,
+        \nonumber \\
+        F_{MNB}^\mathrm{exponential}(t) \;=\; & \exp{\bigg(\frac{t-m_M^2}{\Lambda_e}\bigg)},
+    \end{align}
+    
+    \noindent
+    where $\Lambda_m$, $\Lambda_d$ and $\Lambda_e$ are the monopole, dipole and exponential cutoff parameters, respectively, and related through $\Lambda_m = 0.62 \Lambda_d = 0.78 \Lambda_e$, as suggested in~\cite{Kumano:1990mm,Kumano:1990mj}.
+    
+    
+    \begin{figure}[h]
+    \vfill
+    \begin{center}
+    \includegraphics[width=0.6\textwidth]{current/figures/mesoncloud.png}
+    \end{center}
+    \caption{
+    The contributions to $\bar{u}(x) - \bar{d}(x)$ from $p \rightarrow \pi N$ and $p \rightarrow \pi \Delta$ processes as suggested by the meson cloud models~\cite{Kumano:1990mm,Kumano:1991em}.
+    }
+    \label{fig:mesoncloud}
+    \vfill
+    \end{figure}
+    
+    
+    Figure~\ref{fig:mesoncloud} illustrates the predictions of the asymmetric $x[\bar{u}(x)-\bar{d}(x)]$ distribution.
+    The dotted lines represent the positive $\pi \Delta$ and the negative $\pi N$ contributions with a fixed value of $\Lambda_d$ at $0.8 \gev$.
+    The solid lines represent the total effect combining the two contributions with different cutoff parameters spanning from $0.8$ to $1.2 \gev$.
+    Previously, issues with the meson cloud models have been raised in relation to Drell-Yan measurements performed at the NuSea/E866 experiment~\cite{NuSea:1998kqi,NuSea:2001idv} which indicated a sharply vanishing trend in the asymmetric $\bar{d}/\bar{u}$ ratio.
+    However, the recent measurement from SeaQuest/E906~\cite{SeaQuest:2021zxb} observes a non-vanishing trend beyond the valence region.
+    These Drell-Yan measurements are discussed in detail in the later portion of this section.
+    In addition, other virtual states beyond $\pi N$ and $\pi \Delta$ were included in the calculation in~\cite{Hwang:1991sn,Hwang:1991sd,Szczurek:1992gs,Pearce:1993xf,Holtmann:1996be}.
+    
+    
+    
+    \item Chiral model
+    
+    Instead of arising from the proton decay, pions can be also produced from constituent quarks.
+    A formalism can be established similar to the meson models based on the quark-induced pions.
+    Such an approach is often referred to as a chiral model and several iterations of this approach have been developed over the years~\cite{Eichten:1991mt,Cheng:1994zn,Cheng:1995ri,Suzuki:1997wv,Szczurek:1996tp,Song:1997bp,Ohlsson:1998ay}.
+    
+    In the chiral models, the proton is taken to be a composition of constituent up ($U$) and down ($D$) quarks and Goldstone bosons.
+    Pions are then emitted by the constituent quarks as
+    
+    \begin{align}
+        U &\rightarrow (1-\frac{3}{2}\alpha)u + \alpha \pi^+ d + \frac{1}{2} \alpha \pi^0 u
+        &\rightarrow&& u + \alpha(- \frac{1}{4} u + \frac{1}{4} \bar{u} + \frac{5}{4}d + \frac{5}{4}\bar{d})
+        \nonumber \\
+        D &\rightarrow (1-\frac{3}{2}\alpha)d + \alpha \pi^- u + \frac{1}{2} \alpha \pi^0 d
+        &\rightarrow&& d + \alpha(- \frac{1}{4} d + \frac{1}{4} \bar{d} + \frac{5}{4}u + \frac{5}{4}\bar{u}),
+    \end{align}
+    
+    \noindent
+    where $\alpha$ represents the probability of the $q\rightarrow q'\pi$ transition process.
+    Then, the proton is given by
+    
+    \begin{align}
+        p &= 2U + D \nonumber \\
+        &\rightarrow 2u + d + \frac{7}{4}\alpha (u+\bar{u}) + \frac{11}{4}\alpha (d+\bar{d})
+    \end{align}
+    
+    \noindent
+    The resulting asymmetric integration $I_\mathrm{AS}$ is then simply $(11/4 - 7/4)\alpha = \alpha$ and the maximum value of the asymmetric ratio $\bar{d}(x)/\bar{u}(x)$ is $11/7$.
+    Within the context of the chiral field theory~\cite{Manohar:1983md}, the coefficient $\alpha$ can be calculated.
+    Only considering pions, these models predict the value of $\alpha$ to be $0.083$, which is somewhat smaller than the experimental value from the NuSea/E866 measurement, $\alpha = 0.118 \pm 0.012$.
+    
+    %This view has been expanded to include the full $U(3)$ meson nonets~\cite{Cheng:1994zn,Cheng:1995ri,Cheng:1997tt}.
+    
+    
+    \begin{figure}[h]
+    \vfill
+    \begin{center}
+    \includegraphics[width=0.6\textwidth]{current/figures/chiralmodel.png}
+    \end{center}
+    \caption{
+    The NuSea/E866 measurement~\cite{NuSea:1998kqi,NuSea:2001idv} compared to predictions generated from the meson cloud model~\cite{Kumano:1990mm,Kumano:1990mj,Kumano:1991em} with $\Lambda_d = 1.0 \gev$ (A) and $\Lambda_d = 0.8 \gev$ (B) and the chiral model~\cite{Eichten:1991mt,Szczurek:1996tp}.
+    }
+    \label{fig:chiralmodel}
+    \vfill
+    \end{figure}
+    
+    
+    In Figure~\ref{fig:chiralmodel}~\cite{NuSea:1998tww}, the NuSea/E866 measurement is compared with the meson cloud model~\cite{Kumano:1990mm,Kumano:1990mj,Kumano:1991em} and the chiral model~\cite{Eichten:1991mt,Szczurek:1996tp}.
+    The dipole parameter, $\Lambda_d$, in the meson cloud model is varied between $0.8$ and $1.0 \gev$.
+    Good agreement between the data and these model predictions indicate that the virtual meson components play an important role in understanding the formation of the proton structure, whether they originate from the constituent quarks of the proton or the proton itself.
+    
+    
+    
+    
+    \item Lattice QCD
+    
+    
+    \begin{figure}[h]
+    \vfill
+    \begin{center}
+    \includegraphics[width=0.8\textwidth]{current/figures/LQCDdiagrams.png}
+    \end{center}
+    \caption{
+    The leading-twist contributions to the proton sea~\cite{Liu:1993cv}.
+    Quark propagators are involved in the connected diagram (a) and the disconnected diagram (c).
+    Antiquarks are invovled in (b) and (c).
+    }
+    \label{fig:latticeQCDdiagrams}
+    \vfill
+    \end{figure}
+    
+    
+    Lattice QCD is perhaps the most fundamental approach to understand how the evolution of the non-perturbative physics takes place.
+    An initial attempt~\cite{Liu:1993cv} to explain the $\bar{d}$ and $\bar{u}$ flavor asymmetry within the framework of lattice QCD was proposed soon after the asymmetry was confirmed.
+    This proposal describes the sea quark densities in the proton with a set of diagrams shown in Figure~\ref{fig:latticeQCDdiagrams}.
+    The loop in the disconnected diagram shown in Figure~\ref{fig:latticeQCDdiagrams} (c) is generated by gluons, and thus contributes a negligible amount to the asymmetry, given $m_d \sim m_u$. 
+    Therefore, the asymmetry must come from the loop diagrams shown in Figrue~\ref{fig:latticeQCDdiagrams} (a) and (b).
+    
+    
+    \begin{figure}[h!]
+    \vfill
+    \begin{center}
+    \hspace{0.1\textwidth}\includegraphics[width=0.7\textwidth]{current/figures/lattice1.png}\\
+    \includegraphics[width=0.7\textwidth]{current/figures/lattice2.png}\\
+    \hspace{0.06\textwidth}\includegraphics[width=0.65\textwidth]{current/figures/lattice3.png}
+    \end{center}
+    \caption{
+    Lattice QCD predictions of the $u(x)-d(x)$ distribution based on large-momentum effective field theory~\cite{Ji:2014gla,PhysRevLett.110.262002}.
+    The sea quark distribution is given by $\bar{u}(x)-\bar{d}(x) = u(-x) - d(-x)$.
+    Predictions are from~\cite{Alexandrou:2021oih} (top),~\cite{PhysRevD.97.014505} (middle), and~\cite{PhysRevD.96.094503} (bottom).
+    }
+    \label{fig:latticeresults}
+    \vfill
+    \end{figure}
+    
+    In recent years, an approach based on large-momentum effective field theory has been proposed~\cite{Ji:2014gla,PhysRevLett.110.262002}.
+    According to this proposal, one can start by calculating a “quasi-PDF”, which is defined as a  spatial correlation function of partons in a moving proton.
+    In the limit where $p_Z \rightarrow \infty$, the quasi-PDF becomes the normal PDF.
+    This approach allows for calculations of PDFs in a $x$-dependent form.
+    Exploratory studies~\cite{Alexandrou:2021oih,PhysRevD.98.074021,PhysRevD.96.094503,PhysRevD.97.014505} have been made to directly access the sea quark distributions based on this approach, as shown in Figure~\ref{fig:latticeresults}.
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    \item Instanton Model
+    
+    An instanton is a non-perturbative fluctuation in the gluon field.
+    In the instanton model~\cite{Dorokhov:1991pv,Dorokhov:1993fc}, quark-antiquark pairs arise as a result of interactions between an instanton and a valence quark.
+    During the interaction, the valence quark flips its helicity while producing a quark-antiquark pair with a different flavor, e.g., $u^\uparrow \rightarrow u^\downarrow d^\uparrow \bar{d}^\downarrow$.
+    This naturally explains the excess $\bar{d}$ in the proton sea.
+    However, the model fails to provide predictions that are consistent with the experimental finding in the kinematic limit, $x \rightarrow 1$.
+    
+    
+    
+    
+    
+    
+\end{itemize}
+
+
+
+
+
+
+
+In more recent years, the kinematic dependence of the $\bar{d}$ and $\bar{u}$ flavor asymmetry is also measured.
+Predominantly, Drell-Yan experiments, such as those at the NuSea/E866 and the SeaQuest/E906 experiments, are used to perform such measurements.
+SIDIS experiments, such as the HERMES experiment~\cite{HERMES:1998uvc}, also provide complementary measurements.
+These Drell-Yan experiments probe the flavor asymmetry by measuring the cross-section ratio between $pp$ and $pd$ Drell-Yan reactions.
+Assuming that a deuteron is a collection of a free proton and a free neutron, i.e., neglecting the nuclear effects, the cross-section ratio, $\sigma^{pd}/2\sigma^{pp}$, can be expressed as follows:
+
+\begin{equation}
+    \frac{\sigma^{pd}}{2\sigma^{pp}} \approx \frac{1}{2} \bigg[1 + \frac{\sigma^{pn}}{\sigma^{pp}}\bigg]
+\end{equation}
+
+\noindent
+From the expressions for the Drell-Yan cross section in~\Cref{eq:DY1,eq:DY2}, one obtains
+
+
+\begin{align}
+    \frac{\sigma^{pd}}{2\sigma^{pp}} &=
+    \frac{1}{2}[1 + \frac{\frac{4}{9}u(x_b)\bar{d_t}(x) + \frac{1}{9}d(x_b)\bar{u}(x_t)}{\frac{4}{9}u(x_b)\bar{u}(x_t) + \frac{1}{9}d(x_b)\bar{d}(x_t)}]\\
+    &= \frac{1}{2} \bigg[1 + \frac{\bar{d}(x_t)}{\bar{u}(x_t)}\bigg] 
+    \frac{1+\frac{d(x_b)}{4u(x_b)}}{1+\frac{d(x_b)\bar{d}(x_t)}{4u(x_b)\bar{u}(x_t)}}, \nonumber
+\end{align}
+    
+\noindent
+where $x_b$ and $x_t$ represent the partonic momentum fraction of the quark from the beam side, and one from the target size, respectively.
+Assuming the valence quark ratio $u = 2d$,
+
+
+\begin{equation}
+\label{eq:DYratio}
+    \frac{\sigma^{pd}}{2\sigma^{pp}} \approx \frac{1}{2} \bigg[1 + \frac{\bar{d}(x_t)}{\bar{u}(x_t)}\bigg].
+\end{equation}
+
+\noindent
+As seen in Equation~\ref{eq:DYratio}, the Drell-Yann cross-section ratio, $\frac{\sigma^{pd}}{2\sigma^{pp}}$, provides a unique sensitivity to the $\bar{d}/\bar{u}$ sea quark ratio.
+An important feature of this result is that the sensitivity is preserved well into the valence dominated region, $x > 0.2$.
+
+
+
+
+%the NA51~\cite{NA51:1994xrz}
+%HERMES~\cite{HERMES:1998uvc}
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.9\textwidth]{current/figures/SeaQuest.png}
+\end{center}
+\caption{
+Measurements of $\bar{d}/\bar{u}$ as a function of the parton momentum fraction $x$ extracted from Drell-Yan experiments~\cite{SeaQuest:2021zxb}.
+}
+\label{fig:seaquest}
+\vfill
+\end{figure}
+
+Figure~\ref{fig:seaquest} is a comparison between the two Drell-Yan measurements from the NuSea and SeaQuest experiments.
+These measurements demonstrate good agreement in the region of the partonic momentum fraction $x < 0.2$.
+However, a discrepancy is observed beyond the valence region, $x > 0.2$.
+The NuSea experiment found evidence of a larger-than-expected $\bar{d}/\bar{u}$ flavor asymmetry, especially around the valance region.
+However, the asymmetry quickly vanishes in the higher $x$ regime, $x \sim 0.3$.
+On the other hand, the SeaQuest experiment, which provides sensitivity over a larger span in $x$ and higher statistics, observed that the $\bar{d}/\bar{u}$ ratio continues to rise beyond the valence region, while closely reproducing the NuSea measurement in the below-valance regime.
+This tension motivates complementary measurements using different physics processes.
+The authors of~\cite{Melnitchouk:1998rv} conclude that the aforementioned QCD models fail to explain the sharply vanishing trend found in the NuSea measurement.
+For the SeaQuest measurement, no consensus has been established on the degree of agreement between the down-quark-dominated trend seen in the experimental measurement and these models at the time of writing. 
+However, the JAM\footnote{Jefferson lab Angular Momentum} collaboration reports that some agreement is observed between the theory calculation based on the pion models and the latest JAM global PDF fits~\cite{Cocuzza:2021cbi}, as shown in Figure~\ref{fig:pionjam}.
+While they both suggest down quark dominance in all region in $x$, the agreement in the exact $x$ dependence is not conclusive.
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.75\textwidth]{current/figures/PionJAM.png}
+\end{center}
+\caption{
+Comparison of the theory calculation based on the pion models and JAM global PDF fits~\cite{Cocuzza:2021cbi}.
+The width of the bands represents the uncertainty in the corresponding calculation.
+}
+\label{fig:pionjam}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+\subsection{$W^{+}/W^{-}$ Production in $pp$ Collisions}
+\label{sec:WatSTAR}
+
+A strong candidate for the complementary processes sensitive to the $\bar{d}$ and $\bar{u}$ flavor asymmetry is $W$ production in $pp$ collisions, for example, at the STAR\footnote{Solonoidal Tracker At RHIC} experiment at RHIC\footnote{Relativisitic Heavy Ion Collider, Upton, NY}.
+The STAR experiment is able to provide new and complementary information about the $\bar{d}/\bar{u}$ flavor asymmetry, from a different reaction channel, $W^\pm$ production, at a large momentum scale, $Q^2 = M^2_W$, and the RHIC facility can provide a sufficient number of $W$-producing events by supporting high collision energy up to $\sqrt{s} = 510 \unit{GeV}$.
+
+The production of a $W^+$ ($W^-$) boson and its subsequent leptonic decay are shown in Equation~\ref{e1}.
+
+\begin{equation}
+\label{e1}
+u + \bar{d} \rightarrow W^+ \rightarrow e^+ + \nu \qquad (d + \bar{u} \rightarrow W^- \rightarrow e^- + \bar{\nu})
+\end{equation}
+
+\noindent
+At leading order, $W$ production in $pp$ collisions arise from $u\bar{d}$ and $\bar{u}d$ fusion.
+Thus, the $W$ cross-section ratio, $\sigma_{W+}/\sigma_{W-}$, is directly proportional to the $\bar{d}$ and $\bar{u}$ antiquark PDFs, as shown in Equation~\ref{e2}~\cite{Soffer:2014upa}, and can be used to probe the sea quark distributions.
+
+\begin{equation}
+\label{e2}
+\frac{\sigma_{W+}}{\sigma_{W-}} = \frac{\bar{d}(x_1) u(x_2) + \bar{d}(x_2) u(x_1)}{\bar{u}(x_1) d(x_2) + \bar{u}(x_2) d(x_1)}
+\end{equation}
+
+\noindent
+where $x_1$ and $x_2$ represent the partonic momentum fraction of the participating quarks from the two protons.
+One may evaluate the cross-section ratio in two different regions of $x_1$ and $x_2$,
+
+\begin{equation}
+    \frac{d\sigma_{W+}}{d\sigma_{W-}} \;\; \sim \;\;
+    \begin{matrix}
+    {\displaystyle \frac{u(x_1)}{d(x_1)} \frac{\bar{d}(x_2)}{\bar{u}(x_2)}}, & \textrm{for} \; x_1 \gg x_2, \\[15pt]
+    {\displaystyle \frac{u(x)}{d(x)} \frac{\bar{d}(x)}{\bar{u}(x)}}, & \textrm{for} \; x_1 = x_2 = x,
+    \end{matrix}
+\end{equation}
+    
+\noindent
+where the symmetric behavior is expected for $x_1 \leftrightarrow x_2$.
+The valence quark ratio, $d(x)/u(x)$, is well known.
+Thus, one can obtain the $\bar{d}/\bar{u}$ flavor asymmetry from the $W^\pm$ cross-section ratio measurements.
+However, the reconstruction of the $W$-boson is not readily available because a portion of final state information is lost via neutrino production.
+One way to overcome this limitation is to perform the experiment by identifying the electrons arising from the decay and extract the flavor asymmetry from the electron information, as suggested in~\cite{Yang:2009hh}.
+The resulting cross-section ratio of $W^{\pm}$ production and the subsequent decay into electron-neutrino pair is given in terms of the leptonic rapidity, $y_e = \frac{1}{2} \ln \frac{E_e + p_{z,e}}{E_e - p_{z,e}}$, by
+
+\begin{equation}
+    R_W(y_e) = \frac{d\sigma (q\bar{q} \rightarrow W^+ \rightarrow e^+\nu) / dy_e}{d\sigma (q\bar{q} \rightarrow W^- \rightarrow e^-\bar{\nu}) / dy_e}.
+\end{equation}
+
+\noindent
+where $E_e$ and $p_{z,e}$ are the energy and longitudinal momentum of the electron, respectively.
+This leptonic cross-section ratio, $R(y_e)$, is effectively the $q\bar{q} \rightarrow W^\pm$ ratio that is sensitive to the $\bar{d}/\bar{u}$ ratio from Equation~\ref{e2}, convoluted with the relevant $W \rightarrow e\nu$ decay, which can be expressed as
+
+\begin{equation}
+\label{eq:Wangular}
+    \frac{d\sigma (W^\pm \rightarrow e\nu)}{d \cos \theta} \propto (1 \pm \cos \theta)^2,
+\end{equation}
+
+\noindent
+where $\theta$ is the angle between the electron direction and the $W$ polarization.
+
+
+
+
+The kinematics of the final-state electron in relation to the boson kinematics can be seen as the electron bisecting the boson energy, $\hat{s}$, as
+
+\begin{equation}
+    \sqrt{\hat{s}} = E_e + E_\nu = 2E_e.
+\end{equation}
+
+\noindent
+In the limit $E_e \gg m_e$, $E_e$ can be simply replaced with $p_e$ which can then be decomposed into the transverse, $p_{\mathrm{T},e} = p_e \sin\theta$, and longitudinal, $p_{z,e} = p_e \cos\theta$, components.
+Ultimately, the following relations arise:
+
+\begin{align}
+    p_{\mathrm{T},e}^2 &= \frac{\hat{s}}{4} \sin^2\theta, \nonumber \\
+    \cos\theta &= \sqrt{1 - \frac{4 p_{\mathrm{T},e}^2}{\hat{s}}}, \nonumber \\
+    \frac{d\cos\theta}{p_{\mathrm{T},e}^2} &= \frac{2}{\hat{s}} \frac{1}{\cos\theta}.
+\end{align}
+
+
+\noindent
+Substituting this into the angular relation given in Equation~\ref{eq:Wangular}, one obtains the following expression for the cross section:
+
+\begin{align}
+\label{eq:jacobian}
+    \frac{d\sigma}{dp_{\mathrm{T},e}^2} &= \frac{d\sigma}{d\cos\theta} \frac{d\cos\theta}{dp_{\mathrm{T},e}^2} \nonumber \\
+    & \propto \frac{2 (1 \pm \cos\theta)^2 } {\hat{s} \cos\theta}
+\end{align}
+
+
+\noindent
+In an ideal situation where the $W$ boson is at rest, the boson energy $\hat{s}$ reduces to $M_W$ and the expression for the differential cross section obtains a singularity at $p_{\mathrm{T},e} = M_W/2$.
+This singularity manifests as a peak in the $W$ yield distribution that appears approximately in the half-mass region, $p_{\mathrm{T},e} = M_W/2$.
+This phenomenon is referred to as the Jacobian peak and frequently used at STAR to tag electrons that emerge from electroweak processes.
+In reality, the description for the Jacobian peak shown in Equation~\ref{eq:jacobian} is much more complicated due to the $W$ boson possibly carrying a non-zero transverse momentum ($\sqrt{\hat{s}} \neq M_W$) caused by QCD radiations~\cite{deFlorian:2010aa}.
+A full theoretical framework which studied these effects is available at~\cite{Nadolsky:2003ga}.
+
+
+
+
+
+As will be discussed in Section~\ref{sec:strangeness}, the recent $W/Z$ measurements by ATLAS observed an enhanced strange quark density in the proton~\cite{ATLAS:2016nqi}.
+Measurements of $W$ production at STAR can also provide complementary measurements to the ATLAS measurements by data at a lower $\sqrt{s}$ and larger values of $x$.
+
+
+
+
+Presented in Chapter~\ref{ch:WratioRHIC} is the measurement of $W^\pm$ cross-section ratio in unpolarized $pp$ collisions with RHIC data collected at STAR in 2017~\cite{Nam:2021wpi} as a probe of the $\bar{d}/\bar{u}$ flavor asymmetry.
+The experimental setup facilitated at the STAR experiment and the RHIC accelerator is also detailed along with the methods used to reconstruct relevant physics objects, such as tracks and interaction vertices.
+The selection of $W$ production events and its detection efficiency are also discussed here.
+The results are compared to various theory predictions with different PDF sets.
+
+
+
+
+
+
+
+
+
+\pagebreak
+
+
+
+\section{Strangeness in the Proton}
+\label{sec:strangeness}
+
+
+%Let us go back to the description of QCD in Section~\ref{th:SM}.
+%One may naively assume that QCD does not discriminate one flavor from another.
+%This leads to a perfect symmetry between the three light flavors having equal contributions to the sea quark components in nucleons.
+
+The flavor symmetry in the light flavor sea can be further broken in the strange sector.
+This asymmetry may manifest as a suppression in the strange quark density due to the large mass of the strange quark, as happens in the well established strange-quark suppression in fragmentation~\cite{ParticleDataGroup:2020ssz}.
+The initial assumption was that this symmetry breaking in fragmentation may also occur in the initial state of the proton.
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.9\textwidth]{current/figures/CCFR.png}
+\end{center}
+\caption{
+Strange quark density extracted from the CCFR neutrino-scattering experiment~\cite{CCFR:1994ikl}.
+The resulting strangeness suppression, $\kappa = \frac{\int^1_0 [xs(x,\mu^2) + x\bar{s}(x,\mu^2)]dx}{\int^1_0 [x\bar{d}(x,\mu^2) + x\bar{u}(x,\mu^2)]dx} = 0.536 \pm 0.109$, is consistent with the assumption of mass-suppressed strange-quark density in the proton.
+}
+\label{fig:CCFR}
+\vfill
+\end{figure}
+
+
+For large values of $x$, support for the strange-quark suppression has been found in earlier experiments, such as in dimuon productions in charged current neutrino DIS by the CCFR~\cite{CCFR:1994ikl} and NuTeV~\cite{NuTeV:2001dfo}, as well as the NOMAD~\cite{SAMOYLOV2013339} and CHORUS~\cite{Kayis_Topaksu_2011} neutrino scattering experiments.
+The result from the CCFR collaboration is shown in Figure~\ref{fig:CCFR}.
+However, the interpretation of these measurements depends on nuclear corrections and charm fragmentation, and no consensus has emerged on the exact level of suppression as a function of $x$.
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.7\textwidth]{current/figures/ATLAS.png}
+\end{center}
+\caption{
+Strange quark fraction, $R_s = \frac{s + \bar{s}}{\bar{d} + \bar{u}}$, extracted from recent $W$ and $Z$ measurements from ATLAS~\cite{ATLAS:2016nqi} in comparison to NNLO PDF sets.
+The result $R_s = 1.13 \pm 0.08$ is consistent with the assumption of unsuppressed strange-quark density in the proton.
+}
+\label{fig:ATLAS}
+\vfill
+\end{figure}
+
+
+On the other hand, the recent high precision measurements of inclusive $W$ and $Z$ production by the ATLAS collaboration~\cite{ATLAS:2011qdp,ATLAS:2016fij,ATLAS:2016nqi} report an unsuppressed strange sea in the low-x regime, as shown in Figure~\ref{fig:ATLAS}.
+A similar result was obtained in a combined global QCD analysis of inclusive $W$ and $Z$ data from both the ATLAS and CMS experiments~\cite{PhysRevD.98.014027}.
+This observation was also supported by the analysis of the ATLAS $W + c$ data~\cite{ATLAS:2014jkm}.
+However, the CMS $W + c$ data~\cite{CMS:2013wql,CMS:2018dxg} favor strangeness suppression also at high $x$.
+A re-evaluation of the LHC inclusive and $W + c$ measurements and the neutrino scattering measurements by NOMAD~\cite{SAMOYLOV2013339} and CHORUS~\cite{Kayis_Topaksu_2011} has been performed~\cite{Alekhin:2014sya,Alekhin:2017olj}, partly in an attempt to reconcile the factor-of-two discrepancy in the measured strange-quark densities.
+The resulting strange-quark parton distribution function (PDF) was reported to be inconsistent with the ATLAS fit~\cite{ATLAS:2016nqi}.
+
+
+
+\subsection{Charm Production in CCDIS}
+\label{sec:charmCC}
+
+
+\begin{figure}[h]
+\begin{subfigure}{0.45\textwidth}
+\phantomcaption
+\stackinset{l}{1cm}{b}{3cm}
+{(\roman{subfigure})}{\includegraphics[width=\textwidth]{figures/CharmCC_LO1.png}}
+\end{subfigure}
+\begin{subfigure}{0.45\textwidth}
+\phantomcaption
+\stackinset{l}{1cm}{b}{3cm}
+{(\roman{subfigure})}{\includegraphics[width=\textwidth]{figures/CharmCC_LO2.png}}
+\end{subfigure}
+
+\begin{subfigure}{0.45\textwidth}
+\phantomcaption
+\stackinset{l}{1cm}{b}{3cm}
+{(\roman{subfigure})}{\includegraphics[width=\textwidth]{figures/CharmCC_NLO1.png}}
+\end{subfigure}
+\begin{subfigure}{0.45\textwidth}
+\phantomcaption
+\stackinset{l}{1cm}{b}{3cm}
+{(\roman{subfigure})}{\includegraphics[width=\textwidth]{figures/CharmCC_NLO2.png}}
+\end{subfigure}
+
+\caption{
+Feynman diagrams of LO (top) and NLO (bottom) charm production in $e^+p$ CCDIS.
+The QPM process illustrated in (i) describes $s(d) \rightarrow c$ transitions.
+In the QPM process (ii) $\bar{c} \rightarrow \bar{s}(\bar{d})$, the charm in the final state arises from the associated charm quark in the proton remnant $X$.
+In the BGF processes, the incoming $W$ boson couples to (iii) an $s\bar{s} (d\bar{d})$ or (iv) a $c\bar{c}$ pair from the gluon in the proton, producing a $c\bar{s}$ pair in the final state.
+}
+\label{fig:CharmCC}
+\vfill
+\end{figure}
+
+
+
+\begin{figure}[h]
+\vfill
+\begin{center}
+\includegraphics[width=0.5\textwidth]{current/figures/CharmCC_QCD.png}
+\end{center}
+\caption{
+Feynman diagram of QCD charm process. The $c\bar{c}$ pairs from the final-state gluons, illustrated in the figure, are referred to as QCD charm in the text.
+}
+\label{fig:CharmCCQCD}
+\vfill
+\end{figure}
+
+
+
+
+
+Measurements of HF production in DIS provides an important opportunity to test the predictive power of pQCD as the large HF mass naturally provides a large momentum scale.
+While charm productions in NCDIS and in PHP processes have been extensively studied at HERA, it has not been measured in CCDIS owing to the suppression of CC reactions based on the $W$ mass, as discussed in Section~\ref{dis}.
+
+
+
+Similar to Equation~\ref{eq:ccdis}, the differential cross section of charm production in CCDIS at HERA, mediated by a $W$ boson, can be expressed in terms of the charm-associated structure functions, $F_i^c$, as follows:
+
+\begin{align}
+    \frac{d\sigma(e^\pm p \rightarrow \nu_e c X)}{dx_\mathrm{Bj}Q^2} = & \frac{G_F^2}{4 \pi x_\mathrm{Bj}} \; \frac{M_W^4}{(Q^2 + M_W^2)^2} \times \\
+    & [Y_+ F^c_2(x_\mathrm{Bj}, Q^2) \mp Y_- x_\mathrm{B}F^c_3(x_\mathrm{Bj}, Q^2) - y^2 F^c_L(x_\mathrm{Bj}, Q^2)]. \nonumber
+\end{align}
+
+\noindent
+The contribution from the longitudinal structure function, $F_L$, vanishes except at values of $y \approx 1$.
+In the limit where the charm mass is negligible, the charm part of the structure functions $F^{c}_{i}$ can be expressed in terms of different PDFs as follows:
+
+\begin{align}
+\label{eq:f2c1}
+  F^{c}_{2} &= 2x_\textrm{Bj} \Big\{C_{2,q} \otimes \Big[|V_{cd}|^{2} \big(d + \bar{c}\big) + |V_{cs}|^{2} \big(s + \bar{c}\big)\Big] +
+  2 \big(|V_{cd}|^{2} + |V_{cs}|^{2}\big) C_{2,g} \otimes g\Big\}, \nonumber \\
+  x_\mathrm{Bj}F^{c}_{3} &= 2x_\textrm{Bj} \Big\{C_{3,q} \otimes \Big[|V_{cd}|^{2} \big(d - \bar{c}\big) + |V_{cs}|^{2} \big(s - \bar{c}\big)\Big] +
+  \big(|V_{cd}|^{2} + |V_{cs}|^{2}\big) C_{3,g} \otimes g\Big\},
+\end{align}
+in $e^{+}p$ collisions, and
+
+\begin{align}
+\label{eq:f2c2}
+  F^{c}_{2} &= 2x_\textrm{Bj} \Big\{C_{2,q} \otimes \Big[|V_{cd}|^{2} \big(\bar{d} + c\big) + |V_{cs}|^{2} \big(\bar{s} + c\big)\Big] +
+  2 \big(|V_{cd}|^{2} + |V_{cs}|^{2}\big) C_{2,g} \otimes g\Big\}, \nonumber \\
+  x_\mathrm{Bj}F^{c}_{3} &= 2x_\textrm{Bj} \Big\{C_{3,q} \otimes \Big[|V_{cd}|^{2} \big(-\bar{d} + c\big) + |V_{cs}|^{2} \big(-\bar{s} + c\big)\Big]+
+  \big(|V_{cd}|^{2} + |V_{cs}|^{2}\big) C_{3,g} \otimes g\Big\},
+\end{align}
+
+
+\noindent
+in $e^{-}p$ collisions. Here $C_{i,j}$ are the coefficient functions for parton $j$ in structure-function $F_i$; the parameters $|V_{ij}|$ are the Cabbibo--Kobayashi--Maskawa  matrix elements.
+
+The expressions of the structure functions described in Equations~\ref{eq:f2c1} and~\ref{eq:f2c2} can be decomposed into the subprocesses illustrated in Figure~\ref{fig:CharmCC}.
+In CCDIS, single charm quarks in the final state already occur at the level of the Quark Parton Model (QPM) when either an incoming $s$ or $d$ quark is converted to a charm quark, or an incoming charm quark is converted to an $s$ or $d$ quark, as illustrated in Figure~\ref{fig:CharmCC} (i, ii).
+In the latter case, the single charm in the event arises from the associated charm quark in the proton remnant.
+In addition, single charms can arise from boson–gluon fusion (BGF) producing a $c\bar{s}$ $(c\bar{d})$ quark pair.
+In this case, the incoming virtual $W$ boson fuses with a gluon from the proton.
+The gluon splits into a $s\bar{s}$ $(d\bar{d})$ or $c\bar{c}$ pair in the initial state, as shown in Figure~\ref{fig:CharmCC} (iii, iv).
+All these $e+p$ processes lead to the same final state,
+
+\begin{equation*}
+    e^+p \rightarrow \bar{\nu}_e c\bar{s} (\bar{d}) X;
+\end{equation*}
+
+\noindent
+the charge conjugate channel is also true for $e^-p$ collisions.
+The characteristics of the events associated with the subprocesses and their association to particular kinematic configurations in the final state depend on the QCD scheme chosen.
+The Cabbibo-favored term in Equations~\ref{eq:f2c1} and~\ref{eq:f2c2} represents the subprocess depicted in Figure~\ref{fig:CharmCC} (i), which is directly sensitive to the strange quark content of the proton and can be used to constrain it.
+However, the extraction of the relevant part of the cross section is model dependent.
+
+
+In this thesis, three particular models are adopted:
+
+\begin{itemize}
+    \item NLO Fixed Flavor Number Scheme (FFNS)
+    
+    A certain number of quarks, $n_f$, are considered massless.
+    The others are treated as massive at all energy scales, thus they do not appear in the PDF evolution and the running $\alpha_s$ coupling constant.
+    In this thesis, $n_f = 3$ was used.
+    This model is most precise in the charm mass region, $Q^2 \sim m_c^2$.
+    Charm-mass effects are treated explicitly up to $O(\alpha_{s})$ in the matrix elements.
+    In this scheme, there is no charm-quark content in the proton, thus the charm QPM graph in Figure~\ref{fig:CharmCC} (ii) and its associated higher-order corrections do not occur.
+    This is compensated by a correspondingly larger gluon content in the proton, such that all initial-state charm contributions irrespective of scale are treated explicitly in the BGF matrix element illustrated in Figure~\ref{fig:CharmCC} (iv).
+    No resummation is performed.
+
+    
+    
+    \item Zero Mass Variable Flavor Number Scheme (ZMVFNS)
+
+    Based on a certain threshold in momentum scale, HFs are considered as infinitely massive (below the threshold) or massless (above the threshold). 
+    This scheme is most precise at high $Q^2$, since the PDF evolution of the heavy quarks and the renormalization of collinear and infrared singularities provide a resummation of terms proportional to $\ln Q^2/m^2$.
+    
+    
+    
+    
+    \item General Mass Variable Flavor Number Scheme (GMVFNS)    
+    
+    Here, charm-mass effects are accounted for by interpolating between the ZMVFNS and FFNS predictions, such that all mass effects are correctly included up to $O(\alpha_s)$.
+    Several variations of GMVFNS are available, differing in the exact treatment of the interpolation.
+    In this thesis, a variation of the Fix-Order plus Next-to-Leading Log calculations (FONLL-B) are used.
+    
+\end{itemize}
+
+
+
+Presented in Chapter~\ref{ch:CharmCCatHERA} are measurements of charm production cross sections in $e^\pm p$ CCDIS with data collected at ZEUS during the HERA II data-taking period~\cite{ZEUS:2019oro}.
+The parts of the cross sections sensitive to the strange quark density are compared with theory predictions based on the QCD schemes mentioned above under different assumptions on the strange quark density in the proton.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%\section{Symmetries in the Standard Model}
+%\subsection{Flavor symmetry}
+%\subsection{Mass suppression of strangeness}
+%\subsection{$\bar{d}/\bar{u}$ asymmetry}
+
+
+
+

@@ -1,0 +1,257 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Thesis
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[12pt]{report}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Macros
+\include{macros}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Packages
+\usepackage[paperwidth=8.5in,paperheight=11.0in,left=1.25in,right=1.25in,top=1.0in,bottom=1.0in,includefoot,heightrounded]{geometry}
+
+\usepackage[english]{babel}
+\usepackage[margin=10pt,font=small,labelfont=bf]{caption}
+\usepackage{titlesec} 
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{appendix}
+\usepackage{makeidx}
+
+
+
+
+
+
+% The remaining packages are not needed for the template, but may be useful to students depending
+% on the thesis requirements for their Departments or Colleges.
+% For example, science and engineering students may want to turn on the "ams" packages
+% Note that these are leftover from previous iterations of Temple PhD's, so some entries are redundant.
+% Beware of collisions and ordering if you turn these on.
+%\usepackage{lineno}
+%\usepackage[nottoc]{tocbibind}                            % removes table of contents entry in table of contents 
+%\usepackage{tocvsec2} 
+%\usepackage{fixme}
+%\usepackage{simplemargins} 
+%\usepackage{subfigure} 
+%\usepackage{soul}                                         % strikeout
+\usepackage{verbatim}                                     % also supplies \comment environment
+\usepackage{amsmath,amstext,amsfonts,amssymb}
+%\usepackage{relsize} 
+%\usepackage{url}
+%\usepackage{amssymb}
+%\usepackage{graphics}                                     % for improved inclusion of graphics
+%\usepackage{eucal}
+%\usepackage[usenames, dvipsnames]{color}
+\usepackage[square,numbers,sort&compress]{natbib}
+%\usepackage{ifthen}
+\usepackage{multicol}                                     % for pages with multiple text columns, e.g. References
+%\setlength{\columnsep}{20pt}                              % space between columns; default 10pt quite narrow
+%\usepackage{tocbibind}                                    % correct page numbers for bib in TOC, nottoc suppresses an entry for TOC itself
+%\usepackage[section]{placeins}                            % FloatBarrier
+%\usepackage[perpage]{footmisc}
+%\usepackage[titletoc]{appendix}                           % Makes appendices
+%\usepackage{afterpage}                                    % Makes appendices
+%\usepackage{longtable}                                    % longtable
+%\usepackage{pifont}
+%\usepackage{xmpmulti}
+\usepackage{multirow}
+%\usepackage{rotating}
+%\usepackage{times}
+%\usepackage{mathptmx}                                     % to get the math font to match document font of times  
+\usepackage[colorlinks=false,pdfborder={0 0 0}]{hyperref} % removes colored outlines on links in pdf viewers 
+%\usepackage[table]{xcolor}
+%\usepackage{enumitem} %added to remove space in lists
+%\usepackage{multicol}
+%\usepackage{multirow}
+%\usepackage{units}
+%\usepackage{hhline}
+%\usepackage{amsmath}
+%\usepackage{float}
+%\usepackage{wrapfig}
+
+
+
+
+
+
+
+
+
+
+% custom packages
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{cleveref}
+\usepackage{mathtools}
+\usepackage{subcaption}
+\usepackage[usestackEOL]{stackengine}
+\stackMath
+
+\usepackage [autostyle, english = american]{csquotes}
+\MakeOuterQuote{"}
+
+
+\usepackage{CJKutf8} %korean
+
+\usepackage{CJKutf8} %japanese
+%
+
+
+
+
+
+
+
+
+
+
+% Change the header; default: Bibliography
+\addto{\captionsenglish}{\renewcommand{\bibname}{BIBLIOGRAPHY}}
+\captionsetup{belowskip=12pt,aboveskip=4pt}
+
+% Turn of those nasty overfull and underfull hboxes
+\hbadness=10000
+\hfuzz=50pt
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Document begins
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Center the chapter titles
+\renewcommand{\chaptername}{CHAPTER}
+\titleformat{\chapter}[display]{\normalfont\huge\bfseries\centering}{\chaptername\ \thechapter}{20pt}{\Huge}
+
+\newcommand{\mychapter}[2]{
+    \setcounter{chapter}{#1}
+    \setcounter{section}{0}
+    \chapter*{#2}
+    \addcontentsline{toc}{chapter}{#2}
+}
+
+
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\Large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\Large\bfseries}{\thesubsubsection}{1em}{}
+
+ 
+
+% Set font parameters
+\fontsize{12}{15}
+\selectfont
+
+%: ----------------------------------------------------------------------
+%: Title page
+%: ----------------------------------------------------------------------
+
+\renewcommand\baselinestretch{1.2}
+\baselineskip=18pt plus1pt
+
+\setcounter{page}{1}
+\input{Ch0_Title}
+\pagenumbering{roman}
+
+%: ----------------------------------------------------------------------
+%: Front matter: dedication and acknowledgements
+%: ----------------------------------------------------------------------
+\setcounter{page}{2}
+\include{Ch0_Copyright}
+
+
+\renewcommand\abstractname{\normalfont\huge\bfseries\centering ABSTRACT}
+\include{Ch0_Abstract}
+
+\setcounter{page}{4}
+\include{Ch0_Acknowledgements}
+
+
+%: ----------------------------------------------------------------------
+%: Contents
+%: ----------------------------------------------------------------------
+
+\setcounter{secnumdepth}{5}
+\setcounter{tocdepth}{5}
+\renewcommand{\contentsname}{TABLE OF CONTENTS}
+\tableofcontents
+
+
+%: ----------------------------------------------------------------------
+%: List of figures and tables
+%: ----------------------------------------------------------------------
+\begingroup
+\renewcommand\addvspace[1]{}
+\setlength\parskip{\baselineskip}
+\renewcommand{\listfigurename}{LIST OF FIGURES}
+\renewcommand{\listtablename}{LIST OF TABLES}
+
+\listoffigures
+\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+
+\listoftables
+\addcontentsline{toc}{chapter}{LIST OF TABLES}
+
+\endgroup
+
+
+
+%: ----------------------------------------------------------------------
+%: Main document section
+%: ----------------------------------------------------------------------
+
+
+\addtocontents{toc}{\vspace*{0.25in}}
+%\addtocontents{toc}{\contentsline{chapter}{CHAPTER}{}}
+
+
+\newpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+
+\include{Ch0_Introduction}
+
+\include{Ch1_Theory}
+\include{Ch3_RHIC}
+\include{Ch2_HERA}
+\include{Ch4_Conclusions}
+
+
+
+% Bibliography: We use a BibTeX file for a database of references
+
+\addtocontents{toc}{\vspace*{0.25in}}
+\addcontentsline{toc}{chapter}{BIBLIOGRAPHY}
+\bibliography{references.bib}{}
+\bibliographystyle{unsrt}
+%\bibliographystyle{abbrv} 
+
+% Appendices
+
+\begin{comment}
+\addtocontents{toc}{\vspace*{0.25in}}
+\addtocontents{toc}{\contentsline{chapter}{\numberline{}APPENDICES}{}}
+
+\begin{appendices}
+
+\appendix
+\renewcommand\chaptername{APPENDIX}
+
+\include{Ch5_Appendices}
+
+\end{appendices}
+\end{comment}
+
+\printindex
+\end{document}

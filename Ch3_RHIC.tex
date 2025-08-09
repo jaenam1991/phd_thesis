@@ -1,0 +1,2529 @@
+
+
+\chapter{$W^+/W^-$ PRODUCTION IN $pp$ COLLISIONS AT RHIC}
+%\chapter{$W^+/W^-$ production in $pp$ collision at RHIC}
+\label{ch:WratioRHIC}
+
+
+
+\section{RHIC and STAR}
+
+\subsection{RHIC Accelerator}
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.5\textwidth]{current/figures/RHIC.png}
+\caption{
+Layout of the RHIC facility~\cite{Hahn:2003sc}.
+}
+\label{fig:RHIC}
+\vfill
+\end{figure}
+
+The Relativistic Heavy Ion Collider (RHIC) is a particle accelerator located at the Brookhaven National Laboratory (BNL) in Upton, New York~\cite{Harrison:2003sb,Hahn:2003sc}. %Alekseev:2003sk,
+Since its completion in 1999, RHIC has served the community as the first of the only two heavy-ion colliders, and the only one that is capable of polarizing the proton beams.
+
+Figure~\ref{fig:RHIC} illustrates the layout of the RHIC facility.
+At RHIC, protons and heavy ions collide in short bunches to maximize the collision luminosity and minimize the average current and beam energy.
+These bunches are formed during the injection chain.
+The first step of the chain is RHIC Optically Pumped Polarized $H^-$ Ion Source (OPPIS).
+The OPPIS design was largely based on the KEK OPPIS that was used for the production of a vector polarized deuteron beam at KEK\footnote{\begin{CJK}{UTF8}{min}高エネルギー加速器研究機構\end{CJK}; Ko Enerugi Kasokuki Kenkyu Kiko; The High Energy Accelerator Research Organization, Japan}.
+It was also upgraded at TRIUMF\footnote{Tri-University Meson Facility, Canada} for high current operation.
+Upon production, the beam passes through the linear accelerator (LINAC).
+The LINAC is a $140$-$\unit{m}$-long tunnel equipped with ion sources, a radiofrequency quadropole, and nine accelerator radiofrequency cavities to accelerate the incoming beam to $200 \unit{MeV}$ in energy and $135 \unit{mA}$ in average current.
+The Booster generates an accelerating voltage with a RF system operating on the 6th harmonic of the revolution frequency to further pre-accelerate the beam.
+The kinetic energy of the six bunches at extraction is $100 \unit{MeV/n}$.
+It then feeds the beam to the Alternating Gradient Synchrotron (AGS) for further acceleration and delivery to RHIC.
+The Booster also enhances the heavy-ion capabilities of the AGS with its superior vacuum, increasing the maximum atomic mass from 28 (silicon) to 197 (gold).
+The final step of the injection chain is the AGS.
+The principle behind the AGS is called the alternating gradient focusing, in which the field gradients of the accelerator's 240 magnets are successively alternated inward and outward, permitting particles to be focused in both the horizontal and vertical plane at the same time.
+At the end of the AGS cycle, the beam is injected into the RHIC storage rings.
+An injection lasts as long as the beam intensity is high enough to produce desired collision luminosities (few hours).
+The remaining beam is then dumped and the preparation for a new injection begins.
+Each injection-dump cycle is often referred to as a "fill" at RHIC.
+The collision data stored during a fill is divided into multiple "runs" in order to minimize the loss of beam time if a data set is corrupted by, for example, incorrect detector configurations or hardware malfunctions.
+
+RHIC consists of two concentric storage rings, each with a circumference of $3.8 \unit{km}$.
+They are often called the blue (clockwise) and yellow (counter-clockwise) rings, depending on the beam direction.
+There are six regions where these rings cross. These points are called the interaction regions (IRs).
+Four out of the six IRs facilitated collision experiments: moving counter-clockwise from 6 o'clock, STAR~\cite{STAR:2002eio}, PHENIX~\cite{PHENIX:2003nhg}, PHOBOS~\cite{PHOBOS:2003aez}, BRAHMS~\cite{BRAHMS:2003rdb}.
+At the time of writing, STAR is the only experiment in operation at RHIC, with sPHENIX~\cite{Aidala:2012nz} expected to take its first data in 2023.
+The beams from the two rings are steered by a pair of dipole magnets to a co-linear path for a head-on collision at one of these IRs.
+RHIC is capable of producing collisions at various energies, featuring $50 \unit{GeV} < \sqrt{s} < 510 \unit{GeV}$ for $pp$ collisions and $7 \gev < \sqrt{s_{NN}} < 200 \gev$ per nucleon pair for heavy-ion collisions.
+The layouts of the injection chain and the RHIC rings are shown in Figure~\ref{fig:RHIC2}. 
+
+
+
+
+
+
+
+
+%In 2020, BNL was also selected as the site for the upcoming U.S.-based Electron-Ion Collider (EIC)~\cite{Accardi:2012qut,AbdulKhalek:2021gbh}.
+
+
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/RHIC1.png}
+\includegraphics[width=0.45\textwidth]{current/figures/RHIC2.png}
+\caption{
+RHIC injector chain (left) and the accelerator rings (right)~\cite{Hahn:2003sc}.
+}
+\label{fig:RHIC2}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{STAR Detector}
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/detectorLayout.png}
+\caption{
+The STAR detector.
+}
+\label{fig:STAR}
+\vfill
+\end{figure}
+
+The Solenoidal Tracker At RHIC (STAR) is a general-purpose detector located at 6 o'clock (IR6) at RHIC~\cite{STAR:2002eio,Harris:1993ck}.
+The direction of the blue beam (from the east to the west at STAR) is often referred to as the forward direction in the $z$ axis;
+the $x$-axis is defined radially outward from the center of the RHIC ring to the interaction region;
+the $y$ axis points upward;
+the polar and azimuthal angles, $\theta$ and $\phi$, are defined with respect to the $z$ and $x$ axes, respectively.
+
+STAR supports numerous studies with different physics motivations spanning from the investigation of the quark gluon plasma (QGP) to the exploration of the nuclear effects to the spin and partonic structure.
+This is made possible by the powerful tracking and calorimetry subsystems and the ability to install new sub-detectors.
+The detector configuration used in this thesis is illustrated in Figure~\ref{fig:STAR}.
+The most important detector systems for this study are the two electromagnetic calorimeters in the barrel (BEMC) and at the end-cap (EEMC), the tracking system based on the Time Projection Chamber (TPC), and the luminosity monitoring system with the Zero-Degree Counter (ZDC) and the Beam-Beam Counter (BBC).
+these subdetectors, in conjunction, provided a full azimuthal coverage and a polar angle coverage of $-1 < \eta < 2$.
+
+
+
+\subsubsection{Tracking}
+
+The primary tracking subdetector of the STAR detector system is the Time Projection Chamber (TPC)~\cite{Anderson:2003ur}.
+The TPC provides the tracking information of particles arising at the interaction point, including their path, momentum and the loss of energy due to ionization ($dE/dx$).
+It is a large cylindrical drift chamber sitting at the heart of the STAR detector with dimensions of $|z| < 210 \unit{cm}$ and $50 \unit{cm} < r < 200 \unit{cm}$, providing a momentum coverage of $p > 100 \unit{MeV}$, a polar coverage of $|\eta| < 1.8$ and a full $2 \pi$ azimuthal coverage.
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/TPC_STAR.png}
+\caption{
+The STAR Time Projection Chamber~\cite{Anderson:2003ur}.
+}
+\label{fig:TPC_STAR}
+\vfill
+\end{figure}
+
+
+The inner-volume of the TPC is filled with a gas mixture of $10 \%$ methane and $90 \%$ argon at $2 \unit{mbar}$ above atmospheric pressure.
+A uniform $135$-$\mathrm{V/cm}$ electric field is generated between a thin conductive Central Membrane (CM) at the center, concentric field-cage cylinders and the readout end-caps, which consist of 45 rows of readout pads mounted on an aluminum support structure, as shown in Figure~\ref{fig:TPC_STAR}.
+When an energetic charged particle enters the volume of the TPC, electrons are produced along its path.
+These electrons are guided towards the readout end caps by the electric field, which creates a signal, or a hit.
+The path of the charged particle is reconstructed based on a collection of hits.
+The composition of the gas mixture is chosen to ensure a fast drift velocity which peaks at a low electric field, since the velocity curve is most stable under small fluctuations in temperature and pressure around an extremum.
+
+
+Surrounding the TPC is the STAR magnet system~\cite{STAR:2002xdq}.
+The STAR magnet system provides a nearly-uniform $0.5 \unit{T}$ magnetic field along the beam direction.
+This magnetic field deflects the charged particle and the path of the particle obtains a curvature.
+The TPC measures the momentum of the particle based on the curvature.
+In order to provide precise measurements, a high uniformity is required of the magnetic field.
+In a dedicated study, the uniformity of the STAR magnet within its volume is measured in the field integral along the radial and azimuthal directions as $|\mathcal{I}_r| = \int |B_r(z)/B_z(z)| dz$ and $|\mathcal{I}_\phi| = \int |B_\phi(z)/B_z(z)| dz$, respectively, to be $|\mathcal{I}_r| < 0.30 \unit{cm}$ and $|\mathcal{I}_\phi| < 0.035 \unit{cm}$.
+
+
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/PID_TPC_STAR.jpg}
+\caption{
+Particle identification with the STAR TPC~\cite{Anderson:2003ur}.
+}
+\label{fig:PID_TPC_STAR}
+\vfill
+\end{figure}
+
+
+
+The ionization energy loss of the particle, $dE/dx$, can be also measured from the reconstructed track.
+The $dE/dx$ information is particularly important as this quantity depends on the mass of the particle.
+This information is often used for particle identification (PID) for low momentum tracks.
+Figure~\ref{fig:PID_TPC_STAR} illustrates $dE/dx$ responses from different particles.
+The STAR TPC can separate pions and protons up to $1.2 \unit{GeV}$ based on the $dE/dx$ information.
+
+
+
+
+
+
+
+\subsubsection{Calorimetry}
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/Module_BEMC_STAR.png}
+\caption{
+Cross section view of a STAR EMC module~\cite{STAR:2002ymp}.
+}
+\label{fig:Module_BEMC_STAR}
+\vfill
+\end{figure}
+
+
+
+The STAR calorimetry largely depend on the barrel electromagnetic calorimeter (BEMC)~\cite{STAR:2002ymp}, for the midrapidity region ($|\eta| < 1$), and the end-cap electromagnetic calorimeter (EEMC)~\cite{STAR:2002eml}, for the forward direction ($1 < \eta < 2$).
+Both of the calorimetry subdetectors are frequently used to trigger on, provide acceptance for neutral particles, such as $\gamma$, $\pi^0$ and $\eta$ mesons, and study high $p_\mathrm{T}$ processes where precise momentum measurements are unavailable.
+Both consist of modules of sampling calorimeters.
+Each module is comprised of an alternating layers of a lead absorber plate and a plastic scintillator tile and shower maximum detectors (SMDs) at 5 radiation lengths ($5\; X_0$) away from the front of the lead-scintillator stack.
+A cross section view of one such module is shown in Figure~\ref{fig:Module_BEMC_STAR}.
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/BEMC_STAR.png}
+\caption{
+Cross section views of the STAR Barrel Electromagnetic Calorimeter~\cite{STAR:2002ymp}.
+}
+\label{fig:BEMC_STAR}
+\vfill
+\end{figure}
+
+
+
+The BEMC is located radially outward of the STAR TPC, providing a polar coverage of $|\eta| < 1$ and a full $2 \pi$ azimuthal coverage.
+Cross section views of the BEMC system are shown in Figure~\ref{fig:BEMC_STAR}.
+The BEMC is composed of 120 modules, distributed in 2 regions in $\eta$ and 60 regions in $\phi$, each covering a region of $\Delta \eta = 1$ and $\Delta \phi = 6^\circ$.
+Each module is segmented into $2 \times 20$ ($\phi \times \eta$) towers.
+Thus, the BEMC is constructed of 4800 towers and each tower covers a region of $\Delta \eta = 0.05$ and $\Delta \phi = 0.05$.
+these towers are projective of the interaction point, so that the energy of particle showers is mostly deposited in one tower.
+The BEMC has a depth of $20\; X_0$ at $\eta = 0$ to adequately contain $60 \gev$ electromagnetic showers.
+
+While the BEMC sits inside the STAR magnet, the scintillation light is transported outside by using a combination of plastic wavelength shifting and clear optical fibers in order to provide a near zero magnetic field environment for the photomultiplier tubes (PMTs).
+The signal from the PMTs are collected in 30 readout crates outside the STAR magnet iron.
+The resolution of an ideal sampling calorimeter is expected to be $\delta(E)/E = 1.5\% \oplus 14 \% / \sqrt{E/\mathrm{GeV}}$.
+In a real sampling calorimeter, the resolution depends on a variety of sources of uncertainty.
+A dedicated study was conducted for this thesis with data collected at STAR in 2017.
+The result of this study is discussed in Section~\ref{sec:STAR_BEMC_Calibration}.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/EEMC_STAR.png}
+\caption{
+Cross section views of the STAR End-cap Electromagnetic Calorimeter structure~\cite{STAR:2002eml}.
+}
+\label{fig:EEMC_STAR}
+\vfill
+\end{figure}
+
+
+
+The EEMC is installed in the west side of the STAR detector and provides an additional coverage in the forward direction $1.086 < \eta < 2$.
+The small gap between the BEMC and EEMC is needed for services to exit the solenoid.
+The EEMC is largely divided into two half circles.
+These half circles are divided into 30 subsectors covering a region of $\Delta \phi = 6^\circ$ distributed over 6 sectors with $\Delta \phi = 30^\circ$.
+Each of the subsectors is a file of 12 towers from $\eta = 1.1$ to $\eta = 1.9$, which cover a region of $0.057 < \Delta \eta < 0.099$ and $\Delta \phi = 0.1$.
+In summary, the EEMC is composed of 720 towers.
+Cross section views of one half circle is shown in Figure~\ref{fig:EEMC_STAR}.
+These towers are designed to measure energies from $0.2 \gev$ to $150 \gev$, with an energy resolution of $\delta(E)/E = 2\% \oplus 16\%/\sqrt{E/\mathrm{GeV}}$.
+
+
+
+
+
+
+\subsubsection{Luminosity Monitoring}
+
+The Zero Degree Counters (ZDCs) are one of the primary luminosity monitors at RHIC~\cite{Adler:2000bd}.
+Two ZDCs are situated at the STAR site at $z = \pm 18 \unit{m}$.
+The ZDCs are hadronic calorimeters containing three modules of alternating layers of a tungsten plate and scintillating fiber ribbons connected to a common PMT.
+The ZDCs detect and measure the energy of evaporation neutrons arising from high energy collisions.
+These neutrons are predominantly constrained in the zero degree region $\theta < 4 \unit{mrad}$.
+Here, particles produced at the hard scattering and other secondary particles deposit negligible energy when compared with that of beam fragmentation neutrons.
+The multiplicity is then calculated based on the combined energy measurement of the neutron.
+The ZDCs also provide a minimal bias trigger based on the coincidence of the collision response at each ZDC.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{BEMC Calibration}
+\label{sec:STAR_BEMC_Calibration}
+
+
+In this thesis, the energy deposited in the BEMC towers is used to trigger on high $p_\mathrm{T}$ events.
+The imbalance in the combined energy deposit in the BEMC is used for further selection of $W$ production events.
+The topology of the energy deposit pattern is also used to isolate electrons emitted from $W$ decays.
+Therefore, maintaining the precision of the BEMC through careful calibrations is of paramount importance.
+Discussed here is the calibration of the BEMC using the STAR data taken in 2017 which feature $pp$ collisions at a center-of-mass energy of $\sqrt{s} = 510 \gev$.
+
+
+\subsubsection{Calibration Scheme}
+
+The idea behind the BEMC calibration at STAR is to compare the energy readings from the BEMC to the momentum readings from the TPC.
+The majority of particles created at the STAR interaction point carry a relatively low transverse momentum, $p_\mathrm{T} < 10 \gev$.
+In this region, the momentum measurement of the TPC outperforms the calorimetry of the BEMC in terms of precision.
+Electrons, in particular, carry a small mass, and thus their momentum should match their energy starting at a small momentum, e.g., $p_\mathrm{T} \sim 1 \gev$.
+They also have the added benefit of clean identification since they produce a highly-isolated energy deposit in the BEMC, they deposit all of their energy in the calorimeter towers, and the electron band in $dE/dx$ is well separated from the hadronic bands in this momentum region.
+All of these criteria make electrons an attractive candidate to use for the BEMC calibration.
+However, it requires tremendously large statistics to individually calibrate all 4800 towers and study the systematic dependence on various sources of uncertainty.
+At the STAR kinematics, electron productions are not frequent enough to meet this requirement.
+
+
+Minimum-ionizing particles (MIPs) are charged hadrons from high energy collisions that deposit only a fraction of their total energy into the calorimeter via electromagnetic interactions.
+At STAR, MIPs are mostly pions and they account for $30 \mbox{-} 40\%$ of all hadrons produced from the collisions, each depositing approximately $20\mbox{-}30 \unit{MeV}$ of energy when striking the BEMC~\cite{Cormier:2001vu}.
+Due to the abundance of MIPs, a relative calibration was performed for all 4800 towers individually based on the MIP information.
+At the end of the MIP analysis, we obtained a relative gain constant for each BEMC tower.
+These relative gain constants were further refined into absolute gain constants by gathering electron candidates in one $\eta$ ring of the BEMC and performing a per-ring calibration across the whole $\eta$-span of the BEMC.
+
+
+
+
+\subsubsection{Relative Gain Calibration}
+
+The main purpose of this stage is to identify relative variations among the BEMC towers.
+Responses from each BEMC tower are sent to the readout and converted into a reading on an electronic system, called analog-to-digital converter (ADC).
+In a dedicated study of fully MIP-based calibration of the STAR BEMC~\cite{Cormier:2001vu}, the position-dependent conversion of the ADC reading to the energy of the track was found to be
+
+\begin{equation}
+    x_\mathrm{ADC} = (264 \pm 4\;\mathrm{(stat.)} \pm 13\;\mathrm{(syst.)} \unit{MeV}) \frac{1 + 0.056 \eta^2}{\sin \theta},
+\end{equation}
+
+\noindent
+where $x_\mathrm{ADC}$ represents the ADC reading of a track at a scattering angle $\theta$ by a tower located at $\eta$ in pseudorapidity.
+Based on this conversion, a relative gain constant, $C_\mathrm{rel}$, was devised as
+
+\begin{equation}
+\label{eq:calib_mip}
+    C_\mathrm{rel} = 0.264 \frac{1 + 0.056 \eta^2}{\tilde{x}_\mathrm{ADC} \sin \theta}.
+\end{equation}
+
+\noindent
+The MIP peaks, $\tilde{x}_\mathrm{ADC}$, were obtained for each tower and taken from the averages of the corresponding ADC spectra.
+Initially, a list of runs with the correct production tag, the BEMC and TPC flags, and a long enough ($> 3 \unit{min}$) running time to contain a reasonable amount of collision data were identified.
+Several selection cuts were imposed additionally at the vertexing, tracking and tower response conversion stages in order to ensure good reconstruction quality of the tracks and well-resolved energy deposition in the towers.
+The full list of selection criteria is shown below:
+
+\begin{itemize}
+    \item Vertex selection
+    \begin{itemize}
+        \item Rank $> 10^6$ (Rank is a measure of how likely the vertex fit is with the tracks considered for the fitting. Details can be found in Section~\ref{sec:STARvertex})
+        \item $|z_\mathrm{vtx}| < 30 \unit{cm}$
+    \end{itemize}
+    
+    \item Track selection
+    \begin{itemize}
+        \item Tracks must enter and exit the same tower.
+        \item $p^\mathrm{trk} > 1 \gev$
+        \item $p^\mathrm{trk}_\mathrm{neighbor} < 2 \gev$
+    \end{itemize}
+    
+    \item Tower selection
+    \begin{itemize}
+        \item $x_\mathrm{ADC} - x_\mathrm{ped} > 1.5 \sigma(x_\mathrm{ped})$
+    \end{itemize}
+    
+\end{itemize}
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/mipfit.png}
+\caption{
+ADC distributions from tower ID 33 (left) and 34 (right).
+The tag "7" in the right panel represents that this tower was masked out as the Gaussian $\otimes$ Landau fit poorly described the ADC spectrum.
+The vertical line in the left plot represents the value taken as $\tilde{x}_\mathrm{ADC}$.
+}
+\label{fig:mipfit}
+\vfill
+\end{figure}
+
+
+Further tower quality assurance (QA) was performed to ensure the MIP peaks are extracted properly.
+The ADC spectrum of each tower was fit against a Gaussian $\otimes$ Landau function to simultaneously describe the signal and background, as shown in Figure~\ref{fig:mipfit}.
+Due to various malfunctions such as dead PMTs, hot towers, or other hardware failures, some towers may not behave properly.
+Towers that had no peaks, towers with two or more peaks, towers with extremely large/small MIP peaks, towers with very few or no ADC entries, and towers with poor fit quality were not considered for further calibration and given a gain constant of zero, i.e., they were masked out.
+In STAR Run 2017, total 181 towers ($\sim3.8\;\%$ of all 4800 towers) were masked out this way. 
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.50\textwidth]{current/figures/mipmean.pdf}
+\caption{
+MIP peak distributions from STAR Run 2012 to 2017.
+}
+\label{fig:mipmean}
+\vfill
+\end{figure}
+
+
+Figure~\ref{fig:mipmean} is a comparison of the MIP peak distributions from various data sets. 
+A small ($\sim 3.5\;\%$) increase in the average MIP peak from 2015 to 2017 is observed.
+This is likely due to an increase in the PMT HV between these periods.
+The overall shape characterized by the RMS ($\sim 13\;\%$ of the mean) is consistent with the previous years.
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsubsection{Absolute Gain Calibration}
+
+Absolute gain constants were obtained by adjusting the relative gain constants using the momentum of electron tracks and electron shower energy spectra.
+At the STAR kinematics, electron productions are not frequent enough to perform tower-by-tower calibration over 4800 channels.
+Therefore, the electron candidates from 120 towers in an $\eta$-ring are added together.
+Each ring covers a pseudorapidity range of $\Delta \eta = 0.05$ without overlap so that all 20 rings together cover the acceptance of the TPC, $|\eta|<1$.
+The $E/p$ ratio is then obtained with the energy measurement of the BEMC with the relative gain constants and the momentum measurement of the TPC.
+Since the TPC outperforms the BEMC in the momentum region below $\sim 10 \gev$, it is reasonable to adjust the relative gain constants so that the BEMC response matches that of the TPC.
+This is done by calculating the absolute gain constants as follows:
+
+\begin{equation}
+\label{eq:calib}
+    C_\mathrm{abs} = \frac{C_\mathrm{rel}}{<E/p>},
+\end{equation}
+
+\noindent
+where $<E/p>$ represents the average $E/p$ ratio of the electron candidates within a ring.
+
+The same list of runs from the relative calibration was used for the absolute calibration, but only the events that triggered the STAR Barrel High Tower Trigger 3 (BHT3)~\cite{Bieser:2002ah}, and Jet Patch Trigger 2 (JP2)\footnote{The BEMC is divided in jet patches for triggering purpose. 12 jet patches with dimensions of $1 \times \pi/3$ in $\Delta \eta \times \Delta \phi$ fully covers the BEMC. Additional six jet patches spanning from $-0.6$ to $0.4$ in $\eta$ cover the overlap region.}~\cite{Bieser:2002ah} were considered.
+These two are the most frequently used triggers in analyses that involve jets and high-$p_\mathrm{T}$ tracks, such as this thesis.
+Additional selection criteria were imposed on the tracks in order to identify electron candidates.
+The full list of selection criteria at this stage is shown below:
+\\
+\\
+\begin{itemize}
+    \item Event selection
+    \begin{itemize}
+        \item Either BHT3 or JP2 trigger is fired.
+    \end{itemize}
+
+
+    \item Vertex selection
+    \begin{itemize}
+        \item $\mathrm{Rank} > 10^6$
+        \item $|z_\mathrm{vtx}| < 60 \unit{cm}$
+    \end{itemize}
+    
+    \item Tower selection
+    \begin{itemize}
+        \item $x_\mathrm{ADC} - x_\mathrm{ped} > 2.5 x_\mathrm{ped}$
+    \end{itemize}
+    
+    \item Track selection
+    
+    \begin{itemize}
+        \item Tower is not masked during the relative gain calibration.
+        \item Track must enter and exit the same tower.
+        \item One track per tower.
+        \item One other track in the neighboring $3\times3$ towers
+        \item Maximum energy within the neighboring $3\times3$ towers
+        \item $N_\mathrm{hit} > 25$
+        \item $r_\mathrm{fid} < 0.02$
+        \item $2 \gev < p_\mathrm{trk} < 15 \gev$
+    \end{itemize}
+    where $N_\mathrm{hit}$ represents the number of TPC hits used to reconstruct the track and $r_\mathrm{fid}$ represents the distance from the center of the tower to the position where the track entered both at the tower surface and at the shower maximum region (at a depth of $13.2 \unit{cm}$) in $\sqrt{\Delta \eta^2 + \Delta \phi^2}$.
+    These selection cuts ensured only tracks with a good reconstruction quality are selected.
+    The purpose of the cut imposed on the fiducial radius was to ensure that tracks enter through the center of the tower in order to minimize tower-edge effects.
+    
+    \item Particle Identification (PID)
+    \begin{itemize}
+        \item $3.5 \times 10^{-6} \unit{keV/cm} < dE/dx < 5.0 \times 10^{-6} \unit{keV/cm}$
+        \item Accept if $-1 < n\sigma(e) < 2$
+        \item Reject if $-1 < n\sigma(\pi) < 2.5$
+    \end{itemize}
+    The PID was based on the $dE/dx$ measurement from the TPC.
+    The quantities $n\sigma(e)$ and $n\sigma(\pi)$ represent the normalized width of $dE/dx$ of electrons and pions, respectively.
+    Since the electron and pion $dE/dx$ bands are non-constant function of the particle's momentum, $n\sigma(e)$ and $n\sigma(\pi)$ too represent selection cuts based on non-constant functions of the track momentum.
+    Figure~\ref{fig:calib_pid} illustrates the $E/p \vs n\sigma(e)$ and $E/p \vs n\sigma(\pi)$ distributions with JP2 trigger.
+    The circles represent the mean of the Gaussian function when the projection along the $y$ axis is fit against a Gaussian $+$ exponential function, similar to the momentum-based projection shown in Figure~\ref{fig:calib_epslice}.
+    Good electron isolation and background rejection were observed around $E/p \sim 1$ inside the selected region.
+    
+\end{itemize}
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/nse.pdf}
+\includegraphics[width=0.45\textwidth]{current/figures/nsp.pdf}
+\caption{
+$E/p \vs n\sigma(e)$ (left) and $E/p \vs n\sigma(e)$ (right) distributions. Tracks from JP2-firing events were used to produce these plots.
+}
+\label{fig:calib_pid}
+\vfill
+\end{figure}
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.5\textwidth]{current/figures/epslice.png}
+\caption{
+$E/p$ distributions with JP2 trigger in the momentum slice $2 \gev < p < 2.5 \gev$.
+The red curve represents the exponential fit to describe the background.
+The black curve represents the Gaussian fit to describe the electron candidates added on top of the red curve.
+}
+\label{fig:calib_epslice}
+\vfill
+\end{figure}
+
+
+
+
+In order to isolate the electron signal from the remaining background, the $E/p$ distribution was fit against a Gaussian $+$ exponential function, as shown in Figure~\ref{fig:calib_epslice}.
+This was performed with the statistics divided in bins of tracks momentum in order to identify any momentum dependence in the $E/p$ ratio and the mean of the Gaussian fit was chosen as the average $E/p$ ratio of the momentum range.
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/ep1jp.pdf}
+\includegraphics[width=0.45\textwidth]{current/figures/ep1bht.pdf}
+\caption{
+$E/p \vs p$ distributions with JP2 (left) and BHT3 (right) triggers.
+}
+\label{fig:calib_ep1}
+\vfill
+\end{figure}
+
+
+
+
+
+Figure~\ref{fig:calib_ep1} illustrates the $E/p \vs p$ distributions with JP2 and BHT3 triggers.
+In the BHT3 distribution, in particular, a second band arises from the high $E/p$ region and merges with the main band at around $p = 6 \gev$.
+The origin of the second band is the constant energy cut by the BHT-type triggers, which favors highly energetic tracks over low energy tracks.
+This merging does not only introduces an additional convolution to the momentum dependence of the $E/p$ ratio but also a trigger dependant response in $E/p$.
+The same effect was observed from the JP2 distribution, but at a lesser degree.
+In order to remove this trigger effect, an additional rejection was made based on the topology of the BEMC response.
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/towveto.png}
+\caption{
+Schematic illustration of tower veto. JP2 was fired and the surrounding JPs were vetoed.
+}
+\label{fig:calib_veto}
+\vfill
+\end{figure}
+
+Figure~\ref{fig:calib_veto} is a schematic illustration of the topological rejection.
+In this picture, a JP-based trigger is fired in the JP with ID of JP2 (not to be confused with the JP2 trigger). 
+All tracks entering the JP that fired the trigger (in this case, JP2) and the surrounding JPs were rejected to avoid preferential acceptance of tracks involved in triggering.
+For the case of BHT-based triggers, tracks that entered any tower within $\Delta \phi < \pi/2$ from the tower that was involved in triggering were rejected.
+Figure~\ref{fig:calib_ep} illustrates the result of the topological rejection.
+The second band structure in the BHT3 distribution is removed and the trend from the main band structure continues into the large momentum region.
+At the bottom panel of Figure~\ref{fig:calib_ep} is a comparison of the Gaussian mean shown as a function of momentum.
+The results from the JP2 and BHT3 events showed good agreement with each other after the rejection.
+
+
+
+
+
+
+
+
+
+
+
+\begin{figure}[h]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/epjp.png}
+\includegraphics[width=0.45\textwidth]{current/figures/epbht.png}
+\includegraphics[width=0.8\textwidth]{current/figures/trigger.png}
+\caption{
+$E/p \vs p$ distributions with JP2 (left) and BHT3 (right) triggers after the topological rejection.
+Shown at the bottom is a comparison of the Gaussian mean in bins of track momentum.
+}
+\label{fig:calib_ep}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+\subsubsection{Systematic Uncertainties}
+
+Various sources of systematic uncertainty were examined to characterize the quality of this calibration and how well it is understood. 
+The systematic dependence on these sources were quantified by defining parameters that are representative of these sources and measuring the impact on $<E/p>$ by these parameters.
+In the comparison shown in Figure~\ref{fig:calib_ep}, it was already established that the systematic dependence on the choice of the event trigger is minimal.
+A systematic dependence of $0.2\;\%$ was assigned for the trigger dependence by taking the $<E/p>$ averaged over the whole momentum region ($2\gev< p < 15\gev$).
+From this point and on, the electron candidates from the two trigger samples were added together to ensure large enough statistics to perform more granular studies.
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/syst_mom.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of $p$.
+Each data point represents the electron candidates in one momentum bin with a width of $1 \gev$.
+The horizontal bar represents the non-weighted average of the first four momentum bins.
+The systematic dependence on the track momentum was taken from the difference in $<E/p>$ between the two charges.
+}
+\label{fig:calib_syst_mom}
+\vfill
+\end{figure}
+
+
+
+
+The systematic dependence on the track momentum was evaluated by measuring the variation in $<E/p>$ in different momentum bins.
+The momentum dependence was taken from the largest deviation from the average $<E/p>$ over the momentum range in consideration.
+Only the first four momentum bins (from $2\gev$ to $6\gev$ with a bin width of $1\gev$) were considered since the higher momentum bins lacked statistics to provide a precise measurement of $<E/p>$;
+only these bins had enough statistics to ensure that the uncertainty in the Gaussian mean $\delta(<E/p>)$ is less than the deviation from the average over the whole momentum bins, $\Delta<E/p>$.
+Figure~\ref{fig:calib_syst_mom} shows both the $<E/p>$ for each momentum bins and the average over the first four bins.
+A systematic dependence of $0.9\;\%$ was assigned for the momentum dependence by taking the largest deviation from the average.
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/syst_charge.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of track charge.
+Each data point represents all of the electron (cetered at $-1$) and positron (centered at $+1$) candidates.
+The systematic dependence on the track charge was taken from the difference in $<E/p>$ between the two charges.
+}
+\label{fig:calib_syst_charge}
+\vfill
+\end{figure}
+
+
+
+Since the calibration used both electron and positron candidates, the systematic dependence on the track charge was evaluated.
+This was done by taking the difference in $<E/p>$ between the electron and positron candidates.
+The result is shown in Figure~\ref{fig:calib_syst_charge}.
+A systematic dependence of $1.1\;\%$ was assigned for the charge dependence.
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/syst_crate1.png}
+\includegraphics[width=0.3\textwidth]{current/figures/syst_crate2.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of crate ID (left) and the $<E/p>$ distribution (right).
+Each data point represents the electron candidates in one readout crate.
+The systematic dependence on the BEMC readout crate was taken from the ratio between the RMS and the mean $<E/p>$.
+}
+\label{fig:calib_syst_crate}
+\vfill
+\end{figure}
+
+
+Various effects from the BEMC readout crates can potentially impact the calorimeter system.
+This includes the timing effects from time phase shifts of the BEMC crates which are correlated with the crate power cycles.
+The systematic dependence on the readout crate effects was evaluated by measuring the variation in $<E/p>$ between these crates.
+In the left panel of Figure~\ref{fig:calib_syst_crate} is the $<E/p>$ shown as a function of the crate ID.
+In the right panel of Figure~\ref{fig:calib_syst_crate} is the distribution of $<E/p>$ from each crate.
+The systematic uncertainty from the readout crate effects was calculated by taking the RMS of the $<E/p>$ distribution relative to the mean.
+The assigned value was $1.0\;\%$.
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/syst_dr.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of $r_\mathrm{fid}$.
+Each data point represents the electron candidates obtained with the $r_\mathrm{fid}$ cut value shown on the $x$ axis.
+The systematic dependence on the exact choice of the cut imposed on $r_\mathrm{fid}$ was taken from the large difference in $<E/p>$.
+}
+\label{fig:calib_syst_dr}
+\vfill
+\end{figure}
+
+
+The selection cut on $r_\mathrm{fid}$ was applied in order to ensure tracks to pass through the center of BEMC towers and minimize the shower leakage.
+The systematic dependence on the chosen value of the $r_\mathrm{fid}$ cut was tested by incrementally relaxing the cut from 0.007 to the nominal value of 0.02, and taking the largest difference.
+Figure~\ref{fig:calib_syst_dr} illustrates the variation in $<E/p>$ depending on the choice of the $r_\mathrm{choice}$.
+The large difference ($0.9\;\%$) was found between $r_\mathrm{fid}^\mathrm{cut} = 0.009$ and $r_\mathrm{fid}^\mathrm{cut} = 0.016$.
+The assigned value for the systematic dependence on the choice of $r_\mathrm{fid}$ cut was $0.9\;\%$.
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/syst_time.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of operation day.
+Each data point represents the electron candidates in a 2-day sample.
+}
+\label{fig:calib_syst_time}
+\vfill
+\end{figure}
+
+
+
+The sensitivity of the BEMC towers degrades over time due to their constant exposure to high energy radiation, like any other PMT-based calorimeter.
+The degradation directly affects the performance of the BEMC towers, reducing their gains over time.
+Figure~\ref{fig:calib_syst_time} illustrates the $<E/p>$ as a function of operation day.
+STAR Run 2017 was one of the longest data-taking period at STAR, producing collision data from Day 53 to Day 149 of the year 2017.
+Because of the length of STAR Run 2017 and the large effect from tower degradation, STAR Run 2017 was split into three periods for the BEMC calibration; the first period (P1) spans from Day 53 to 60; the second period (P2) from Day 60 to 110; the third period (P3) from Day 110 to 149.
+The separation points between these periods are highlighted in Fiugre~\ref{fig:calib_syst_time} as vertical dashed lines.
+The systematic dependence on the time of data acquisition for P2 and P3 was obtained by taking the RMS of $<E/p>$ with each value entering the calculation corresponding to the data collected over 2 days relative to the average.
+The assigned value for both periods was $0.6\;\%$.
+In P1 where the detector was turned on for the first time in that year and the collision luminosity was being ramped up, a larger dependence on the day of the run was found.
+In order to assign a reasonable systematic uncertainty and properly calibrate the BEMC in P1, a linear fit was performed against the data points in P1, highlighted as the straight red line in Figure~\ref{fig:calib_syst_time}.
+Coincidentally, the slope of the trend was also $0.6\;\%$ of the average.
+Based on this finding, a systematic dependence of $0.6\;\%$ was assigned for P1.
+The $<E/p>$ was calculated for each day of P1 by first taking the average $<E/p>$ and scaling the value based on the linear fit.
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/syst_zdcx.png}
+\includegraphics[width=0.95\textwidth]{current/figures/syst_zdcx2.png}
+\caption{
+Gaussian mean $<E/p>$ as a function of ZDC rate.
+Each data point represents the electron candidates in a ZDC bin with a width of $20 \unit{kHz}$.
+}
+\label{fig:calib_syst_lumi}
+\vfill
+\end{figure}
+
+
+
+The luminosity dependence of $<E/p>$ was taken from the variation in $<E/p>$ in different ZDC rate bins.
+However, a strong dependence of ZDC rate on the time of data acquisition was found.
+This meets our expectation since the luminosity in STAR Run 2017 was slowly ramped up over time.
+In the top panel of Figure~\ref{fig:calib_syst_lumi}, $<E/p>$ is shown as a function of the ZDC rate from all combined data.
+The plots in the bottom panel show the same pictures, except the data sample is split into three different periods, as described earlier.
+As shown here, each period is responsible for a certain span of ZDC rate.
+Because of this time dependence in ZDC rate, the luminsoity dependence in $<E/p>$ was obtained for each period and the largest value, $0.7\;\%$ was taken as the luminosity-dependent systematic uncertainty.
+
+
+
+Finally, an internal STAR study was dedicated to evaluate the effects that the tower geometry and the tracks striking tower edges have on the energy deposit in the central tower struck.
+The collective impact on $<E/p>$ was $1.8\;\%$. 
+This value was quoted in the calculation of the total systematic uncertainty.
+
+
+
+
+
+
+
+
+\subsubsection{Results}
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/mipdist.png}
+\includegraphics[width=0.8\textwidth]{current/figures/ring.png}
+\caption{
+MIP $\tilde{x}_\mathrm{ADC}$ distribution (top) and $<E/p>$ as a function of $\eta$-ring ID (bottom).
+}
+\label{fig:calib_result}
+\vfill
+\end{figure}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.5\textwidth]{current/figures/starmaterialbudget.png}
+\caption{
+BEMC material budget $\mathrm{vs.}$ rapidity
+}
+\label{fig:star_budget}
+\vfill
+\end{figure}
+
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:calib_result} Summary of systematic uncertainties in BEMC calibration.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c| }
+\hline
+& $\sigma^\mathrm{full} (\%)$ & $\sigma^\mathrm{inner} (\%)$ \\ 
+\hline
+Trigger     & 0.2 & 0.2 \\  
+Momentum    & 0.9 & 0.8 \\
+Charge      & 1.1 & 1.1 \\
+Crate       & 1.0 & 1.0 \\
+$\Delta r_\mathrm{fid}$  & 0.9 & 0.9 \\
+Time        & 0.6 & 0.6 \\
+Luminosity    & 0.7 & 0.8 \\
+Tower Edge  & 1.8 & 1.8 \\
+\hline
+Total       & 2.8 & 2.8 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+In total, 7 (P1) + 1 (P2) + 1 (P3) sets of absolute gain constants were generated.
+These can be constructed based on Equations~\ref{eq:calib_mip} and~\ref{eq:calib} with the MIP ADC peaks, $\tilde{x}_\mathrm{ADC}$, shown in the top panel of Figure~\ref{fig:calib_result} and the average $E/p$ ratios within one $\eta$ ring, $<E/p>$, in the bottom panel.
+Three sets of $<E/p>$ are shown here; P2 and P3 represent the $<E/p>$ values used in the second and third periods, respectively; P1 represents the average $<E/p>$ values which need to be scaled to produce 7 sets of $<E/p>$ based on the linear fit shown in Figure~\ref{fig:calib_syst_time}.
+Systematic decreases in $<E/p>$ moving from P1 to P2 and from P2 to P3 due to the tower degradation are also found here.
+The full list of systematic uncertainty is summarized in Table~\ref{tab:calib_result}.
+In the bottom panel of Figure~\ref{fig:calib_result}, a sharp falloff is observed in the outer $\eta$ rings (0, 1, 38, and 39) from all three periods.
+This falloff is likely due to the high material budget in these rings, as depicted in Figure~\ref{fig:star_budget}.
+In order to avoid the effects from the extra material, two sets of systematic uncertainties were calculated: $\sigma^\mathrm{full}$ represents the systematic uncertainties estimated with all 40 rings, and $\sigma^\mathrm{inner}$ was estimated without the four outer rings.
+There were only minor differences between the two, implying minimal contributions from material budget effects.
+The result of the calibration and the study of the systematic uncertainty discussed in this thesis are the official BEMC calibration for the STAR 2017 data set.
+
+
+
+
+
+
+
+\subsection{Trigger and Data Acquisition}
+
+
+This section is largely based on dedicated studies on the STAR trigger system in~\cite{Bieser:2002ah,STAR:2002uej}.
+The proton beams cross at the STAR interaction point in bunches at a crossing rate of $\sim 10 \unit{MHz}$.
+The information collected here is sent through the Amplification-Digitization-Acquisition (ADA) cycle to slower and more finely grained detectors, which provide the momentum and PID measurements.
+These slow detectors operate at a rate of $\sim 100 \unit{Hz}$.
+Therefore, a set of trigger detectors that provide the distributions of particles and energy measurements are used to select interesting physics events.
+A four successive trigger layers (levels 0, 1, 2 and 3) are used at STAR and reduce events considered for storage down to $\sim 5 \unit{Hz}$. 
+At each of these layers, different configurations are available to meet different physics needs.
+A brief outline of each trigger layer is given below.
+
+The level-0 trigger layer is based on Data Storage and Manipulation (DSM) boards.
+The signals from a fast detector are digitized for every RHIC crossing.
+These are fed into a DSM board, which is then analyzed and sent to a multi-layer pipeline that forms a fast decision tree for level-0 triggering.
+Events are selected within $1.5 \unit{\mu s}$, corresponding to a rate of $0.7 \unit{MHz}$.
+
+The level-1 trigger layer is based on the fast detector information gathered in VME processors and examined in a coarse pixel array (CPA).
+The main purpose of this layer is to reject beam-gas background interactions which can be characterized by gross spatial symmetries in particle distributions.
+The rate of events considered for storage here reduces to $\sim 10 \unit{kHz}$
+
+At the level-2 trigger layer, the full trigger data set is collected into a fine pixel array (FPA).
+The information gathered here is used for jet isolation or refinement of particle topologies useful in selecting specific interaction mechanisms.
+The rate of events further reduces to $\sim 200 \unit{Hz}$ in this layer.
+Once an event passes the level-2 layer, this proto-event is collected by the central data acquisition system (DAQ).
+
+
+
+At the level-3 trigger layer, tracks are reconstructed based on measurements from the tracking detectors.
+Since the reconstructed tracks inform much more about the final-state particles than about the event characteristics, this trigger layer is used in studies that require a powerful event selection based on final state particles, such as the ones that involve $J/\psi$, anti-nuclei, and ultra-peripheral events with back-to-back tracks.
+the rate of events considered for storage at the end of the level-3 layer is $\sim 5 \unit{Hz}$.
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Data and Event Simulation}
+
+\subsection{STAR Run 2017 Data}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/RhicLuminosityPP.png}
+\caption{
+Run overview of RHIC~\cite{RHICOverview}.
+}
+\label{fig:rhicoverview}
+\vfill
+\end{figure}
+
+
+
+Over the years, the capability at RHIC in delivering high energy $pp$ collisions at a large luminosity has improved greatly.
+This is illustrated in the run overview of RHIC shown in Figure~\ref{fig:rhicoverview}.
+The highest instantaneous luminosity was achieved in 2017 with an average store luminosity of $127 \times 10^{30} \unit{cm^{-2}s^{-1}}$~\cite{Ranjbar:2017wqe}.
+The largest total luminosity was achieved in 2013 with a total luminosity of $\sim 500 \pb^{-1}$~\cite{Ranjbar:2013rza}.
+Besides, the proton polarization at RHIC has become more and more stable, consistently producing $> 50\;\%$ polarization in the recent years.
+
+
+
+
+In order to produce a large number of $W$ production events, a sufficiently high center-of-mass energy is required\footnote{
+A hand-waving argument can be made for the case that $\sqrt{s} \sim 500 \gev$ is the minimum requirement for studies involving $W$ production in $pp$ collisions.
+About half of the proton's momentum is carried by gluons, which do not participate in $W$ production at leading order.
+The rest is split among the three valence quarks.
+Thus, one needs a collision energy of $2 \times 3 \times M_W \sim 500 \gev$ to produce a sufficient number of $W$ production events.
+}.
+This partly motivated the production of $\sqrt{s}=500/510 \gev$ collisions in 2009, 2011, 2012, 2013 and 2017.
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:rhicoverview500} List of STAR data sets with $\sqrt{s} = 500/510 \gev$.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c| }
+\hline
+Year & $\sqrt{s}$ ($\mathrm{GeV}$) & Luminosity ($\mathrm{pb}^{-1}$) & Publication \\ 
+\hline
+\hline
+2009 & 500 & 10  & STAR, PRD 85, 092010 \\
+\hline
+2011 & 500 & 25  & \multirow{3}*{STAR, PRD 103, 012001} \\
+\cline{1-3}
+2012 & 510 & 75  &  \\
+\cline{1-3}
+2013 & 510 & 250 &  \\
+\hline
+2017 & 510 & 350 & Preliminary, this thesis \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+The first measurement of $W$ cross-section ratio was performed with STAR Run 2009 which corresponds to an integrated luminosity of $\sim 10 \pb^{-1}$, and the result was published in 2011~\cite{STAR:2011aa}.
+A follow-up study was performed with the combined statistics from STAR Runs 2011, 2012 and 2013 and the result was published in early 2021~\cite{STAR:2020vuq}.
+Around the half point of STAR Run 2013, a new detector subsystem called the Heavy Flavor Tracker (HFT)~\cite{Greiner:2011zz} was installed in order to enable for the first time to directly track the decay products of hadrons comprised of charm and beauty quarks with heavy mass.
+The STAR HFT is actually the collective name for three separate silicon-based detector systems that occupied the inner volume of the TPC.
+Since the geometrical properties of the STAR was changed due to the new detector installation, STAR Run 2013 was split into two periods, each with approximately half of the total integrated luminosity.
+Only the first period was included in the publication due to the large material budget inside the TPC in the second period.
+The combined luminosity of the STAR 2011+2012+2013 data set was $\sim 350 \pb^{-1}$.
+An additional data set with an integrated luminosity of $\sim 350 \pb^{-1}$ was produced in 2017 and preliminary release has been granted to a study based on this data set~\cite{Nam:2021wpi}.
+This thesis focuses on the recent preliminary result.
+However, parts of the result from the recent publication and its impact on the global fit will be also discussed in some places since good agreement was found between the two measurements and new PDF curves based on the publication came out recently.
+All of the data-taking periods considered for measurements that involve $W$ production are summarized in Table~\ref{tab:rhicoverview500}.
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Embedded Monte-Carlo Simulation}
+
+
+Monte Carlo (MC) simulations are widely used in collision experiments in order to estimate the event selection efficiency, detector acceptance, and the contribution from known background sources.
+In this thesis, three different electroweak processes were simulated by using PYTHIA 6.4.4~\cite{Sjostrand:2006za} event simulator with Perugia 0 tune~\cite{BandaGuzman:2020fxx}.
+Events arising from the $pp \rightarrow WX \rightarrow e\nu_e X$ channel were generated to describe the physics events of interest.
+Events from the $W \rightarrow \tau\nu_\tau$ and $Z \rightarrow e^+e^-$ channels were generated to describe contributions from electroweak processes that are considered as background.
+In the native PYTHIA, no polarization value is assigned to $\tau$ from $W$ decays.
+This blocks every decay channel of electroweak $\tau$ and causes final states that are unphysical.
+In order to bypass this, the TAUOLA package~\cite{Golonka:2003xt} was added in the instruction for the event generation.
+Once the event simulation was complete, the resulting physics events were fed into a simulation of the STAR detector interfaced in GEANT~\cite{GEANT4:2002zbu} in order to simulate the detector responses.
+
+
+
+
+
+Pile-up tracks refer to the tracks that do not arise from triggered events but recorded as a part accidentally and incorrectly.
+These tracks typically come from non-triggering collisions in the same bunch crossing or from the neighboring bunches.
+This happens as a result of the fast bunch crossing (at a rate of $\sim 100 \unit{ns}$) combined with the relatively slow drift velocity in the TPC (ions take about $\sim 38 \mu s$ to drift through the inner volume of the TPC).
+These pile-up tracks falsely enter into the data acquisition.
+On the other hand, MC simulations do not generate these tracks.
+Therefore, these tracks need to be added into the simulation through other means.
+At STAR, this is done by first determining the vertex positions based on a simple Gaussian distribution with the widths along the $x$, $y$ and $z$ axes taken from data.
+Then, the full detector responses simulated in GEANT are embedded into events that fire the STAR zero-bias trigger.
+The zero-bias trigger is a trigger configuration with no detector requirements other than the coincidence of the east and west ZDC responses.
+This trigger configuration is most often used to describe the pile-up environment.
+The data-embedded MC samples are summarized in Table~\ref{tab:MCstar}.
+
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:MCstar} List of data-embedded MC samples.
+The cross section of each process is taken from the value assigned in PYTHIA.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c| }
+\hline
+Process & Cross section ($\mathrm{pb})$ & Number of events \\
+\hline
+$W^+ \rightarrow e^+\nu_e$ & 91.5 & 359883 \\
+$W^- \rightarrow e^-\bar{\nu}_e$ & 31.3 & 120915 \\
+$W^+ \rightarrow \tau^+\nu_\tau$ & 91.5 & 164279 \\
+$W^- \rightarrow \tau^-\bar{\nu}_\tau$ & 31.3 & 38650 \\
+\;$Z\;\; \rightarrow e^+e^-$ & 23.9 & 90984 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+\section{Event Reconstruction}
+
+\subsection{Tracking}
+
+The baseline track finding is provided by the Sti package~\cite{Rose:2003wx}, which uses the Kalman filter algorithm~\cite{kalman1}.
+This algorithm is a local search method which is largely divided in two steps: seed finding and track extension.
+First, the track seed finding starts from the outer padrows of the STAR TPC.
+A sequence of a few TPC hits with enough information for a helix parameterization are grouped together to form a track seed.
+Next, a search for the next track hit to be included proceeds inward.
+The rough track information from the track seed is extrapolated and the hits that are relatively close to the estimate is added to the track hit list.
+Once a hit is added to the list, the parameterization is updated. 
+This step repeats until the search reaches the inner most volume of the TPC or when no hits are matched for a certain number of detector layers.
+No correlations between tracks are considered although hits may initially belong to more than one track.
+
+
+In this thesis, a new version of the track finder called StiCA~\cite{stica,Fisyak_phn-nqm-cbm-43gsi} was used.
+This new package adds two key updates to the previous package.
+First, the seed finding is no longer limited to start from the outer TPC region.
+This is because the updated algorithm can now find tracks that never reach the outer TPC limits.
+Second, the hit search is no longer bound to one (inward) direction.
+Due to these improvements, the new package typically has a higher tracking efficiency.
+Dedicated studies~\cite{stica,Fisyak_phn-nqm-cbm-43gsi} have tested the performance of the StiCA package in comparison to that of the Sti package with data and simulations featuring various collision energies, luminosities, and particles.
+In all cases, StiCA consistently outperforms Sti without any significant drawbacks. 
+
+
+
+
+
+
+At STAR, tracks are categorized into two types: primary and secondary tracks.
+Primary tracks are the ones that arise from the primary interaction vertex,
+whereas secondary tracks are produced by decay of the final state particles.
+In the initial track finding stage, all tracks are considered as if they are secondary tracks.
+The ones that are consistent with the primary vertex are considered for a refit with the primary vertex included as a hit with perfect resolution.
+These are called primary tracks and stored in the data storage.
+Primary tracks before the refitting and secondary tracks are stored as global tracks.
+
+
+
+
+
+
+
+
+\subsection{Interaction Vertex}
+\label{sec:STARvertex}
+
+At STAR, the  Pile-Up Proof Vertexer (PPV) package~\cite{Reed:2010zza} is used to reconstruct primary interaction vertices in low multiplicity $pp$ collision events with a high pile-up rate.
+The vertex finding starts by selecting reconstructed tracks that pass certain selection criteria based on the track momentum, the number of track hits and the reconstruction quality.
+These tracks are extrapolated to the closest point to the beam line.
+This point is called the distance of the closest approach (DCA).
+Each track is given a weight based on its DCA and the probability that the track is from the triggered event.
+This weight increases if the track is associated with a hit (energy deposit) on either the BEMC or EEMC.
+Conversely, it decreases if the track is extrapolated to a location on the BEMC or EEMC but is not match to a calorimeter hit.
+
+The likelihood that a track is associated with a vertex candidate is calculated for each track based on the track quality and the $z$ distance between the vertex and the DCA of the track.
+This is done for all track-vertex pairs.
+For each vertex, the cumulative likelihood is calculated combining the likelihoods obtained earlier modulated by the weight of the corresponding track.
+In a descending order of likelihood, vertex candidates are compared to each and every track in order to grow the track list of these vertex candidates.
+If the $z$ distance between the vertex and the track is within a certain threshold, the track is added to the vertex and removed from the unmatched track list.
+This step is repeated until there is no track left in the unmatched track list.
+Each vertex is given a rank which is a quantity calculated based on the cumulative likelihood and the number of track associated with the vertex.
+
+
+
+
+
+
+
+\section{Event Selection}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Trigger Selection}
+
+An event selection process typically begins by choosing triggers with desirable properties.
+In STAR analyses that involve $W$ production, a BHT-type or EHT-type trigger is used at level-0 trigger stage, depending on the phase space of interest.
+These triggers look for at least one EMC tower where a certain energy deposit threshold is satisfied.
+A BHT type is fired when the tower is a BEMC tower (and thus for $|\eta| < 1$), whereas an EHT type is fired when the tower is an EEMC tower (for $1< \eta < 2$). 
+Another trigger is also used at level-2 to look for at least one $2 \times 2$ tower cluster with the combined energy deposit above a certain threshold.
+Again, two types of trigger exist depending on the phyase space of interest.
+
+This thesis uses BHT3*L2BW configuration which requires at least one tower with an energy deposit greater than $7.3 \gev$ and a tower cluster with a combined energy deposit greater than $12 \gev$ around a tower with at least $5 \gev$ energy deposit.
+At STAR, a separate data stream is produced with this trigger configuration, dedicated for analyses that look for $W$ production.
+This data stream is called "st\_W" stream.
+
+
+
+\subsection{Event Level Selection}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.8\textwidth]{current/figures/muTr2D1.png}
+\caption{
+$\eta \vs \phi$ position of the track last hit.
+The TPC sector 20 is located at $\eta < 0$ and $\phi \sim 0.5$ and is masked out.
+}
+\label{fig:star_TPC20}
+\vfill
+\end{figure}
+
+
+TPC sector 20 provides the kinematic coverage of tracking in the region of $-1 < \eta < 0$ and $-1 < \phi < 0$.
+It is known to routinely trip and demonstrate poor tracking performance. 
+Therefore, this sector was often masked out at the data acquisition stage and was removed in the space charge\footnote{Non-uniformity in the STAR magnetic field due to relatively boosted charged particles.} and grid leak\footnote{Ion feedback from the anode wires back into the main volume of the TPC} calibrations of the TPC.
+In the the STAR measurements of longitudinal spin asymmetries~\cite{STAR:2018fty} and cross-section ratios~\cite{STAR:2020vuq} for weak boson production, this sector is masked out.
+The same was done for this thesis.
+The resulting tracking acceptance distribution is shown in Figure~\ref{fig:star_TPC20}.
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.95\textwidth]{current/figures/eventdisplay.png}
+\caption{
+STAR event displays of (a) a typical $W$ production event, (b) a QCD event, and (c) a $Z$ production event.
+}
+\label{fig:star_eventdisplay}
+\vfill
+\end{figure}
+
+
+The event characteristics of $W$ production in $pp$ collisions are discussed in Section~\ref{sec:WatSTAR}.
+One that is the most important is the production of a neutrino in the final state.
+This manifests in the detector response as a large imbalance in the energy deposited in the calorimeter.
+Figure~\ref{fig:star_eventdisplay} compares STAR event displays of a typical $W$ production (left), QCD (middle) and $Z$ production (right) events.
+At STAR, this imbalance is quantified in $\vec{p}_\mathrm{T,bal}$, which is defined as
+
+\begin{equation}
+    \vec{p}_\mathrm{T,bal} = \vec{p}_\mathrm{T}^{\;e} + \vec{p}_\mathrm{T}^\mathrm{\;recoil},
+\end{equation}
+
+\noindent
+where $\vec{p}_\mathrm{T}^e$ is the transverse momentum of the electron whose magnitude and orientation are taken from the BEMC energy measurement and the TPC measurement, respectively, and $\vec{p}_\mathrm{T}^\mathrm{\;recoil} = \sum_{\Delta R < 0.7} \vec{p}_{\mathrm{T}}^\mathrm{jet}$ is the combined transverse momentum of reconstructed jets within a jet cone of a radius $\Delta R < 0.7$.
+These jets are reconstructed by using the anti-$k_\mathrm{T}$ algorithm~\cite{Cacciari:2008gp} with the resolution parameter set to 0.6.
+A scalar quantity referred to as signed-$p_\mathrm{T,bal}$ or $sp_\mathrm{T,bal}$ is defined based on the $p_\mathrm{T,bal}$ as
+
+\begin{equation}
+    sp_\mathrm{T,bal} = \frac{\vec{p}_\mathrm{T}^{\;e}}{|\vec{p}_\mathrm{T}^{\;e}|} \cdot \vec{p}_\mathrm{T,bal}
+\end{equation}
+
+\noindent
+A selection based on this quantity is used as the primary event-level selection criterion since this quantity is expected to be large in $W$ production events, but small in $Z$ production events or QCD background.
+
+Shown below is the complete list of event-level selection criteria and a brief summary for each criterion:
+
+\begin{itemize}
+    \item Vertex
+    \begin{itemize}
+        \item $\mathrm{Rank} > 0$
+        \item $|z_\mathrm{vtx}| < 100 \unit{cm}$
+    \end{itemize}
+    
+    
+    \item Track
+    \begin{itemize}
+        \item belong to the primary vertex
+        \item $p_\mathrm{T} > 10 \gev$
+        \item $r_\mathrm{hit}^\mathrm{near} < 90 \unit{cm}$
+        \item $r_\mathrm{hit}^\mathrm{far} > 160 \unit{cm}$
+        \item $N_\mathrm{hit} > 15$
+        \item $N_\mathrm{hit}/N_\mathrm{hit}^\mathrm{poss} \geq 0.51$
+    \end{itemize}
+    \noindent
+    where $r_\mathrm{hit}^\mathrm{near}$ and $r_\mathrm{hit}^\mathrm{far}$ represent the first and last TPC hits of the track, $N_\mathrm{hit}$ is the number of hits used for track fitting and $N_\mathrm{hit}^\mathrm{poss}$ is the maximum number of hits.
+    These criteria ensured good tracking resolution and enhance the probability of the track to be extrapolated to the BEMC.
+    These cuts were also designed to eliminate any pile-up tracks that were incorrectly tagged as primary tracks.
+    A preselection based on the transverse momentum was also applied since we expect the electron candidates to carry a large transverse momentum.
+    
+    
+    
+    \item Event
+    \begin{itemize}
+        \item $sp_\mathrm{T,bal} > 16 \gev$
+        \item $E_\mathrm{T}^\mathrm{away} < 11 \gev$
+    \end{itemize}
+    The cut applied on $sp_\mathrm{T,bal}$ is the major selection criterion for $W$ production events.
+    The effect of this cut is demonstrated in the data-MC comparison shown in Figure~\ref{fig:star_cut_ptbal}.
+    Shown in the left panel is the $sp_\mathrm{T,bal} \vs E_\mathrm{T}^{2 \times 2}$ distribution for data, where $E_\mathrm{T}^{2 \times 2}$ represents the total energy deposit in the $2 \times 2$ towers around the chosen track.
+    The same distribution for the MC sample is shown on the right.
+    The exact value of the $sp_\mathrm{T,bal}$ cut is highlighted as the horizontal line.
+    As seen in these distributions, this cut maximally rejects the background concentrated in the low $sp_\mathrm{T,bal}$ and low $E_\mathrm{T}^{2 \times 2}$ regime, while largely preserves the $W$ signal.
+    $E_\mathrm{T}^\mathrm{away}$ is defined as the combined transverse energy of tracks that reside in the opposite direction from the chosen track within a cone of a radius $\Delta R < 0.7$.
+    It was found in~\cite{STAR:2011aa,STAR:2020vuq}, a selection cut imposed on this quantity reduces non-collision background especially in the region $20 \gev < E_\mathrm{T} < 30 \gev$.
+    This is well demonstrated in the data-MC comparison shown in Figure~\ref{fig:star_cut_ETaway}.
+    Again, the data distribution of $E_\mathrm{T}^\mathrm{away} \vs E_\mathrm{T}^{2 \times 2}$ is shown in the left, while the MC distribution is on the right.
+    Based on this comparison, one may find that the cut applied at $E_\mathrm{T}^\mathrm{away} < 11 \gev$ rejects a large fraction of the background concentrated in the low $E_\mathrm{T}^{2 \times 2}$ and $E_\mathrm{T}^\mathrm{away} \sim 20 \gev$ region.
+    
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/musPtBalance_clust.png}
+\includegraphics[width=0.45\textwidth]{current/figures/musPtBalance_clust_MC.png}
+\caption{
+$sp_\mathrm{T,bal} \vs E_\mathrm{T}^{2\times 2}$ distributions for data (left) and MC (right)
+}
+\label{fig:star_cut_ptbal}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/muTotwayET2D.png}
+\includegraphics[width=0.45\textwidth]{current/figures/muTotwayET2D_MC.png}
+\caption{
+$E_\mathrm{T}^\mathrm{away} \vs E_\mathrm{T}^{2\times 2}$ distributions for data (left) and MC (right)
+}
+\label{fig:star_cut_ETaway}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+\subsection{$e^\mathrm{EW}$ Tagging}
+
+At STAR, one of two methods is used to reconstruct the $W$ signal.
+The first is where the electron from the $W$ decay, electroweak electron or $e^\mathrm{EW}$, tagged.
+Experimentally, this method is much more direct than, for example, the boson kinematic reconstruction method as the electron signal can be measured by the STAR detector, as was in the BEMC calibration.
+However, only the electron kinematics is obtained without reconstructing the boson kinematics.
+Thus, the convolution from the leptonic decay of the $W$ boson gets entangled in the interpretation of the underlying PDF, which introduces an additional layer of complication folded into theory calculations.
+Some of the most notable features of this tagging method, such as the formation of the Jacobian peak and the angular dependence of the leptonic decay channel, are also discussed in Section~\ref{sec:WatSTAR}.
+
+The second method is where the boson kinematics is fully reconstructed with the help of MC simulations.
+The main idea here is to reconstruct the missing neutrino kinematics by solving the following relations:
+
+\begin{align}
+\label{eq:Wreconstruction}
+    \vec{p}_{\mathrm{T}, \nu} &= -\vec{p}_\mathrm{T,bal}, \nonumber\\
+    M_W^2 &= (E_e + E_\nu)^2 - (\vec{p}_e + \vec{p}_\nu)^2  
+\end{align}
+
+\noindent
+The resulting neutrino kinematics is further refined to account for the unmeasured tracks and clusters.
+This is done in a MC study.
+Detailed discussions on finding the solution to these relations and the final correction for the unmeasured tracks and clusters are given in~\cite{STAR:2015vmv}.
+The major drawback of this technique in comparison to the electron tagging method is that it may introduce an additional layer of MC dependence when reconstructing the boson kinematics, and thus have a larger systemic uncertainty.
+
+
+In this thesis, the direct electron tagging was used to further refine the $W$ signal.
+The electron candidates are expected to populate the region around the Jacobian peak, $p_\mathrm{T} < M_W / 2$.
+In this region, the BEMC outperforms the TPC in terms of resolution.
+Thus, the energy measurement of the BEMC is used to locate the Jacobian peak.
+Tracks are first extrapolated to a BEMC tower.
+Four possible $2 \times 2$ clusters around this "central tower" are formed initially.
+Their combined transverse energies, $E_\mathrm{T}^{2 \times 2}$ are calculated and the cluster with the highest $E_\mathrm{T}^{2\times2}$ is matched to the track.
+The position of the cluster is determined by taking the weighted average position of the constituent towers with the logarithm of their $E_\mathrm{T}$ as the weight.
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/trackisolation.pdf}
+\caption{
+Schematic diagram of the BEMC tower grid representing the $2\times2$-tower cluster (red) and $4\times4$ cluster (green) around a candidate track (blue).
+A selection cut is applied on the ratio of the energies deposited in these clusters to identify highly isolated electron energy deposit.
+}
+\label{fig:star_track_isolation}
+\vfill
+\end{figure}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/ratio2244.pdf}
+\caption{
+$E_\mathrm{T}^{2\times2}/E_\mathrm{T}^{4\times4}$ distributions for data and MC.
+The vertical bar represents the selection cut used in this thesis.
+}
+\label{fig:star_cut_ET2244}
+\vfill
+\end{figure}
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/muSpTbal_isoConeNeg.png}
+\includegraphics[width=0.45\textwidth]{current/figures/muSpTbal_isoConeNeg_MC.png}
+\caption{
+$sp_\mathrm{T,bal} \vs E_\mathrm{T}^{2\times2}/E_\mathrm{T}^\mathrm{near}$ distributions for data (left) and MC (right).
+}
+\label{fig:star_cut_cone}
+\vfill
+\end{figure}
+
+
+A final selection procedure was performed based on the candidate clusters in order to tag electrons from the $W$ decay.
+The full list of selection criteria used is given below:
+
+
+
+
+\begin{itemize}
+    \item Charge selection
+    \begin{itemize}
+        \item $|Q \times \frac{E_\mathrm{T}}{p_\mathrm{T}}| < 3.0$
+    \end{itemize}
+    
+    \item Clustering
+    \begin{itemize}
+        \item $\Delta r_\mathrm{trk-clst} < 7 \unit{cm}$
+    \end{itemize}
+    where $r_\mathrm{trk-clst}$ is the 3D distance between the position of the cluster and the position where the candidate track is extrapolated to.
+    This requirement was placed in order to reject any candidate track where the corresponding energy deposition in the cluster may not have been originated from the particle which produced the TPC track, rather from neutral particles such as $\pi^0$, who leaves no tracks in the TPC.
+    
+    
+    
+    \item Electron isolation
+    \begin{itemize}
+        \item $E_\mathrm{T}^{2 \times 2} / E_\mathrm{T}^{4 \times 4} > 0.96$
+        \item $E_\mathrm{T}^{2 \times 2} / E_\mathrm{T}^\mathrm{near} > 0.82$
+    \end{itemize}
+    where $E_\mathrm{T}^{4\times4}$ and $E_\mathrm{T}^\mathrm{near}$ represent the combined transverse energy of $4\times 4$-tower cluster around the candidate track (see Figure~\ref{fig:star_track_isolation}) and the energy summed over a cone of radius $\Delta R \equiv \sqrt{\Delta \eta^2 + \Delta \phi^2} < 0.7$ from the axis defined by the direction of the candidate track, respectively.
+    The selection cuts based on the ratio of the $E_\mathrm{T}^{2\times2}$ and these quantities are motivated by the fact that electron tracks are expected to deposit most of their energy in a space smaller than a $2\times2$ cluster.
+    The performance of these cuts can be estimated from Figures~\ref{fig:star_cut_ET2244} and~\ref{fig:star_cut_cone}.
+    These cuts reject most of the background contribution that is characterized by dispersed energy deposits in the BEMC.
+    
+    
+    \item Final selection
+    \begin{itemize}
+        \item $25 \gev < E_\mathrm{T}^{2 \times 2} < 50 \gev$
+    \end{itemize}
+    This cut is implemented to reject remaining background contribution which mostly occupy low $E_\mathrm{T}$ region, much below the Jacobian peak.
+    However, this cut is left out until the end of the background estimation stage.
+
+
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Reconstruction of $Z$ Boson}
+
+In this thesis, $Z$ bosons were reconstructed to serve two purposes.
+First, the leptonic decay of a $Z$ boson, $Z \rightarrow e^+ e^-$, produces highly isolated electron tracks with a high $p_\mathrm{T}$ around $M_Z/2$.
+Thus, reconstructing $Z$ bosons provides an additional means to reject non-$W$-production events involving $Z$ decays.
+Second, the calibration of the STAR BEMC was performed with low $p_\mathrm{T}$ electron tracks.
+The reconstructed $Z$ mass can be used to test the performance of this calibration in the high-$p_\mathrm{T}$ regime and further refine the gain constants.
+
+Reconstruction of $Z$ bosons is conceptually similar to reconstruction of $W$ bosons, except one may expect no significant imbalance in the BEMC energy deposit and two electron candidates with the opposite charges to emerge rather than one.
+Once the two electron candidates are identified, the $Z$ mass can be reconstructed as follows:
+
+\begin{equation}
+    M_Z^2 = (E_{e+} + E_{e-})^2 - (\vec{p}_{e+}+\vec{p}_{e-})^2
+\end{equation}
+
+\noindent
+The electron candidates from $Z$ decays are selected based on the selection criteria listed below:
+
+
+
+
+
+\begin{itemize}
+    \item Vertex
+    \begin{itemize}
+        \item $\mathrm{Rank} > 0$
+        \item $|z_\mathrm{vtx}| < 100 \unit{cm}$
+    \end{itemize}
+    
+    
+    \item Track
+    \begin{itemize}
+        \item belong to the primary vertex
+        \item $p_\mathrm{T} > 15 \gev$
+        \item $r_\mathrm{hit}^\mathrm{near} < 90 \unit{cm}$
+        \item $r_\mathrm{hit}^\mathrm{far} > 160 \unit{cm}$
+        \item $N_\mathrm{hit} > 15$
+        \item $N_\mathrm{hit}/N_\mathrm{hit}^\mathrm{poss} \geq 0.51$
+    \end{itemize}
+
+    
+        \item Charge selection
+    \begin{itemize}
+        \item $|Q \times \frac{E_\mathrm{T}}{p_\mathrm{T}}| < 3.0$
+    \end{itemize}
+    
+    \item Clustering
+    \begin{itemize}
+        \item $\Delta r_\mathrm{trk-clst} < 7 \unit{cm}$
+    \end{itemize}
+    
+    
+    \item Electron isolation
+    \begin{itemize}
+        \item $E_\mathrm{T}^{2 \times 2} / E_\mathrm{T}^{4 \times 4} > 0.95$
+        \item $E_\mathrm{T}^{2 \times 2} / E_\mathrm{T}^\mathrm{near} > 0.88$
+    \end{itemize}
+
+
+    \item Event
+    \begin{itemize}
+        \item two electrons with the opposite charges
+    \end{itemize}
+    
+    
+    \item Final selection
+    \begin{itemize}
+        \item $70 \gev < M_Z < 110 \gev$
+    \end{itemize}
+
+
+    
+\end{itemize}
+
+
+
+
+The results of the $Z$ mass reconstruction for both data and MC and the subsequent computation of the BEMC gain correction are shown in Figure~\ref{fig:star_zmass}.
+The fitting was performed recursively while incrementally changing the range of the fit; starting from $6 \gev$ away from the approximate value of the $Z$ mass ($\approx 90 \gev$), from $84 \gev$ to $96 \gev$, all the way to $20 \gev$ away, from $70 \gev$ to $110 \gev$.
+The final BEMC gain correction factor was obtained by taking the relative difference between the reconstructed mass from data and the one from MC.
+The value was found to be $-4.3\;\%$.
+This correction was applied to the $E_\mathrm{T}$ of all electron candidates in data.
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.99\textwidth]{current/figures/zmass.pdf}
+\caption{
+Reconstructed $M_Z$ distributions for data (top right) and MC (top left).
+The central values are obtained from fitting these distributions to a Gaussian function.
+The graph shown in the bottom left panel is a comparison of reconstructed $Z$ mass between data and MC shown as a function of the range of the fit around the approximate mass ($90 \gev$).
+Shown on the bottom right is the ratio between the two graphs.
+}
+\label{fig:star_zmass}
+\vfill
+\end{figure}
+
+
+
+
+
+\subsection{Background Estimation}
+\label{sec:Wbg}
+
+
+The selection cuts described in the previous sections removed the majority of background contributions.
+The remaining background events and estimation of their impact are discussed in this section.
+In large, these background events are classified into two different categories depending on their origin.
+First, electroweak background events come from either leptonic decays of $Z$ bosons where one of the electrons fall outside the acceptance region of the STAR detector, or $W$ decays via a $\tau$ emission where the emitted $\tau$ further decays into an electron.
+Second, dijet events involving $2 \rightarrow 2$ type QCD processes can mimic events with a large imbalance in the calorimeter response if a jet fragment or a whole jet falls outside the STAR detector acceptance.
+We collectively call these events the QCD backgrounds.
+Their remaining contribution is estimated by mirroring the effect of the existing EEMC to simulate the missing coverage in the rear direction (Second EEMC background) or by studying the distribution of events from data that do not pass some of the selection criteria (data-driven QCD background).
+
+
+
+\subsubsection{Electroweak Background}
+
+
+Most of $Z$-decay electrons are tagged by the $Z$ selection stage.
+However, some electron candidates from the $Z$ decay may survive this stage if one of the decay electrons escapes the STAR detector, traversing through a region that is not covered by the detector acceptance.
+This creates a large imbalance in the BEMC energy deposit, mimicking a $W$-decay event.
+This can also happen due to inefficiencies in the detector or the experimental techniques used to tag the second electron. 
+The remaining contribution from the $Z$ decay events is estimated by examining the number of $Z$ events in MC that survive the selection process.
+
+
+Another electroweak process that is treated as background is the $W \rightarrow \tau \nu_\tau$ decay process.
+Shown in Table~\ref{tab:Wdecay} is the list of $W$ and $\tau$ decay channels from  PDG~\cite{ParticleDataGroup:2020ssz}.
+The branching ratios of the three leptonic decay channels are all in the order of $\sim 10\;\%$.
+While most of the highly energetic muons escape the STAR calorimeter, tauons can decay into electrons with a branching ratio $\sim 18\;\%$.
+Like the $W \rightarrow e\nu_e$ channel, this process also produces events with a large $sp_\mathrm{T,bal}$.
+However, the electron from the $\tau$ decay typically carries a transverse energy far below the Jacobian peak as this process involves a second neutrino.
+The remaining contribution from the $\tau$-decay events is also estimated based on a MC study similar to the study for the $Z$ decay background.
+However, the native PYTHIA assigns a zero polarization to $\tau$ emerging from $W$ decay.
+This does not allow the subsequent decay of $\tau$ and simulates the final state as if $\tau$ penetrates the STAR calorimeter like muons.
+This was fixed by feeding the output of PYTHIA into the TAUOLA package~\cite{Golonka:2003xt} and rerun the simulation.
+
+
+\begin{table}[h!]
+\caption{\label{tab:Wdecay} List of $W$ (left) and $\tau$ (right) decay channels from PDG~\cite{ParticleDataGroup:2020ssz}.
+"Invisible" represents when the charged particle from the decay carries a momentum below detectability, $p < 200 \unit{MeV}$.
+Only the $\tau$ decay channels with a branching ratio greater than $10\;\%$ are shown.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c|c| }
+\cline{1-2} \cline{4-5}
+\multicolumn{2}{|c|}{$W$ decay} & & \multicolumn{2}{c|}{$\tau$ decay} \\
+\cline{1-2} \cline{4-5}
+Decay mode & Branching ratio ($\%$) & & Decay mode & Branching ratio ($\%$) \\
+\cline{1-2} \cline{4-5}
+$W \rightarrow e\nu_e$          & $10.71 \pm 0.16$ & & $\tau \rightarrow \mu \nu_\mu \nu_\tau$  & $17.3937 \pm 0.0384$ \\
+$W \rightarrow \mu\nu_\mu$      & $10.63 \pm 0.15$ & & $\tau \rightarrow e \nu_e \nu_\tau$      & $17.8175 \pm 0.0399$ \\
+$W \rightarrow \tau\nu_\tau$    & $11.38 \pm 0.21$ & & $\tau \rightarrow \pi \nu_\tau$          & $10.8164 \pm 0.0512$ \\
+hadronic decay                  & $67.41 \pm 0.27$ & & $\tau \rightarrow \pi \pi^0 \nu_\tau$    & $25.4941 \pm 0.0893$ \\
+invisible                       & $1.4\; \pm 2.9$ &  & else  & $< 10\;\%$ each \\
+\cline{1-2} \cline{4-5}
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+\subsubsection{QCD Background}
+
+
+QCD background refers to all of non-EW processes that survive the selection procedure largely due to the non-perfect hermeticity of the STAR detector.
+These are typically dijet events where a jet fragment or a whole jet escapes the STAR detector.
+They are further classified into two categories depending on how they are estimated.
+
+The polar angle coverage is asymmetric due to the STAR EEMC on the West side of the detector.
+The EEMC provides a polar angle coverage of $1.1 < \eta < 2.0$ with a full azimuthal coverage.
+In this thesis, it is specifically used to reconstruct the transverse energies of jets and clusters and the imbalance in the transverse momentum, $p_\mathrm{T,bal}$.
+The lack of a second EEMC on the East side of the detector therefore incorrectly assign a large $p_\mathrm{T,bal}$ to certain dijet events that have a jet falling in the rear $\eta$ region, $-2.0 < \eta < -1.1$.
+These events can then pass the selection process and enter the final signal.
+
+The effect of the missing coverage in the rear direction was estimated by taking the following steps.
+First, two different data samples were prepared with and without the detector information from the EEMC. 
+The effect of the existing EEMC was extracted by taking difference between the two samples.
+Finally, it was mirrored in pseudorapidity so that the change before and after including the EEMC in one pseudorapidity region, $\eta$, was reflected onto the opposite region in pseudorapidity, $-\eta$.
+The background contribution estimated by using this method is referred to as the second EEMC background.
+
+
+
+The remaining dijet and multijet events where the energy loss occurs in the region $|\eta| > 2.0$ cannot be estimated by using the method discussed above.
+Thus, these were extracted from data by taking the Jacobian peak ($E_\mathrm{T}^{2\times2}$) distribution of events that satisfied all of the selection criteria except the $sp_\mathrm{T,bal}$ cut.
+These events are largely dominated by QCD events that contain at least one electron with a jet in the opposite direction.
+Since we are only interested in the electron tracks, the Jacobian peak distribution of these electrons were used to describe the profile of the remaining QCD background that we call the data-driven QCD background.
+The data-driven QCD background was then normalized to the discrepancy between data and all of the contributions from the signal, as estimated from MC, and other background processes.
+This normalization took place in the background dominated region, $16 \gev < E_\mathrm{T}^{2\times2} < 21 \gev$, and the resulting normalization constant was used for the higher $E_\mathrm{T}^{2\times2}$ region.
+
+
+The $Z \rightarrow e^+e^-$ decay events where one of the electrons is neglected are already accounted for as a type of electroweak background.
+However, they may also enter in our estimation of QCD background.
+Thus, the estimation process for QCD background was repeated with the MC samples involving $Z$ production, and the resulting Jacobian peak distribution was subtracted from the estimation of QCD background.
+
+
+
+
+
+
+\subsubsection{Result}
+
+
+
+
+
+
+
+
+The result of the $W$ selection process and background estimation is shown in Figure~\ref{fig:star_jacobian}.
+Shown in the figure are the Jacobian peak distributions of $e^{W+}$ (left) and  $e^{W-}$ (right) candidates with the estimated background contributions in different colors.
+The low $E_\mathrm{T}^{2\times2}$ region for both $e^{W+}$ and $e^{W-}$ is dominated by the QCD background events as the electron candidates in these events are not the product of $W$ decay, and thus the Jacobian peak is not formed.
+The $W \rightarrow \tau \nu_\tau$ background events also occupy the low $E_\mathrm{T}^{2\times2}$ region as the mass of $W$ is split three ways.
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.49\textwidth]{current/figures/jacobian1all.pdf}
+\includegraphics[width=0.49\textwidth]{current/figures/jacobian2all.pdf}
+\caption{
+Jacobian peak distributions for $e^{W+}$ (left) and $e^{W-}$ (right) candidates.
+These are part of the preliminary results with STAR Run 2017~\cite{Nam:2021wpi}.
+}
+\label{fig:star_jacobian}
+\vfill
+\end{figure}
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.99\textwidth]{current/figures/jacobian1.pdf}
+\caption{
+Jacobian peak distributions for $e^{W+}$ candidates.
+The distributions in the top row represent candidates in the $\eta$ region, $-1.0 < \eta < -0.8$,  $-0.8 < \eta < -0.5$, $-0.5 < \eta < -0.25$ and $-0.25 < \eta < 0.0$ from left to right.
+The ones in the bottom row represent candidates in the $\eta$ region, $0.0 < \eta < 0.25$,  $0.25 < \eta < 0.5$, $0.5 < \eta < 0.85$ and $0.8 < \eta < 1.0$ from left to right.
+}
+\label{fig:star_jacobian1}
+\vfill
+\end{figure}
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.99\textwidth]{current/figures/jacobian2.pdf}
+\caption{
+Jacobian peak distributions for $e^{W-}$ candidates.
+The distributions in the top row represent candidates in the $\eta$ region, $-1.0 < \eta < -0.8$,  $-0.8 < \eta < -0.5$, $-0.5 < \eta < -0.25$ and $-0.25 < \eta < 0.0$ from left to right.
+The ones in the bottom row represent candidates in the $\eta$ region, $0.0 < \eta < 0.25$,  $0.25 < \eta < 0.5$, $0.5 < \eta < 0.85$ and $0.8 < \eta < 1.0$ from left to right.
+}
+\label{fig:star_jacobian2}
+\vfill
+\end{figure}
+
+
+
+
+The kinematics of Drell-Yan-type measurements are discussed in Section~\ref{sec:ppcollision}, in particular, in Equation~\ref{eq:DYkinematics}.
+Since the boson rapidity is sensitive to the momentum carried by the sea quarks participating in the boson production, the extraction of $W$ signal was performed in eight pseudorapidity bins in the barrel region.
+The $W$ selection process and background estimation was performed for each $\eta$ bin individually.
+The results are shown separately for $e^{W+}$ and $e^{W-}$ candidates in Figures~\ref{fig:star_jacobian1} and~\ref{fig:star_jacobian1}, respectively.
+
+
+The $W$ signal estimated with MC, combined with the background contributions calculated as discussed in earlier sections, describes data well.
+In total, 12660 entries of $e^{W+}$ candidates and 3181 entries of $e^{W-}$ candidates were chosen for further analysis.
+The relative contributions from the background processes and the signal to the final signal within the $E_\mathrm{T}^{2\times2}$ window from $25 \gev$ to $50 \gev$ are summarized in Tables~\ref{tab:WsignalSummary} and~\ref{tab:WsignalSummary2}.
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:WsignalSummary} Summary of the signal and background contributions to the final sample within the region $25 \gev < E_\mathrm{T}^{2\times2} < 50 \gev$ and $|\eta| < 1$.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c| }
+\hline
+ & $e^{W+}$ candidates & $e^{W-}$ candidates\\ 
+\hline
+Process & Relative contribution ($\%$) & Relative contribution ($\%$)\\
+\hline
+$W \rightarrow e \nu_e$         & 91.4 & 80.8 \\
+$Z \rightarrow e^+ e^-$         & 3.4 & 11.2 \\
+$W \rightarrow \tau \nu_\tau$   & 2.6 & 2.7 \\
+Second EEMC                     & 1.7 & 2.9 \\
+Data-driven QCD                 & 1.0 & 2.4 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:WsignalSummary2} Summary of the signal and background contributions to the final sample within the region $25 \gev < E_\mathrm{T}^{2\times2} < 50 \gev$ in bins of $\eta$.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c|c|c| }
+\hline
+\multicolumn{6}{|c|}{$e^{W+}$ candidates}\\
+\hline
+\multirow{2}*{$\eta$ range} & \multicolumn{5}{c|}{Relative contribution ($\%$)}\\
+\cline{2-6}
+& $W\rightarrow e\nu_e$ & $Z\rightarrow e^+ e^-$ & $W\rightarrow \tau\nu_\tau$ & Second EEMC & Data-driven QCD \\
+\hline
+$-1.0<\eta<-0.8$        & 88.7 &	2.2 &	2.3 &	6.6 &	0.2 \\
+$-0.8<\eta<-0.5$        & 90.2 &	2.8 &	2.6 &	3.4 &	1.0 \\
+$\;\;-0.5<\eta<-0.25$   & 91.4 &	3.2 &	2.5 &	2.1 &	0.8 \\
+$-0.25<\eta<0.0\quad\,$ & 90.7 &	3.7 &	2.5 &	1.6 &	1.4 \\
+$\;\;0.0<\eta<0.25$     & 91.8 &	3.7 &	2.6 &	0.9 &	1.0 \\
+$0.25<\eta<0.5\;\,$     & 91.5 &	3.8 &	2.8 &	0.9 &	1.0 \\
+$0.5<\eta<0.8$          & 91.2 &	3.5 &	2.5 &	1.4 &	1.4 \\
+$0.8<\eta<1.0$          & 85.9 &	3.4 &	2.4 &	7.4 &	0.9 \\
+\hline
+\hline
+\multicolumn{6}{|c|}{$e^{W-}$ candidates}\\
+\hline
+\multirow{2}*{$\eta$ bin} & \multicolumn{5}{c|}{Relative contribution ($\%$)}\\
+\cline{2-6}
+& $W\rightarrow e\nu_e$ & $Z\rightarrow e^+ e^-$ & $W\rightarrow \tau\nu_\tau$ & Second EEMC & Data-driven QCD \\
+\hline
+$-1.0<\eta<-0.8$        & 83.1 & 4.6 & 2.3&7.9& 2.1\\
+$-0.8<\eta<-0.5$        & 81.8 & 7.3 & 3.0&7.0& 0.9\\
+$\;\;-0.5<\eta<-0.25$   & 78.8 & 11.7& 2.7&5.0& 1.8\\
+$-0.25<\eta<0.0\quad\,$ & 75.2 & 13.8& 2.8&5.3& 2.9\\
+$\;\;0.0<\eta<0.25$     & 77.6 & 14.3& 3.1&1.3& 3.7\\
+$0.25<\eta<0.5\;\,$     & 79.3 & 13.3& 2.7&1.4& 3.3\\
+$0.5<\eta<0.8$          & 81.0 & 10.6& 2.7&1.8& 3.8\\
+$0.8<\eta<1.0$          & 83.5 & 8.0 & 1.9&4.5& 2.1\\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+\section{Measurement of $W^+/W^-$ Cross-section Ratio}
+
+
+The selection process for events associated with $W$ production in $pp$ collisions and the estimation of background contributions are discussed in the previous sections.
+The electrons arising from the $W$ decays were tagged and collected in two charge bins and eight $\eta$ bins for further study.
+The theoretical implications of the $W^{\pm} \rightarrow e\nu_e$ cross-section ratio, $R_W$, is discussed in Section~\ref{sec:WatSTAR}.
+This ratio can be measured experimentally via the following expression:
+
+\begin{align}
+    R_W &= R_W(\eta) \nonumber\\
+    &= \frac{d\sigma(W^+ \rightarrow e^+ \nu_e)/d\eta}{d\sigma(W^+ \rightarrow e^- \bar{\nu}_e)/d\eta} \nonumber\\
+    &= \frac{ (N^+ - N^+_\mathrm{bg}) / \epsilon^+ d\eta \int L dt }{(N^- - N^-_\mathrm{bg}) / \epsilon^- d\eta \int L dt}
+\end{align}
+
+\noindent
+where $N^\pm$ and $N^\pm_\mathrm{bg}$ represents the final $e^{W\pm}$ candidates and the estimation of the combined background contributions remaining in the candidates in a certain $\eta$ bin, respectively.
+As discussed in Section~\ref{sec:Wbg}, the $N_\mathrm{bg}$ is the sum of four different subprocesses.
+
+\begin{equation}
+    N_\mathrm{bg} = N_{Z\rightarrow e^+ e^-} + N_{W \rightarrow \tau \nu_\tau} + N_\mathrm{EEMC} + N_\mathrm{QCD},
+\end{equation}
+\noindent
+where $N_{Z\rightarrow e^+ e^-}$ and $N_{W \rightarrow \tau \nu_\tau}$ represent the electroweak background events involving the $Z$ decay and the $W \rightarrow \tau \nu_\tau$ decay, resepectively, and $N_\mathrm{EEMC}$ and $N_\mathrm{QCD}$ are the QCD background events estimated by mirroring the effects of the existing EEMC (second EEMC) and the data-driven method (data-driven QCD).
+The overall detection efficiency of our selection method, $\epsilon$, is the product of the effects from five selection processes.
+
+\begin{equation}
+    \epsilon = \epsilon_\mathrm{trigger} \times \epsilon_\mathrm{vertex} \times \epsilon_\mathrm{track} \times \epsilon_\mathrm{algorithm} \times \epsilon_\mathrm{charge},
+\end{equation}
+
+\noindent
+where $\epsilon_\mathrm{trigger}$ represents the detection efficiency due to the trigger threshold, $\epsilon_\mathrm{vertex}$ combines the reconstruction efficiency for primary vertices and the detection efficiency of the cuts applied on vertex quantities, $\epsilon_\mathrm{track}$ represents the efficiency of the tracking reconstruction and track selection, and $\epsilon_\mathrm{algorithm}$ represents the combined efficiency of the track-cluster matching, $e^W$ isolation and the selection cuts based on $sp_\mathrm{T,bal}$, $E_\mathrm{T}^\mathrm{away}$.
+In this thesis, these efficiencies, except for the charge selection efficiency, $N_\mathrm{charge}$, were calculated based on a MC study detailed in the following section.
+The $\eta$ bin width and the luminosity terms are cancelled out and the expression reduces as follows:
+
+\begin{equation}
+\label{eq:RWdef}
+    R_W(\eta) = \frac{\epsilon^-_\mathrm{charge}}{\epsilon^+_\mathrm{charge}} \frac{\epsilon^-_\mathrm{else}}{\epsilon^+_\mathrm{else}} \frac{N^+ - N^+_\mathrm{bg}}{N^- - N^-_\mathrm{bg}}
+\end{equation}
+
+
+The estimation of the efficiencies related to our trigger, vertexing, tracking and tagging algorithm is discussed in Section~\ref{sec:Weff}.
+In Section~\ref{sec:Wcharge}, the determination of the charge selection efficiency is detailed.
+The systematic uncertainties associated with the cross-section ratio measurement are summarized in Section~\ref{sec:Wsyst}.
+The final results are given in Section~\ref{sec:Wresult}.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Efficiency Study}
+\label{sec:Weff}
+
+
+
+
+As seen in Equation~\ref{eq:RWdef}, the efficiency of our $e^{W}$ detection method appear as a correction to the cross-section ratio.
+All but the efficiency of our charge selection method were computed using the embedded MC simulations.
+The MC samples that were used for the signal description had only the $W \rightarrow e\nu_e$ channel enabled and were repurposed for this efficiency study.
+Events with the electron transverse momentum within $25 \gev < E_\mathrm{T,e} < 50 \gev$ were already chosen at the parton level.
+They were also required to be within an $\eta$ region $|\eta| < 0.9$ to avoid the edge effect from the at the boundaries of the STAR detector acceptance.
+The efficiency of a selection process was determined by taking the ratio of events surviving the particular selection stage to those that survive the prior stage.
+For example, the efficiency of the trigger used in this thesis, $N_\mathrm{trigger}$, was computed by taking the ratio of events passing the trigger condition to those that were generated.
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/yield_eta_Wp.pdf}
+\includegraphics[width=0.45\textwidth]{current/figures/yield_eta_Wm.pdf}
+\caption{
+$e^{W+}$ (left) and $e^{W-}$ (right) yields as a function of $\eta$.
+The generated $W$ events are highlighted in these plots as "All".
+The events that pass the trigger thresholds are referred to as "Trigger".
+Those that have their primary vertex and tracks reconstructed and satisfied the selection cuts applied on them are called "Vertex" and "Track", respectively.
+The final $e^{W}$ candidates are called "$e^W$ isolation".
+}
+\label{fig:star_yield}
+\vfill
+\end{figure}
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/Eff_eta_Wp.pdf}
+\includegraphics[width=0.45\textwidth]{current/figures/Eff_eta_Wm.pdf}
+\caption{
+$e^{W+}$ (left) and $e^{W-}$ (right) efficiencies as a function of $\eta$.
+The efficiency of a particular selection stage is highlighted with the same color coding as the yield at the same stage in Figure~\ref{fig:star_yield}.
+}
+\label{fig:star_eff}
+\vfill
+\end{figure}
+
+
+
+
+Figure~\ref{fig:star_yield} plots the $W$ yields that survive the selection processes.
+The yield after each selection stage is highlighted as different color-coding.
+Note that the sharp fall-offs in the outer $\eta$ regions in both plots are partly due to the kinematic cut applied on $|\eta| < 0.9$ for this study.
+The efficiencies were computed by taking the ratio of the yields in one selection stage to the one prior.
+The results are shown in Figure~\ref{fig:star_eff}
+Notably, An asymmetric behavior is seen in $\eta < 0$ at the tracking stage.
+This is due to the exclusion of the TPC sector 20 which lowered the tracking efficiency in that region.
+The statistical uncertainties of each efficiency was computed by using a binomial theorem defined as
+
+\begin{equation}
+    \delta(\epsilon) = \sqrt{ \frac{\epsilon (1-\epsilon)}{N}}
+\end{equation}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.45\textwidth]{current/figures/final_Effcomp_eta.pdf}
+\includegraphics[width=0.45\textwidth]{current/figures/final_Effdiff_eta.pdf}
+\caption{
+Comparison of total efficiencies for $W^+$ and $W^-$ (left) and the difference between the two (right).
+}
+\label{fig:star_eff_comp}
+\vfill
+\end{figure}
+
+
+The total efficiency, except for the efficiency of the charge selection, was calculated by taking the product of the four contributions.
+The results is shown in the left panel of Figure~\ref{fig:star_eff_comp} separately for $W^+$ and $W^-$.
+In the right panel of Figure~\ref{fig:star_eff_comp} is the difference between $W^+$ and $W^-$ efficiencies.
+No strong deviations from zero were found.
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.7\textwidth]{current/figures/comp_combdata.png}
+\caption{
+Comparison of total efficiencies ($W^+$ and $W^-$ combined) for STAR Run 2012, 2013, and 2017 measurements.
+}
+\label{fig:star_eff_comp_year}
+\vfill
+\end{figure}
+
+
+Finally, the total efficiency ($W^+$ and $W^-$ combined) of STAR Run 2017 measurement was compared to those of Run 2012 and 2013 in Figure~\ref{fig:star_eff_comp_year}.
+A small improvement in the efficiency is observed in the 2013 data over the 2012 data.
+This is due to the improved tracking algorithm (StiCA) used in Run 2013 compared to the one used in Run 2012 (Sti).
+A large improvement is seen in the 2017 data over both the 2013 and 2012 data.
+This is due to the combined effect of using the StiCA algorithm for tracking and having much less material deposit inside the volume of TPC + BEMC.
+The improvement in the outer $\eta$ region is the effect of having a tighter $\eta$ cut, which removed the detector edge effect.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Charge Separation}
+\label{sec:Wcharge}
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.99\textwidth]{current/figures/chargeratio.pdf}
+\caption{
+$Q \times E_\mathrm{T} / p_\mathrm{T}$ distributions for each $\eta$ bin.
+The distributions in the top row represent candidates in the $\eta$ region, $-1.0 < \eta < -0.8$,  $-0.8 < \eta < -0.5$, $-0.5 < \eta < -0.25$ and $-0.25 < \eta < 0.0$ from left to right.
+The ones in the bottom row represent candidates in the $\eta$ region, $0.0 < \eta < 0.25$,  $0.25 < \eta < 0.5$, $0.5 < \eta < 0.85$ and $0.8 < \eta < 1.0$ from left to right.
+These distributions were fitted with a four-Gaussian function to describe the signal and background for both charges.
+$r$ represents the correction factor that enters the cross-section ratio calculation as the charge correction, $r = \frac{e^-_\mathrm{charge}}{e^+_\mathrm{charge}} = \frac{N^+_\mathrm{cor}}{N^-_\mathrm{cor}} \frac{N^+_\mathrm{MC}}{N^-_\mathrm{MC}}$.
+}
+\label{fig:star_chargeratio}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:WchargeSummary} Result of charge correction study.
+$\chi^2$ and $N_\mathrm{dof}$ represent the likelihood of the four-Gaussian fit and the number of degrees of freedom, $r$ is the charge correction factor defined in Equation~\ref{eq:WchargeCor}.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c| }
+\hline
+$\eta$ range & $\chi^2$ & $N_\mathrm{dof}$ & $r$\\
+\hline
+$-1.0<\eta<-0.8$        & 131.9 & 112 & 1.01\\
+$-0.8<\eta<-0.5$        & 199.0 & 112 & 1.02\\
+$\;\;-0.5<\eta<-0.25$   & 152.3 & 112 & 1.03\\
+$-0.25<\eta<0.0\quad\,$ & 133.9 & 112 & 1.04\\
+$\;\;0.0<\eta<0.25$     &  83.7 & 112 & 1.03\\ 
+$0.25<\eta<0.5\;\,$     & 151.3 & 112 & 1.03\\
+$0.5<\eta<0.8$          & 213.0 & 112 & 1.01\\
+$0.8<\eta<1.0$          &  93.7 & 112 & 1.01\\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+The final correction to the cross-section ratio accounts for the fraction of one charge yield that leaks into the other.
+This occurs since the charge identification becomes increasingly difficult when the transverse momentum of the track is large.
+In order to estimate this charge leakage, the $Q \times E_\mathrm{T}/p_\mathrm{T}$ distribution from data was plotted for each $\eta$ bin, as shown in Figure~\ref{fig:star_chargeratio}.
+This distribution was then fitted with a four-Gaussian function, $f(Q\times E_\mathrm{T}/p_\mathrm{T})$, in order to describe the signal and background for both charges simultaneously.
+
+\begin{equation}
+    f(x) = f_\mathrm{signal}^+(x) + f_\mathrm{bg}^+(x) + f_\mathrm{signal}^-(x) + f_\mathrm{bg}^-(x)
+\end{equation}
+
+\noindent
+where $x = Q \times E_\mathrm{T}/p_\mathrm{T}$ and the superscripts $\pm$ represent the sign of the charge which the function was used to describe.
+The charge yield estimate that properly corrects for the charge leakage, $N_\mathrm{cor}^\pm$, was obtained by integrating the part of the fit corresponding to the signal portion of the distribution as
+
+\begin{equation}
+    N_\mathrm{cor}^\pm = \int f_\mathrm{signal}^\pm (x) dx
+\end{equation}
+
+
+This estimate enters the cross section calculation as a charge correction factor, $\epsilon^\pm_\mathrm{charge}$, which is defined as
+
+\begin{equation}
+    \epsilon^\pm_\mathrm{charge} = \frac{N^\pm_\mathrm{MC}}{N^\pm_\mathrm{cor}}
+\end{equation}
+
+\noindent
+where $N^\pm_\mathrm{MC}$ is the size of the $W$ signal estimated in MC.
+In Figure~\ref{fig:star_chargeratio}, the correction factor ratios that enter the cross-section ratio calculation are denoted as $r$. 
+It is defined as
+
+\begin{equation}
+\label{eq:WchargeCor}
+    r = \frac{e^-_\mathrm{charge}}{e^+_\mathrm{charge}} = \frac{N^+_\mathrm{cor}}{N^-_\mathrm{cor}} \frac{N^-_\mathrm{MC}}{N^+_\mathrm{MC}}.
+\end{equation}
+
+\noindent
+Finally, the result of the charge correction study is summarized in Table~\ref{tab:WchargeSummary}, including the likelihood of the fit, $\chi^2$, and the number of degrees of freedom, $N_\mathrm{dof}$.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{Systematic Uncertainties}
+\label{sec:Wsyst}
+
+The study of the systematic uncertainty associated with this thesis is based on the previous publications~\cite{STAR:2011aa,STAR:2020vuq}.
+Several systematic contributions participating in the calculation of the absolute cross section cancel out in the $W^+/W^-$ cross-section ratio measurement.
+Most notably, the track reconstruction efficiency of the TPC directly impacts the number of electron candidates tagged for the $W$ cross section measurement.
+The previous study in~\cite{STAR:2011aa} suggests that the TPC tracking efficiency has a systematic effect up to $\sim 5\;\%$ of the measured value of the cross sections.
+However, this effect gets cancelled in the cross-section ratio measurement as the impact on the number of candidate tracks applies to $e^{W+}$ and $e^{W-}$ candidates equally.
+Likewise, the uncertainty in our knowledge of the collision luminosity ($\sim 9\;\%$) does not impact the cross-section ratio measurement, while contributes to the cross section measurement in the same proportion.
+
+Three different sources of systematic uncertainty remain to enter the cross-section ratio measurement.
+These non-vanishing contributions and the estimation of their impact are summarized below:
+\\
+\begin{itemize}
+
+    \item $W$ selection
+
+    Some of the assumptions made in the $W$ selection process can introduce a systematic bias in the final electron candidates.
+    The systematic effects that this may present to the $W^+/W^-$ cross-section ratio measurement were evaluated by studying how these assumptions affect the efficiency of our selection procedure.
+    
+    \begin{itemize}
+        \item Charge dependence ($\delta_\mathrm{charge}$)
+        
+        First, the charge dependence in the $W$ detection efficiency was examined.
+        Ideally, the selection method used in this thesis is blind to the charge of the electron candidates.
+        Departure from the assumption can be measured by comparing the $e^{W+}$ and $e^{W-}$ detection efficiencies, as shown in Figure~\ref{fig:star_eff_comp}.
+        The systematic uncertainty associated with the charge dependence in our selection method was taken from the difference in the $W^+$ and $W^-$ efficiencies relative to the average of the two.
+        
+        \item BEMC calibration ($\delta_\mathrm{BEMC}$)
+        
+        In this thesis, the BEMC measurements were used to set the absolute energy scale for charged particles, find the neutrino signature via an imbalance in the energy deposit, isolate the electron signal, and determine its charge.
+        The gain constants were determined by calibrating each tower of the BEMC using MIPs and electron tracks, as discussed in Section~\ref{sec:STAR_BEMC_Calibration}.
+        The calibration was found to contain a systematic uncertainty of $2.8\;\%$.
+        The impact of our non-perfect understanding of the BEMC calibration on the cross-section ratio measurement was estimated by evaluating the variation in the efficiency ratio while varying the gain constants by $\pm 3\;\%$. 
+        
+    \end{itemize}
+
+    
+    
+    
+    
+    \item Background estimation
+    
+    The quality of our estimation of the background contributions directly impacts the $W$ yield.
+    In particular, the assumptions made when determining the shape and normalization of the data-driven QCD background were tested.
+    
+    \begin{itemize}
+        
+        \item Shape and normalization ($\delta_\mathrm{QCD}$)
+        
+        The shape of the data-driven QCD background distribution was determined by taking the distribution of events that do not pass the $sp_\mathrm{T,bal}$ cut, or pass the failed-$sp_\mathrm{T,bal}$ cut.
+        The uncertainty associated with the chosen value of the $sp_\mathrm{T,bal}$ cut ($sp_\mathrm{T,bal}> 16 \gev$) was examined by varying the cut from $5$ to $25 \gev$ in increments of $0.25 \gev$ and repeating the measurement.
+        Likewise, the uncertainty associated with the normalization of the data-driven QCD background was examined by varying the upper limit of the normalization window ($16 \gev < E_\mathrm{T} < 21 \gev$) from $18$ to $21 \gev$ in increments of $1 \gev$ and repeating the measurement.
+        
+        The variation in the yield of the data-driven QCD background due to the change in these selection cuts are shown in Figures~\ref{fig:star_syst_QCD_1}.
+        This tests the variation in the QCD background with 567 unique threshold configurations.
+        The distributions of these yields are plotted in Figure~\ref{fig:star_syst_QCD_2}, separately for the $e^{W+}$ and $e^{W-}$ candidates.
+        The uncertainty associated with the shape estimation and normalization was taken from the standard deviation of these distributions relative to the mean.
+        
+        
+        \item Forward dijets ($\delta_\mathrm{dijet}$)
+        
+        The description of data-driven QCD events using the failed-$sp_\mathrm{T,bal}$ cut favors dijets in the midrapidity region over the ones in the forward direction. 
+        However, these two types of dijet events have different $E_\mathrm{T}$ dependent cross sections, i.e., they have different $E_\mathrm{T}$ distributions.
+        This impacts the yield of the data-driven QCD background.
+        The systematic effect emerging from this discrepancy was evaluated with QCD dijet events simulated in PYTHIA.
+        Here, events with at least one jet within the STAR detector acceptance were selected.
+        Then, the $p_\mathrm{T}$ distribution of the jet withe the highest $p_\mathrm{T}$ was plotted.
+        In order to study the maximum impact of this effect, two distributions were generated, each with an extreme assumption; the first distribution was generated with the assumption that all of the second jets are in the midrapidity region ($|\eta| < 2$); the second distribution was generated with all of the second jets in the forward/backward direction ($|\eta| > 2$).
+        The comparison of the two distributions is shown in Figure~\ref{fig:star_syst_QCD_dijet}.
+        The two distributions were normalized to have the same area under the curve in the low $p_\mathrm{T}$ region, $14 \gev < p_\mathrm{T} < 18 gev$.
+        The difference in yield between the two distributions in the region $25 \gev < p_\mathrm{T} < 50 \gev$ was found to be as large as $44\;\%$ of the yield of the midrapidity dijet events.
+        This value was taken as the uncertainty associated with the data-driven QCD background due to the difference in the cross sections of midrapidity and forward dijet events.
+        
+        
+        
+    \end{itemize}
+    
+    
+    \item BEMC gain correction ($\delta_\mathrm{cor}$)
+    
+    The BEMC calibration was fine-tuned based on the reconstructed $Z$ bosons.
+    The mass of $e^+e^-$ pairs from $Z$ decay was reconstructed and the difference in the resulting mass between data and MC was taken as the final correction factor for the BEMC gain constants.
+    In the previous study~\cite{STAR:2020vuq}, the magnitude of this correction factor was well within the uncertainty in the BEMC calibration.
+    However, this was not the case for STAR Run 2017; the correction factor was $-4.3\;\%$, while the uncertainty in the BEMC calibration was $2.8\;\%$.
+    At the time of the preliminary release of this study, the exact relation between the mismatch in the reconstructed $Z$ mass and the uncertainty in the BEMC calibration is poorly understood.    
+    The systematic effect that may emerge from this incomplete understanding of the BEMC gain correction was tested by removing this correction from data and repeating the measurement.
+    
+    
+\end{itemize}
+
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.95\textwidth]{current/figures/STARsystQCD1.png}
+\caption{
+$sp_\mathrm{T,bal}^\mathrm{cut} \vs E_\mathrm{T}^\mathrm{up}$ distributions of the data-driven QCD background yields in $e^{W+}$ (left) and $e^{W-}$ (right) candidates.
+}
+\label{fig:star_syst_QCD_1}
+\vfill
+\end{figure}
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.95\textwidth]{current/figures/STARsystQCD2.png}
+\caption{
+Distributions of the data-driven QCD background yields, $N^\mathrm{QCD}$, in $e^{W+}$ (left) and $e^{W-}$ (right) candidates while varying the $sp_\mathrm{T,bal}$ cut and the upper limit of the $E_\mathrm{T}$ window.
+The vertical bar represents the yield obtained with the nominal selection cuts.
+}
+\label{fig:star_syst_QCD_2}
+\vfill
+\end{figure}
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/STARsystQCDdijet.png}
+\caption{
+Comparison of $p_\mathrm{T}$ distributions of the leading jet between midrapidity and forward QCD dijet events.
+The difference between the two distributions in the region $25\gev < p_\mathrm{T} < 50 \gev$ was about $44\;\%$ of the yield of the midrapidity events in this region. 
+This value was taken as the uncertainty associated with the different $E_\mathrm{T}$-dependent cross section of the two event types.
+}
+\label{fig:star_syst_QCD_dijet}
+\vfill
+\end{figure}
+
+
+
+
+
+
+The non-vanishing systematic uncertainties associated with the $W^+/W^-$ cross-section ratio measurement is given in a relative form in Table~\ref{tab:Wsyst} for each $\eta$ bin.
+The result is consistent with the previous studies~\cite{STAR:2011aa,STAR:2020vuq}, except for the uncertainty associated with the final BEMC gain correction.
+As shown in the table, however, this newly-introduced uncertainty dominates all of the other contributions in most of the bins.
+
+
+
+
+\pagebreak
+
+
+\begin{table}[h!]
+\caption{\label{tab:Wsyst} Summary of systematic uncertainties.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c|c|c| }
+\hline
+$\eta$ range & $\delta_\mathrm{charge} (\%)$ & $\delta_\mathrm{BEMC} (\%)$ & $\delta_\mathrm{QCD} (\%)$ & $\delta_\mathrm{dijet}$ & $\delta_\mathrm{cor} (\%)$ \\
+\hline
+$-1.0<\eta<-0.8$        & $0.3$ & $0.2$ & $0.3$ & \multirow{8}*{$\begin{matrix} 44\;\% \mathrm{\;of} \\ N_\mathrm{QCD} \end{matrix} $ } & $6.7$ \\
+$-0.8<\eta<-0.5$        & $1.0$ & $0.3$ & $0.3$ &  & $3.7$ \\
+$\;\;-0.5<\eta<-0.25$   & $0.5$ & $0.3$ & $0.6$ &  & $2.6$ \\
+$-0.25<\eta<0.0\quad\,$ & $1.0$ & $0.2$ & $0.7$ &  & $4.5$ \\
+$\;\;0.0<\eta<0.25$     & $1.0$ & $0.2$ & $0.5$ &  & $3.9$ \\
+$0.25<\eta<0.5\;\,$     & $0.4$ & $0.3$ & $0.6$ &  & $0.0$ \\
+$0.5<\eta<0.8$          & $0.7$ & $0.4$ & $0.6$ &  & $1.9$ \\
+$0.8<\eta<1.0$          & $0.4$ & $0.5$ & $0.5$ &  & $1.2$ \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+\pagebreak
+
+
+
+
+
+
+
+
+
+\subsection{Results}
+\label{sec:Wresult}
+
+
+
+
+The preliminary result of the $W^+/W^-$ cross-section ratio measurement using $\sqrt{s} = 510 \gev$ $pp$ collision data collected during STAR Run 2017 is presented as a function of pseudorapidity in Figure~\ref{fig:star_result1}.
+The measurement was performed with only the electron candidates within the pseudorapidity region $|\eta| < 1$.
+Each data point represents the average $\eta$ of the candidates found in the bin and the value of $R_W$ obtained with the candidates.
+The vertical error bars represent the statistical uncertainty in the measurement, whereas the box surrounding it represents the combined systematic uncertainty.
+
+
+The preliminary result is compared to the previous publication based on the combined STAR Run 2011, 2012 and 2013 data sets in~\cite{STAR:2020vuq}, which includes the end-cap measurement, in addition.
+Also in the figure are NLO predictions found in~\cite{STAR:2020vuq} using FEWZ~\cite{Li:2012wna} and CHE~\cite{deFlorian:2010aa} theory frameworks with various PDF inputs including CT14MC2nlo~\cite{Hou:2016sho}, MMHT14~\cite{Harland-Lang:2014zoa}, BS15~\cite{Bourrely:2015kla}, CJ15~\cite{Accardi:2016qay}, JAM19~\cite{Sato:2019yez} and NNPDF 3.1~\cite{NNPDF:2017mvq}.
+The hatched area represents $90\;\%$ confidence-level belt of the theory prediction with CT14MC2nlo PDF sets with the FEWZ framework.
+
+The numerical values of $R_W$ and the corresponding statistical and systematic uncertainties are listed in Table~\ref{tab:Wresult1}.
+The new result with the STAR 2017 data set is consistent with the STAR 2011+2012+2013 data set.
+However, the systematic uncertainty associated with the former is much larger than that of the latter.
+This is due to the uncertainty emerging from our incomplete understanding of the final BEMC gain correction, as discussed in Section~\ref{sec:Wsyst}.
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.9\textwidth]{current/figures/star_result1.pdf}
+\caption{
+Comparison of the $W^+/W^-$ cross-section ratio measurements shown as a function of the pseudorapidity of the decay electron.
+The red data points represent the result from the STAR 2017 data set, whereas the blue points represent the result from the combined STAR 2011+2012+2013 data set.
+The vertical bars and the rectangular boxes represent the statistical and systematic uncertainties in the data points.
+These results are also compared to various theory predictions based on a number of PDF sets in two different theory frameworks.
+}
+\label{fig:star_result1}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:Wresult1} The $W^+/W^-$ cross-section ratio $R_W$ in eight pseudorapidity bins based on the STAR 2017 data set.
+Also listed are the statistical and systematic uncertainties associated with each value.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c| }
+\hline
+\multicolumn{4}{|c|}{STAR Run 2017}\\
+\hline
+$\eta$ range & $\quad R_W \quad$ & $\;\;\delta_\mathrm{stat}\;\;$ & $\;\;\delta_\mathrm{syst}\;\;$ \\
+\hline
+$-1.0<\eta<-0.8$        &  2.42  &  0.24  & 0.17 \\
+$-0.8<\eta<-0.5$        &  3.63  &  0.23  & 0.14 \\
+$\;\;-0.5<\eta<-0.25$   &  5.06  &  0.36  & 0.17 \\
+$-0.25<\eta<0.0\quad\,$ &  6.73  &  0.54  & 0.36 \\
+$\;\;0.0<\eta<0.25$     &  6.01  &  0.43  & 0.30 \\
+$0.25<\eta<0.5\;\,$     &  5.75  &  0.43  & 0.17 \\
+$0.5<\eta<0.8$          &  3.84  &  0.25  & 0.14 \\
+$0.8<\eta<1.0$          &  2.40  &  0.23  & 0.05 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+
+
+In Figure~\ref{fig:star_result2}, the two results are combined at the cross-section ratio level.
+No combined result is available for the end-cap region, as the preliminary result based on the STAR 2017 data set does not include this measurement.
+The combined STAR 2011+2012+2013+2017 data set corresponds to an integrated luminosity of $700 \pb^{-1}$, effectively doubling the luminosity used in the published work.
+This result is consistent with the theory predictions within the uncertainties in the experimental measurement and the predictions.
+The numerical values of $R_W$ with the combined 2011+2012+2013+2017 data set are shown in Table~\ref{tab:Wresult2}.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.9\textwidth]{current/figures/star_result2.pdf}
+\caption{
+The $W^+/W^-$ cross-section ratio measurement shown as a function of the pseudorapidity of the decay electron.
+The data points represent the result from the combined STAR 2011+2012+2013+2017 data set.
+The vertical bars and the rectangular boxes represent the statistical and systematic uncertainties in the data points.
+These results are also compared to various theory predictions based on a number of PDF sets in two different theory frameworks.
+}
+\label{fig:star_result2}
+\vfill
+\end{figure}
+
+
+
+
+
+
+
+
+
+\begin{table}[h!]
+\caption{\label{tab:Wresult2} The $W^+/W^-$ cross-section ratio $R_W$ in eight pseudorapidity bins based on the STAR 2011+2012+2013+2017 data set.
+Also listed are the statistical and systematic uncertainties associated with each value.
+}
+\begin{center}
+\begin{tabular}{ |c|c|c|c| }
+\hline
+\multicolumn{4}{|c|}{STAR Runs 2011, 2012, 2013, and 2017}\\
+\hline
+$\eta$ range & $\quad R_W \quad$ & $\;\;\delta_\mathrm{stat}\;\;$ & $\;\;\delta_\mathrm{syst}\;\;$ \\
+\hline
+$-1.0<\eta<-0.8$        &  2.12  &  0.15  & 0.08 \\
+$-0.8<\eta<-0.5$        &  3.60  &  0.17  & 0.11 \\
+$\;\;-0.5<\eta<-0.25$   &  4.75  &  0.24  & 0.12 \\
+$-0.25<\eta<0.0\quad\,$ &  6.19  &  0.36  & 0.25 \\
+$\;\;0.0<\eta<0.25$     &  6.28  &  0.34  & 0.27 \\
+$0.25<\eta<0.5\;\,$     &  5.47  &  0.29  & 0.18 \\
+$0.5<\eta<0.8$          &  3.48  &  0.16  & 0.10 \\
+$0.8<\eta<1.0$          &  2.21  &  0.15  & 0.04 \\
+\hline
+\end{tabular}
+\end{center}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsection{PDF Impact}
+\label{sec:Wimpact}
+
+The measurement of $W^+/W^-$ cross-section ratio has been performed to provide additional constraints to the $\bar{d}$ and $\bar{u}$ PDFs and their ratio.
+At the time of writing, there is no global analysis that includes the preliminary result based on the combined STAR 2011+2012+2013+2017 data set.
+However, a number of studies that investigate the impact of the STAR 2011+2012+2013 data set on the PDF distributions, such as the studies from CJ15~\cite{Park:2021kgf} and JAM~\cite{Cocuzza:2021cbi}, have been released since the publication of~\cite{STAR:2020vuq}.
+Since the preliminary result is in good agreement with the result of this publication, we may expect to see a similar PDF impact from the STAR 2017 data set once the measurement finalizes.
+Therefore, some of the results from these studies are discussed in this section.
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.7\textwidth]{current/figures/star_impact_cj.png}
+\caption{
+The PDF impact study of the STAR 2011+2012+2013 data set by CJ~\cite{Park:2021kgf}.
+}
+\label{fig:star_impact_cj}
+\vfill
+\end{figure}
+
+
+
+The recent presentation from the CJ collaboration~\cite{Park:2021kgf} discusses the impact of the published STAR result on the CJ15-a PDF set~\cite{Accardi:2019ofk}, which is a variation of the CJ15 fits that uses a more conventional parameterization to allow the $\bar{d}/\bar{u}$ to fall below $1$.
+The exact parameterization used in the CJ15-a fits is expressed as
+
+\begin{equation}
+\label{eq:PDFfitpar}
+    xf(x,\mu_0^2) = a_0 x^{a_1} (1-x)^{a_2} (1 + a_3 \sqrt{x} + a_4 x) 
+\end{equation}
+
+\noindent
+where $a_i \; (i = 0,...,4)$ is the set of parameters to be fit against data at the input scale set at $\mu_0^2 = 3.0 \gev^2$.
+Figure~\ref{fig:star_impact_cj} illustrates the PDF impact of the published STAR result on the CJ15-a PDF set.
+Both the measurements of $W^+$ and $W^-$ absolute cross sections and their ratio were considered in this impact study, which found that  the cross-section ratio measurement provides the most constraining power over the $\bar{d}/\bar{u}$ ratio in the valence region $x \sim 0.2$.
+
+
+
+
+
+
+
+
+\begin{figure}[h!]
+\vfill
+\centering
+\includegraphics[width=0.6\textwidth]{current/figures/star_impact_jam.png}
+\caption{
+The PDF impact study of the STAR 2011+2012+2013 data set by JAM~\cite{Cocuzza:2021cbi}.
+}
+\label{fig:star_impact_jam}
+\vfill
+\end{figure}
+
+
+The recent global QCD analysis of unpolarized parton distributions within a Bayesian Monte Carlo framework by the JAM collaboration~\cite{Cocuzza:2021cbi} also explores the impact of the STAR data on the sea quark PDFs.
+A parameterization template similar to Equation~\ref{eq:PDFfitpar} was used here as well.
+Shown in Figure~\ref{fig:star_impact_jam} is the impact of the STAR and the SeaQuest~\cite{SeaQuest:2021zxb} data on the baseline which contains all data used in the new global fit except these.
+As in the CJ study, the STAR data provides a significant constraining power over the sea quark asymmetry in the valence region $x \sim 0.2$.
+However, the overall shape of the asymmetry in the high $x$ regime is largely determined by the SeaQuest data due to the kinematic reach in the higher $x$ regime.
+
+
+
+\clearpage
